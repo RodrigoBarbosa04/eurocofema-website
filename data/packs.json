@@ -1,0 +1,9 @@
+[
+ {"ref":"ECFPACK12026","nome":"Pack 1","itens":[
+  {"slug":"ecf6140"},{"slug":"ecf-2097"},{"slug":"ecf434019p"},{"slug":"ecfhy90003"},{"slug":"ecfs2tk"},{"slug":"ecfc807"},{"slug":"ecfnl"},
+  {"ref":"TG-31","nome":"Calibrador","img":"tg-31"},{"ref":"ECFC12611","nome":"Enrolador de cabo elétrico 10+1 m","img":"enrolador-cabo"},
+  {"ref":"ECF58.3067OS","nome":"Enrolador de ar comprimido 15+1,5 m","img":"enrolador-ar"},{"slug":"ecfsc600"},{"slug":"ecfst600"},{"slug":"ecftc301"}]},
+ {"ref":"ECFPACK22026","nome":"Pack 2","itens":[
+  {"slug":"ecf6140"},{"ref":"ECF43001","nome":"Cavaletes 3 T (par)","img":"cavalete"},{"slug":"ecfs2tk"},{"ref":"ECFC15006","nome":"Saca-molas","img":"saca-molas"},
+  {"slug":"ecf8012"},{"slug":"ecfst600"},{"slug":"ecftc301"}]}
+]

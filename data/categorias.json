@@ -1,0 +1,12 @@
+[
+ {"id":"elevadores","nome":"Elevadores","curto":"Elevadores","texto":"De 2 e 4 colunas, tesoura, colunas independentes e motos, de 600 kg a 8,5 T.","capa":"ecf6240"},
+ {"id":"pneus","nome":"Pneus, alinhamento e travões","curto":"Pneus e alinhamento","texto":"Desmontar, equilibrar e alinhar, em ligeiros e pesados.","capa":"0203375i"},
+ {"id":"macacos","nome":"Macacos, gruas e prensas","curto":"Macacos e prensas","texto":"Macacos de rodas, de fossa e hidropneumáticos até 80 T.","capa":"ecfs2tk"},
+ {"id":"ar","nome":"Ar comprimido","curto":"Ar comprimido","texto":"Compressores, secadores e ferramentas pneumáticas.","capa":"ecfab200"},
+ {"id":"lubrificacao","nome":"Lubrificação e fluidos","curto":"Lubrificação","texto":"Óleo, massa, AdBlue e líquido de travões.","capa":"ecf-2097"},
+ {"id":"chapa","nome":"Chapa e pintura","curto":"Chapa e pintura","texto":"Spotters, soldadura MIG, infravermelhos e desempeno.","capa":"ecf8000"},
+ {"id":"ac","nome":"Ar condicionado e transmissão","curto":"Ar condicionado","texto":"Máquinas para R134a e HFO1234yf, fugas e caixas automáticas.","capa":"eck1900pro-r134a"},
+ {"id":"eletronica","nome":"Baterias, medição e iluminação","curto":"Baterias e medição","texto":"Carregadores, boosters, testers, multímetros e lâmpadas.","capa":"088924"},
+ {"id":"extracao","nome":"Extração de gases e fumos","curto":"Extração de gases","texto":"Gases de escape e fumos de soldadura, em calha ou móvel.","capa":"smobijet1503"},
+ {"id":"oficina","nome":"Mobiliário e consumíveis","curto":"Mobiliário de oficina","texto":"Carros de ferramentas, piso técnico e consumíveis.","capa":"ecfc807"}
+]

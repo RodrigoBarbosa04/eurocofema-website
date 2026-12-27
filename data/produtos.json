@@ -1,0 +1,9579 @@
+[
+ {
+  "slug": "199u",
+  "refs": [
+   {
+    "ref": "199U",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de 2 colunas 3,2 T",
+  "categoria": "elevadores",
+  "tipo": "2 colunas",
+  "marca": "OMCN",
+  "pagina": 2,
+  "imagem": "199u.webp",
+  "dim": [
+   264,
+   200
+  ],
+  "ficha": [
+   1100,
+   330
+  ],
+  "capacidade": 3.2,
+  "specs": [
+   [
+    "Capacidade",
+    "3200 kg"
+   ],
+   [
+    "Acionamento",
+    "Eletromecânico"
+   ],
+   [
+    "Potência do motor",
+    "3,3 kW"
+   ],
+   [
+    "Alimentação",
+    "400 V 50 Hz trifásico"
+   ],
+   [
+    "Peso",
+    "775 kg"
+   ]
+  ],
+  "pontos": []
+ },
+ {
+  "slug": "199ue",
+  "refs": [
+   {
+    "ref": "199UE",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de 2 colunas 3,2 T",
+  "categoria": "elevadores",
+  "tipo": "2 colunas",
+  "marca": "OMCN",
+  "pagina": 2,
+  "imagem": "199ue.webp",
+  "dim": [
+   232,
+   204
+  ],
+  "ficha": [
+   1100,
+   332
+  ],
+  "capacidade": 3.2,
+  "specs": [
+   [
+    "Capacidade",
+    "3200 kg"
+   ],
+   [
+    "Acionamento",
+    "Eletromecânico"
+   ],
+   [
+    "Potência do motor",
+    "3,3 kW"
+   ],
+   [
+    "Alimentação",
+    "400 V 50 Hz trifásico"
+   ],
+   [
+    "Peso",
+    "755 kg"
+   ]
+  ],
+  "pontos": []
+ },
+ {
+  "slug": "199delta",
+  "refs": [
+   {
+    "ref": "199DELTA",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de 2 colunas 3,5 T",
+  "categoria": "elevadores",
+  "tipo": "2 colunas",
+  "marca": "OMCN",
+  "pagina": 2,
+  "imagem": "199delta.webp",
+  "dim": [
+   256,
+   192
+  ],
+  "ficha": [
+   1100,
+   318
+  ],
+  "capacidade": 3.5,
+  "specs": [
+   [
+    "Capacidade",
+    "3500 kg"
+   ],
+   [
+    "Potência do motor",
+    "4 kW"
+   ],
+   [
+    "Alimentação",
+    "400 V 50 Hz trifásico"
+   ],
+   [
+    "Peso",
+    "850 kg"
+   ]
+  ],
+  "pontos": []
+ },
+ {
+  "slug": "199alfa",
+  "refs": [
+   {
+    "ref": "199ALFA",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de 2 colunas 4 T",
+  "categoria": "elevadores",
+  "tipo": "2 colunas",
+  "marca": "OMCN",
+  "pagina": 2,
+  "imagem": "199alfa.webp",
+  "dim": [
+   228,
+   207
+  ],
+  "ficha": [
+   1100,
+   323
+  ],
+  "capacidade": 4.0,
+  "specs": [
+   [
+    "Capacidade",
+    "4000 kg"
+   ],
+   [
+    "Potência do motor",
+    "2,6 + 2,6 kW"
+   ],
+   [
+    "Alimentação",
+    "400 V 50 Hz trifásico"
+   ],
+   [
+    "Peso",
+    "850 kg"
+   ]
+  ],
+  "pontos": []
+ },
+ {
+  "slug": "370-d",
+  "refs": [
+   {
+    "ref": "370/D",
+    "nota": ""
+   }
+  ],
+  "titulo": "Adaptadores para elevador (4 unid.)",
+  "categoria": "elevadores",
+  "tipo": "Acessórios",
+  "marca": "OMCN",
+  "pagina": 3,
+  "imagem": "370-d.webp",
+  "dim": [
+   221,
+   120
+  ],
+  "ficha": [
+   522,
+   374
+  ],
+  "specs": [],
+  "pontos": []
+ },
+ {
+  "slug": "370-c",
+  "refs": [
+   {
+    "ref": "370/C",
+    "nota": ""
+   }
+  ],
+  "titulo": "Adaptadores para elevador (4 unid.)",
+  "categoria": "elevadores",
+  "tipo": "Acessórios",
+  "marca": "OMCN",
+  "pagina": 3,
+  "imagem": "370-c.webp",
+  "dim": [
+   247,
+   146
+  ],
+  "ficha": [
+   522,
+   347
+  ],
+  "specs": [],
+  "pontos": []
+ },
+ {
+  "slug": "370-e",
+  "refs": [
+   {
+    "ref": "370/E",
+    "nota": ""
+   }
+  ],
+  "titulo": "Adaptadores para elevador (4 unid.)",
+  "categoria": "elevadores",
+  "tipo": "Acessórios",
+  "marca": "OMCN",
+  "pagina": 3,
+  "imagem": "370-e.webp",
+  "dim": [
+   234,
+   142
+  ],
+  "ficha": [
+   522,
+   376
+  ],
+  "specs": [],
+  "pontos": []
+ },
+ {
+  "slug": "a370",
+  "refs": [
+   {
+    "ref": "A370",
+    "nota": ""
+   }
+  ],
+  "titulo": "Adaptadores para elevador (4 unid.)",
+  "categoria": "elevadores",
+  "tipo": "Acessórios",
+  "marca": "OMCN",
+  "pagina": 3,
+  "imagem": "a370.webp",
+  "dim": [
+   106,
+   85
+  ],
+  "ficha": [
+   630,
+   177
+  ],
+  "specs": [],
+  "pontos": []
+ },
+ {
+  "slug": "b370",
+  "refs": [
+   {
+    "ref": "B370",
+    "nota": ""
+   }
+  ],
+  "titulo": "Adaptadores para elevador (4 unid.)",
+  "categoria": "elevadores",
+  "tipo": "Acessórios",
+  "marca": "OMCN",
+  "pagina": 3,
+  "imagem": "b370.webp",
+  "dim": [
+   80,
+   78
+  ],
+  "ficha": [
+   631,
+   177
+  ],
+  "specs": [],
+  "pontos": []
+ },
+ {
+  "slug": "n199-rx",
+  "refs": [
+   {
+    "ref": "N199/RX",
+    "nota": ""
+   }
+  ],
+  "titulo": "Adaptadores para veículos elétricos (4 unid.)",
+  "categoria": "elevadores",
+  "tipo": "Acessórios",
+  "marca": "OMCN",
+  "pagina": 3,
+  "imagem": "n199-rx.webp",
+  "dim": [
+   255,
+   119
+  ],
+  "ficha": [
+   574,
+   643
+  ],
+  "specs": [
+   [
+    "Carga",
+    "4 x 1000 kg"
+   ],
+   [
+    "Compatível com",
+    "199/RX e 199/RY"
+   ]
+  ],
+  "pontos": []
+ },
+ {
+  "slug": "c370",
+  "refs": [
+   {
+    "ref": "C370",
+    "nota": ""
+   }
+  ],
+  "titulo": "Adaptadores para elevador (4 unid.)",
+  "categoria": "elevadores",
+  "tipo": "Acessórios",
+  "marca": "OMCN",
+  "pagina": 3,
+  "imagem": "c370.webp",
+  "dim": [
+   89,
+   86
+  ],
+  "ficha": [
+   631,
+   175
+  ],
+  "specs": [],
+  "pontos": []
+ },
+ {
+  "slug": "370-f",
+  "refs": [
+   {
+    "ref": "370/F",
+    "nota": ""
+   }
+  ],
+  "titulo": "Adaptadores para elevador (4 unid.)",
+  "categoria": "elevadores",
+  "tipo": "Acessórios",
+  "marca": "OMCN",
+  "pagina": 3,
+  "imagem": "370-f.webp",
+  "dim": [
+   293,
+   115
+  ],
+  "ficha": [
+   523,
+   623
+  ],
+  "specs": [],
+  "pontos": []
+ },
+ {
+  "slug": "199-yl",
+  "refs": [
+   {
+    "ref": "199/YL",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de 2 colunas 3,2 T",
+  "categoria": "elevadores",
+  "tipo": "2 colunas",
+  "marca": "OMCN",
+  "pagina": 3,
+  "imagem": "199-yl.webp",
+  "dim": [
+   164,
+   232
+  ],
+  "ficha": [
+   1100,
+   344
+  ],
+  "capacidade": 3.2,
+  "specs": [
+   [
+    "Capacidade",
+    "3200 kg"
+   ],
+   [
+    "Potência do motor",
+    "2,2 kW"
+   ],
+   [
+    "Alimentação",
+    "400 V 50 Hz trifásico"
+   ],
+   [
+    "Peso",
+    "770 kg"
+   ]
+  ],
+  "pontos": []
+ },
+ {
+  "slug": "199-yp",
+  "refs": [
+   {
+    "ref": "199/YP",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de 2 colunas 3,5 T",
+  "categoria": "elevadores",
+  "tipo": "2 colunas",
+  "marca": "OMCN",
+  "pagina": 3,
+  "imagem": "199-yp.webp",
+  "dim": [
+   164,
+   232
+  ],
+  "ficha": [
+   1100,
+   345
+  ],
+  "capacidade": 3.5,
+  "specs": [
+   [
+    "Capacidade",
+    "3500 kg"
+   ],
+   [
+    "Potência do motor",
+    "2,2 kW"
+   ],
+   [
+    "Alimentação",
+    "400 V 50 Hz trifásico"
+   ],
+   [
+    "Peso",
+    "820 kg"
+   ]
+  ],
+  "pontos": []
+ },
+ {
+  "slug": "963",
+  "refs": [
+   {
+    "ref": "963",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de 4 colunas independentes 8,5 T",
+  "categoria": "elevadores",
+  "tipo": "Colunas independentes",
+  "marca": "OMCN",
+  "pagina": 4,
+  "imagem": "963.webp",
+  "dim": [
+   234,
+   319
+  ],
+  "ficha": [
+   1100,
+   408
+  ],
+  "capacidade": 8.5,
+  "specs": [
+   [
+    "Acionamento",
+    "Eletromecânico"
+   ],
+   [
+    "Potência do motor",
+    "2,6 kW"
+   ],
+   [
+    "Alimentação",
+    "400 V 50 Hz trifásico"
+   ]
+  ],
+  "pontos": []
+ },
+ {
+  "slug": "959",
+  "refs": [
+   {
+    "ref": "959",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de 4 colunas independentes 6,5 T",
+  "categoria": "elevadores",
+  "tipo": "Colunas independentes",
+  "marca": "OMCN",
+  "pagina": 4,
+  "imagem": "959.webp",
+  "dim": [
+   234,
+   319
+  ],
+  "ficha": [
+   1100,
+   400
+  ],
+  "capacidade": 6.5,
+  "specs": [
+   [
+    "Acionamento",
+    "Eletromecânico"
+   ],
+   [
+    "Potência do motor",
+    "2,6 kW"
+   ],
+   [
+    "Alimentação",
+    "400 V 50 Hz trifásico"
+   ]
+  ],
+  "pontos": []
+ },
+ {
+  "slug": "ecf7230",
+  "refs": [
+   {
+    "ref": "ECF7230",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de tesoura de baixo perfil 3 T",
+  "categoria": "elevadores",
+  "tipo": "Tesoura",
+  "marca": "ECF",
+  "pagina": 17,
+  "imagem": "ecf7230.webp",
+  "dim": [
+   305,
+   188
+  ],
+  "capacidade": 3.0,
+  "specs": [
+   [
+    "Capacidade",
+    "3 T"
+   ],
+   [
+    "Altura máx. elevação",
+    "1900 mm"
+   ],
+   [
+    "Altura mín.",
+    "112 mm"
+   ],
+   [
+    "Comprimento das plataformas",
+    "1570-2010 mm"
+   ],
+   [
+    "Largura das plataformas",
+    "569 mm"
+   ],
+   [
+    "Potência do motor",
+    "2.6 kW | 380 V | 50 Hz"
+   ],
+   [
+    "Peso",
+    "850 kg"
+   ]
+  ],
+  "pontos": [
+   "Design de baixo perfil",
+   "Alarme durante a fase de descida",
+   "Descida de emergência manual",
+   "Controlo de segurança a 24 V"
+  ]
+ },
+ {
+  "slug": "ecf7530m",
+  "refs": [
+   {
+    "ref": "ECF7530M",
+    "nota": ""
+   }
+  ],
+  "titulo": "Esteira de elevação portátil 3 T",
+  "categoria": "elevadores",
+  "tipo": "Tesoura",
+  "marca": "ECF",
+  "pagina": 17,
+  "imagem": "ecf7530m.webp",
+  "dim": [
+   315,
+   191
+  ],
+  "capacidade": 3.0,
+  "specs": [
+   [
+    "Capacidade",
+    "3 T"
+   ],
+   [
+    "Altura máx. elevação",
+    "1000 mm"
+   ],
+   [
+    "Altura mín.",
+    "110 mm"
+   ],
+   [
+    "Comprimento das plataformas",
+    "1460-1990 mm"
+   ],
+   [
+    "Largura das plataformas",
+    "490 mm"
+   ],
+   [
+    "Potência do motor",
+    "1.5 kW | 220 V | 50 Hz"
+   ],
+   [
+    "Peso",
+    "620 kg"
+   ]
+  ],
+  "pontos": [
+   "Design de baixo perfil e portátil",
+   "Alarme durante a fase de descida",
+   "Descida de emergência manual",
+   "Controlo de segurança a 24 V",
+   "Rodas amovíveis"
+  ]
+ },
+ {
+  "slug": "ecf7135",
+  "refs": [
+   {
+    "ref": "ECF7135",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de tesoura de baixo perfil 3,5 T",
+  "categoria": "elevadores",
+  "tipo": "Tesoura",
+  "marca": "ECF",
+  "pagina": 17,
+  "imagem": "ecf7135.webp",
+  "dim": [
+   329,
+   190
+  ],
+  "capacidade": 3.5,
+  "specs": [
+   [
+    "Capacidade",
+    "3.5 T"
+   ],
+   [
+    "Altura máx. elevação",
+    "1900 mm"
+   ],
+   [
+    "Altura mín.",
+    "115 mm"
+   ],
+   [
+    "Largura das plataformas",
+    "614 mm"
+   ],
+   [
+    "Comprimento das plataformas",
+    "1547-2080 mm"
+   ],
+   [
+    "Potência do motor",
+    "2.6 kW | 380 V | 50 Hz"
+   ],
+   [
+    "Peso",
+    "1090 kg"
+   ]
+  ],
+  "pontos": [
+   "Design de baixo perfil",
+   "Alarme durante a fase de descida",
+   "Descida de emergência manual",
+   "Controlo de segurança a 24 V"
+  ]
+ },
+ {
+  "slug": "ecf7330",
+  "refs": [
+   {
+    "ref": "ECF7330",
+    "nota": "3 T"
+   },
+   {
+    "ref": "ECF7335",
+    "nota": "3,5 T"
+   }
+  ],
+  "titulo": "Elevador de tesoura de embutir 3 T / 3,5 T",
+  "categoria": "elevadores",
+  "tipo": "Tesoura",
+  "marca": "ECF",
+  "pagina": 17,
+  "imagem": "ecf7330.webp",
+  "dim": [
+   250,
+   190
+  ],
+  "capacidade": 3.5,
+  "specs": [
+   [
+    "Altura mín.",
+    "330 mm"
+   ],
+   [
+    "Largura das plataformas",
+    "550 mm"
+   ],
+   [
+    "Comprimento das plataformas",
+    "1540-1740 mm"
+   ],
+   [
+    "Potência do motor",
+    "2.6 kW | 380 V | 50 Hz"
+   ]
+  ],
+  "pontos": [
+   "Design de embutir",
+   "Altura máx. elevação ECF7330 2060 mm",
+   "Altura máx. elevação ECF7335 2230 mm",
+   "Alarme durante a fase de descida",
+   "Descida de emergência manual",
+   "Controlo de segurança a 24 V",
+   "Peso ECF7330 810 kg",
+   "Peso ECF7335 910 kg"
+  ]
+ },
+ {
+  "slug": "ecf8250",
+  "refs": [
+   {
+    "ref": "ECF8250",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de tesoura de dupla elevação 5 T",
+  "categoria": "elevadores",
+  "tipo": "Tesoura",
+  "marca": "ECF",
+  "pagina": 17,
+  "imagem": "ecf8250.webp",
+  "dim": [
+   401,
+   206
+  ],
+  "capacidade": 5.0,
+  "specs": [
+   [
+    "Capacidade",
+    "5 T"
+   ],
+   [
+    "Capacidade do macaco",
+    "4 T"
+   ],
+   [
+    "Altura máx. elevação",
+    "2160 mm"
+   ],
+   [
+    "Altura máx. elevação do macaco",
+    "450 mm"
+   ],
+   [
+    "Altura mín.",
+    "290 mm"
+   ],
+   [
+    "Largura das plataformas",
+    "608 mm"
+   ],
+   [
+    "Comprimento das plataformas",
+    "5000 mm"
+   ],
+   [
+    "Potência do motor",
+    "2.6 kW | 380 V | 50 Hz"
+   ]
+  ],
+  "pontos": [
+   "Preparado para alinhamento",
+   "Descida de emergência manual",
+   "Alarme durante a fase final da descida"
+  ]
+ },
+ {
+  "slug": "ecf-8150",
+  "refs": [
+   {
+    "ref": "ECF-8150",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de tesoura de dupla elevação 5 T, baixo perfil",
+  "categoria": "elevadores",
+  "tipo": "Tesoura",
+  "marca": "ECF",
+  "pagina": 17,
+  "imagem": "ecf-8150.webp",
+  "dim": [
+   380,
+   192
+  ],
+  "capacidade": 5.0,
+  "specs": [
+   [
+    "Capacidade",
+    "5 T"
+   ],
+   [
+    "Capacidade do macaco",
+    "4 T"
+   ],
+   [
+    "Altura máx. elevação",
+    "2140 mm"
+   ],
+   [
+    "Altura máx. elevação do macaco",
+    "450 mm"
+   ],
+   [
+    "Altura mín.",
+    "220 mm"
+   ],
+   [
+    "Largura das plataformas",
+    "640 mm"
+   ],
+   [
+    "Comprimento das plataformas",
+    "5200 mm"
+   ],
+   [
+    "Potência do motor",
+    "2.6 kW | 380 V | 50 Hz"
+   ]
+  ],
+  "pontos": [
+   "Design de baixo perfil",
+   "Preparado para alinhamento",
+   "Descida de emergência manual",
+   "Controlo de segurança a 24 V"
+  ]
+ },
+ {
+  "slug": "ecfa268c",
+  "refs": [
+   {
+    "ref": "ECFA268C",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de 2 colunas chão livre 6,8 T",
+  "categoria": "elevadores",
+  "tipo": "2 colunas",
+  "marca": "ECF",
+  "pagina": 17,
+  "imagem": "ecfa268c.webp",
+  "dim": [
+   194,
+   177
+  ],
+  "capacidade": 6.8,
+  "specs": [
+   [
+    "Capacidade",
+    "6.8 T"
+   ],
+   [
+    "Altura máx. elevação",
+    "2146 mm"
+   ],
+   [
+    "Altura mín.",
+    "175 mm"
+   ],
+   [
+    "Altura máx. do elevador",
+    "5030 mm"
+   ],
+   [
+    "Largura do elevador",
+    "3829 mm"
+   ],
+   [
+    "Largura entre colunas",
+    "3137 mm"
+   ],
+   [
+    "Potência do motor",
+    "4 HP | 380 V | 50 Hz"
+   ],
+   [
+    "Peso",
+    "1173 kg"
+   ]
+  ],
+  "pontos": [
+   "Cabos de sincronização dos cilindros",
+   "Braços de 2 níveis"
+  ]
+ },
+ {
+  "slug": "kitcwa23-ecf8250",
+  "refs": [
+   {
+    "ref": "KITCWA23/ECF8250",
+    "nota": ""
+   }
+  ],
+  "titulo": "Kit alinhador CWA23 + elevador ECF8250",
+  "categoria": "elevadores",
+  "tipo": "Tesoura",
+  "marca": "ECF",
+  "pagina": 17,
+  "imagem": "kitcwa23-ecf8250.webp",
+  "dim": [
+   614,
+   350
+  ],
+  "specs": [],
+  "pontos": [
+   "Alinhador de direções 3D CWA23 (ref. 1250017N)",
+   "Elevador de tesoura de dupla elevação 5 T (ref. ECF8250)"
+  ]
+ },
+ {
+  "slug": "ecf6246",
+  "refs": [
+   {
+    "ref": "ECF6246",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de 2 colunas chão livre 4,6 T",
+  "categoria": "elevadores",
+  "tipo": "2 colunas",
+  "marca": "ECF",
+  "pagina": 18,
+  "imagem": "ecf6246.webp",
+  "dim": [
+   252,
+   281
+  ],
+  "capacidade": 4.6,
+  "specs": [
+   [
+    "Capacidade",
+    "4.6 T"
+   ],
+   [
+    "Altura máx. elevação",
+    "1938 mm"
+   ],
+   [
+    "Altura mín.",
+    "88 mm"
+   ],
+   [
+    "Altura do elevador",
+    "4162 mm"
+   ],
+   [
+    "Largura do elevador",
+    "3501 mm"
+   ],
+   [
+    "Largura entre colunas",
+    "2850 mm"
+   ],
+   [
+    "Potência do motor",
+    "4 HP | 380 V | 50 Hz"
+   ],
+   [
+    "Peso",
+    "750 kg"
+   ]
+  ],
+  "pontos": [
+   "Cabos de sincronização dos cilindros",
+   "Botão de emergência",
+   "Alavanca de descida",
+   "Braços longos"
+  ]
+ },
+ {
+  "slug": "ecfa255c",
+  "refs": [
+   {
+    "ref": "ECFA255C",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de 2 colunas chão livre 5,5 T",
+  "categoria": "elevadores",
+  "tipo": "2 colunas",
+  "marca": "ECF",
+  "pagina": 18,
+  "imagem": "ecfa255c.webp",
+  "dim": [
+   167,
+   216
+  ],
+  "capacidade": 5.5,
+  "specs": [
+   [
+    "Capacidade",
+    "5.5 T"
+   ],
+   [
+    "Altura máx. elevação com adaptadores extensão",
+    "2071-2105 mm"
+   ],
+   [
+    "Altura mín.",
+    "175 mm"
+   ],
+   [
+    "Altura máx.",
+    "5030 mm"
+   ],
+   [
+    "Largura",
+    "3829 mm"
+   ],
+   [
+    "Largura entre colunas",
+    "3137 mm"
+   ],
+   [
+    "Potência do motor",
+    "3 HP | 380 V | 50 Hz"
+   ],
+   [
+    "Peso",
+    "1091 kg"
+   ]
+  ],
+  "pontos": [
+   "Pastilhas e adaptadores tipo sela",
+   "Braços de 3 estágios",
+   "Sistema de controlo elétrico seguro de 24 V, com dispositivo de interruptor de fim de curso",
+   "Dispositivo de corte de segurança superior",
+   "Dispositivo manual de bloqueio de segurança de ponto único para desbloqueio simultâneo de ambas as colunas",
+   "3 níveis de altura ajustáveis",
+   "Bucha de bronze autolubrificante",
+   "Cabos de sincronização dos cilindros",
+   "Braços de 2 níveis",
+   "Adaptadores de extensão de 3\" e 6\" incluídos de série",
+   "Protetores de pés destacáveis e bandeja para ferramentas incluídos de série"
+  ]
+ },
+ {
+  "slug": "ecf6340h",
+  "refs": [
+   {
+    "ref": "ECF6340H",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de 2 colunas chão livre 4 T, alto",
+  "categoria": "elevadores",
+  "tipo": "2 colunas",
+  "marca": "ECF",
+  "pagina": 18,
+  "imagem": "ecf6340h.webp",
+  "dim": [
+   184,
+   293
+  ],
+  "capacidade": 4.0,
+  "specs": [
+   [
+    "Capacidade",
+    "4.0 T"
+   ],
+   [
+    "Altura máx. elevação",
+    "1900 mm"
+   ],
+   [
+    "Altura mín.",
+    "98 mm"
+   ],
+   [
+    "Altura do elevador",
+    "5000 mm"
+   ],
+   [
+    "Largura do elevador",
+    "3420 mm"
+   ],
+   [
+    "Largura entre colunas",
+    "2680 mm"
+   ],
+   [
+    "Potência do motor",
+    "3.5 HP | 380 V | 50 Hz"
+   ],
+   [
+    "Peso",
+    "770 kg"
+   ]
+  ],
+  "pontos": [
+   "Cabos de sincronização dos cilindros",
+   "Botão de emergência",
+   "Braços longos"
+  ]
+ },
+ {
+  "slug": "ecf6240",
+  "refs": [
+   {
+    "ref": "ECF6240",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de 2 colunas chão livre 4 T",
+  "categoria": "elevadores",
+  "tipo": "2 colunas",
+  "marca": "ECF",
+  "pagina": 18,
+  "imagem": "ecf6240.webp",
+  "dim": [
+   212,
+   272
+  ],
+  "capacidade": 4.0,
+  "specs": [
+   [
+    "Capacidade",
+    "4.0 T"
+   ],
+   [
+    "Altura máx. elevação",
+    "1900 mm"
+   ],
+   [
+    "Altura mín.",
+    "98 mm"
+   ],
+   [
+    "Altura do elevador",
+    "3750 mm"
+   ],
+   [
+    "Largura do elevador",
+    "3420 mm"
+   ],
+   [
+    "Largura entre colunas",
+    "2806 mm"
+   ],
+   [
+    "Potência do motor",
+    "3.5 HP | 380 V | 50 Hz"
+   ],
+   [
+    "Peso",
+    "710 kg"
+   ]
+  ],
+  "pontos": [
+   "Cabos de sincronização dos cilindros",
+   "Sistema segurança mecânica",
+   "Segurança automática do braço",
+   "Botão de emergência"
+  ]
+ },
+ {
+  "slug": "ecf6140",
+  "refs": [
+   {
+    "ref": "ECF6140",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de 2 colunas 380 V 4 T",
+  "categoria": "elevadores",
+  "tipo": "2 colunas",
+  "marca": "ECF",
+  "pagina": 18,
+  "imagem": "ecf6140.webp",
+  "dim": [
+   253,
+   293
+  ],
+  "capacidade": 4.0,
+  "specs": [
+   [
+    "Capacidade",
+    "4.0 T"
+   ],
+   [
+    "Altura máx. elevação",
+    "1900 mm"
+   ],
+   [
+    "Altura mín.",
+    "98 mm"
+   ],
+   [
+    "Altura do elevador",
+    "2826 mm"
+   ],
+   [
+    "Largura do elevador",
+    "3420 mm"
+   ],
+   [
+    "Potência do motor",
+    "3.5 HP | 380 V | 50 Hz"
+   ],
+   [
+    "Peso",
+    "650 kg"
+   ]
+  ],
+  "pontos": [
+   "Cabos de sincronização dos cilindros",
+   "Trancamento e destrancamento pneumático",
+   "Botão de emergência"
+  ]
+ },
+ {
+  "slug": "ecf6150",
+  "refs": [
+   {
+    "ref": "ECF6150",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de 2 colunas 380 V 5 T",
+  "categoria": "elevadores",
+  "tipo": "2 colunas",
+  "marca": "ECF",
+  "pagina": 18,
+  "imagem": "ecf6150.webp",
+  "dim": [
+   309,
+   280
+  ],
+  "capacidade": 5.0,
+  "specs": [
+   [
+    "Capacidade",
+    "5.0 T"
+   ],
+   [
+    "Altura máx. elevação",
+    "1900 mm"
+   ],
+   [
+    "Altura mín.",
+    "120 mm"
+   ],
+   [
+    "Altura do elevador",
+    "2848 mm"
+   ],
+   [
+    "Largura do elevador",
+    "3650 mm"
+   ],
+   [
+    "Potência do motor",
+    "3.5 HP | 380 V | 50 Hz"
+   ],
+   [
+    "Peso",
+    "950 kg"
+   ]
+  ],
+  "pontos": [
+   "Cabos de sincronização dos cilindros",
+   "Trancamento e destrancamento pneumático",
+   "Botão de emergência"
+  ]
+ },
+ {
+  "slug": "ecf6745-sa",
+  "refs": [
+   {
+    "ref": "ECF6745-SA",
+    "nota": "sem alinhamento"
+   },
+   {
+    "ref": "ECF6745",
+    "nota": "com alinhamento"
+   }
+  ],
+  "titulo": "Elevador de 4 colunas 4,2 T",
+  "categoria": "elevadores",
+  "tipo": "4 colunas",
+  "marca": "ECF",
+  "pagina": 19,
+  "imagem": "ecf6745-sa.webp",
+  "dim": [
+   287,
+   171
+  ],
+  "capacidade": 4.2,
+  "specs": [
+   [
+    "Capacidade",
+    "4.2 T"
+   ],
+   [
+    "Altura máx. elevação",
+    "1800 mm"
+   ],
+   [
+    "Altura mín.",
+    "130 mm"
+   ],
+   [
+    "Comprimento das plataformas",
+    "4808 mm"
+   ],
+   [
+    "Capacidade da travessa de elevação",
+    "2.5 T"
+   ],
+   [
+    "Altura máx. elevação da travessa",
+    "450 mm"
+   ],
+   [
+    "Potência do motor",
+    "3.5 HP | 380 V | 50 Hz"
+   ],
+   [
+    "Peso",
+    "1230 kg"
+   ]
+  ],
+  "pontos": [
+   "Preparado para alinhamento",
+   "Plataformas traseiras oscilantes",
+   "Cabos de sincronização dos cilindros",
+   "Controlo de segurança de 24 V",
+   "Válvula de sobrecarga equipada na unidade de potência",
+   "Travessa incluída"
+  ]
+ },
+ {
+  "slug": "ecf600p",
+  "refs": [
+   {
+    "ref": "ECF600P",
+    "nota": ""
+   },
+   {
+    "ref": "ECF001",
+    "nota": "kit de extensão de largura (opcional)"
+   }
+  ],
+  "titulo": "Elevador de motos 600 kg",
+  "categoria": "elevadores",
+  "tipo": "Motos",
+  "marca": "ECF",
+  "pagina": 19,
+  "imagem": "ecf600p.webp",
+  "dim": [
+   286,
+   285
+  ],
+  "capacidade": 0.6,
+  "specs": [
+   [
+    "Capacidade",
+    "600 kg"
+   ],
+   [
+    "Altura máx. elevação",
+    "1090 mm"
+   ],
+   [
+    "Altura mín.",
+    "155 mm"
+   ],
+   [
+    "Comprimento total (incluindo rampas)",
+    "2700 mm"
+   ],
+   [
+    "Largura do elevador",
+    "750 mm"
+   ],
+   [
+    "Potência do motor",
+    "1.5 HP | 380 V | 50 Hz"
+   ],
+   [
+    "Peso",
+    "1091 kg"
+   ]
+  ],
+  "pontos": [
+   "Superfície antiderrapante",
+   "Deslizadores integrados em polietileno UHMW autolubrificante",
+   "Bloqueio de segurança de libertação com ativação automática",
+   "Morsa ergonómica para roda com almofada de borracha. Pode ser instalada em 2 posições",
+   "Capa traseira removível para troca de roda traseira",
+   "Bandeja de ferramentas e peças de fácil acesso",
+   "Kit de extensão de largura (Opcional)"
+  ]
+ },
+ {
+  "slug": "ecfa465a",
+  "refs": [
+   {
+    "ref": "ECFA465A",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de 4 colunas 6,5 T",
+  "categoria": "elevadores",
+  "tipo": "4 colunas",
+  "marca": "ECF",
+  "pagina": 19,
+  "imagem": "ecfa465a.webp",
+  "dim": [
+   291,
+   223
+  ],
+  "capacidade": 6.5,
+  "specs": [
+   [
+    "Capacidade",
+    "6.5 T"
+   ],
+   [
+    "Altura máx. elevação",
+    "1970 mm"
+   ],
+   [
+    "Altura mín.",
+    "250 mm"
+   ],
+   [
+    "Altura total",
+    "2189 mm"
+   ],
+   [
+    "Comprimento das plataformas",
+    "5092 mm"
+   ],
+   [
+    "Largura entre postes",
+    "2946 mm"
+   ],
+   [
+    "Largura total",
+    "3324 mm"
+   ],
+   [
+    "Potência do motor",
+    "3 HP | 380 V | 50 Hz"
+   ],
+   [
+    "Peso",
+    "1556 kg"
+   ]
+  ],
+  "pontos": [
+   "Sistema de segurança mecânico com libertação pneumática",
+   "Plataforma de elevação ajustável",
+   "Dispositivo de segurança duplo",
+   "Preparado para alinhamento",
+   "Travessa elevatória e Extensões das plataformas (Opcional)"
+  ]
+ },
+ {
+  "slug": "ecf480",
+  "refs": [
+   {
+    "ref": "ECF480",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de 4 colunas 8 T",
+  "categoria": "elevadores",
+  "tipo": "4 colunas",
+  "marca": "ECF",
+  "pagina": 19,
+  "imagem": "ecf480.webp",
+  "dim": [
+   308,
+   235
+  ],
+  "capacidade": 8.0,
+  "specs": [
+   [
+    "Capacidade",
+    "8 T"
+   ],
+   [
+    "Altura máx. elevação",
+    "1920 mm"
+   ],
+   [
+    "Altura mín.",
+    "200 mm"
+   ],
+   [
+    "Altura total",
+    "2189"
+   ],
+   [
+    "Comprimento das plataformas",
+    "6250 mm"
+   ],
+   [
+    "Largura entre postes",
+    "3108 mm"
+   ],
+   [
+    "Largura total",
+    "3482 mm"
+   ],
+   [
+    "Potência do motor",
+    "3 HP | 380 V | 50 Hz"
+   ],
+   [
+    "Peso",
+    "1556 kg"
+   ]
+  ],
+  "pontos": [
+   "Sistema de segurança mecânico com libertação pneumática",
+   "Plataforma de elevação ajustável",
+   "Dispositivo de segurança duplo",
+   "Travessa elevatória (Opcional)"
+  ]
+ },
+ {
+  "slug": "ecfrj20a",
+  "refs": [
+   {
+    "ref": "ECFRJ20A",
+    "nota": ""
+   }
+  ],
+  "titulo": "Travessa elevatória 9 T",
+  "categoria": "elevadores",
+  "tipo": "Acessórios",
+  "marca": "ECF",
+  "pagina": 19,
+  "imagem": "ecfrj20a.webp",
+  "dim": [
+   331,
+   159
+  ],
+  "specs": [
+   [
+    "Capacidade",
+    "9.0 T"
+   ],
+   [
+    "Altura máx. elevação c/ adaptadores",
+    "1079 mm"
+   ],
+   [
+    "Altura mín.",
+    "370 mm"
+   ],
+   [
+    "Largura total",
+    "648 mm"
+   ]
+  ],
+  "pontos": [
+   "Bomba hidropneumática",
+   "Adaptadores de extensão de 3\" e 6\" incluídos",
+   "Estrutura de tesoura reforçada"
+  ]
+ },
+ {
+  "slug": "ecfrj8a",
+  "refs": [
+   {
+    "ref": "ECFRJ8A",
+    "nota": ""
+   }
+  ],
+  "titulo": "Travessa elevatória 3,5 T",
+  "categoria": "elevadores",
+  "tipo": "Acessórios",
+  "marca": "ECF",
+  "pagina": 19,
+  "imagem": "ecfrj8a.webp",
+  "dim": [
+   331,
+   159
+  ],
+  "specs": [
+   [
+    "Capacidade",
+    "3.5 T"
+   ],
+   [
+    "Altura máx. elevação c/ adaptadores",
+    "716 mm"
+   ],
+   [
+    "Altura mín.",
+    "260 mm"
+   ],
+   [
+    "Largura total",
+    "545 mm"
+   ]
+  ],
+  "pontos": [
+   "Bomba hidropneumática",
+   "Adaptadores de extensão de 2.5\" e 5\" incluídos",
+   "Estrutura de tesoura reforçada",
+   "Braços telescópicos"
+  ]
+ },
+ {
+  "slug": "ecf9685yw",
+  "refs": [
+   {
+    "ref": "ECF9685YW",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de 4 colunas independentes 8,5 T",
+  "categoria": "elevadores",
+  "tipo": "Colunas independentes",
+  "marca": "ECF",
+  "pagina": 19,
+  "imagem": "ecf9685yw.webp",
+  "dim": [
+   135,
+   240
+  ],
+  "capacidade": 8.5,
+  "specs": [
+   [
+    "Capacidade de elevação p/ coluna",
+    "5.5 T / 8.5 T"
+   ]
+  ],
+  "pontos": [
+   "Unidade de potência DC com comunicação sem fios",
+   "Sistema avançado com variação automática de velocidade de elevação/descida, garantindo super sincronização de todas as colunas",
+   "Cada coluna pode ser definida como principal",
+   "Ecrã tátil",
+   "Garfos ajustáveis",
+   "Paragem de segurança em caso de avaria",
+   "Podem ser ligadas por cabos se necessário"
+  ]
+ },
+ {
+  "slug": "ecf9625",
+  "refs": [
+   {
+    "ref": "ECF9625",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador monocoluna 2,5 T",
+  "categoria": "elevadores",
+  "tipo": "Monocoluna",
+  "marca": "ECF",
+  "pagina": 20,
+  "imagem": "ecf9625.webp",
+  "dim": [
+   260,
+   258
+  ],
+  "capacidade": 2.5,
+  "specs": [
+   [
+    "Capacidade",
+    "2.5 T"
+   ],
+   [
+    "Altura máx. elevação",
+    "1870 mm"
+   ],
+   [
+    "Altura mín.",
+    "115 mm"
+   ],
+   [
+    "Altura total",
+    "2602 mm"
+   ],
+   [
+    "Potência do motor",
+    "3.5 HP | 380 V | 50 Hz"
+   ],
+   [
+    "Peso",
+    "950 kg"
+   ]
+  ],
+  "pontos": [
+   "Monofásico",
+   "Versão móvel ou versão estacionária se ancorada ao chão",
+   "Trancas mecânicas com engate e libertação automática",
+   "Proteção por válvula de sobrecarga",
+   "Controlo de segurança 24 V"
+  ]
+ },
+ {
+  "slug": "bsr",
+  "refs": [
+   {
+    "ref": "BSR",
+    "nota": ""
+   }
+  ],
+  "titulo": "Elevador de tesoura móvel com rodízios 3 T",
+  "categoria": "elevadores",
+  "tipo": "Tesoura",
+  "marca": "CMO",
+  "pagina": 21,
+  "imagem": "bsr.webp",
+  "dim": [
+   321,
+   256
+  ],
+  "capacidade": 3.0,
+  "specs": [
+   [
+    "Capacidade",
+    "3 T"
+   ],
+   [
+    "Altura",
+    "100-1000 mm"
+   ],
+   [
+    "Largura",
+    "1000-1860 mm"
+   ],
+   [
+    "Comprimento",
+    "1880 mm"
+   ],
+   [
+    "Bomba",
+    "300 bar"
+   ],
+   [
+    "Altura dos calços",
+    "60 mm"
+   ],
+   [
+    "Peso",
+    "440 kg"
+   ]
+  ],
+  "pontos": [
+   "Sistema de pistões de dupla ação",
+   "4 rodízios giratórios"
+  ]
+ },
+ {
+  "slug": "1903305",
+  "refs": [
+   {
+    "ref": "1903305",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de equilibrar pneus SL44",
+  "categoria": "pneus",
+  "tipo": "Equilibrar",
+  "marca": "Giuliano",
+  "pagina": 6,
+  "imagem": "1903305.webp",
+  "dim": [
+   182,
+   257
+  ],
+  "specs": [
+   [
+    "Peso máx. do pneu",
+    "75 kg"
+   ],
+   [
+    "Diâmetro máx. do pneu",
+    "1100 mm"
+   ],
+   [
+    "Diâmetro da jante",
+    "10\"- 30\""
+   ],
+   [
+    "Largura da jante",
+    "1.5\" - 20\""
+   ],
+   [
+    "Alimentação",
+    "230 V ~ 1Ph"
+   ],
+   [
+    "Ciclos de tempo",
+    "4.7 seg"
+   ],
+   [
+    "Velocidade de calibração",
+    "< 150 rpm"
+   ],
+   [
+    "Precisão de medição",
+    "+/- 1 g"
+   ],
+   [
+    "Peso",
+    "85 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "1100x1100x1500"
+   ]
+  ],
+  "pontos": [
+   "Tamanho compacto, tecnologia de ponta e facilidade de utilização",
+   "Programas para selecionar os melhores planos de correção para qualquer tipo e formato de aro de liga",
+   "Largura do aro sugerida automaticamente com base no diâmetro e distância medidos",
+   "Software avançado para futuras atualizações",
+   "Painel de controlo intuitivo e fácil de usar",
+   "Reconhecimento automático do programa de trabalho",
+   "Um prático elevador de rodas reduz o esforço e aumenta a produtividade (opcional)"
+  ]
+ },
+ {
+  "slug": "1903430",
+  "refs": [
+   {
+    "ref": "1903430",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de equilibrar pneus P52 PRO",
+  "categoria": "pneus",
+  "tipo": "Equilibrar",
+  "marca": "Giuliano",
+  "pagina": 6,
+  "imagem": "1903430.webp",
+  "dim": [
+   196,
+   267
+  ],
+  "specs": [
+   [
+    "Peso máx. do pneu",
+    "75 kg"
+   ],
+   [
+    "Diâmetro máx. do pneu",
+    "1100 mm"
+   ],
+   [
+    "Diâmetro da jante",
+    "10\"- 30\""
+   ],
+   [
+    "Largura da jante",
+    "1.5\" - 20\""
+   ],
+   [
+    "Alimentação",
+    "230 V ~ 1Ph"
+   ],
+   [
+    "Ciclos de tempo",
+    "4.7 seg"
+   ],
+   [
+    "Velocidade de calibração",
+    "< 150 rpm"
+   ],
+   [
+    "Precisão de medição",
+    "+/- 1 g"
+   ],
+   [
+    "Pressão de trabalho",
+    "8-10 bar"
+   ],
+   [
+    "Peso",
+    "95 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "1350x1150x1440-1540"
+   ]
+  ],
+  "pontos": [
+   "Medição automática do diâmetro da roda e da distância",
+   "Arranque e paragem automáticos",
+   "Equilibragem estática e dinâmica. Função OPTIMACH",
+   "Autodiagnóstico e autocalibração",
+   "Otimização do desequilíbrio estático",
+   "Sistema CLIP para aplicação de pesos autocolantes",
+   "Completo com proteção de roda, cones e porca de aperto rápido",
+   "Linha laser para posicionamento exato dos pesos adesivos (opcional)"
+  ]
+ },
+ {
+  "slug": "1903316",
+  "refs": [
+   {
+    "ref": "1903316",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de equilibrar pneus P40",
+  "categoria": "pneus",
+  "tipo": "Equilibrar",
+  "marca": "Giuliano",
+  "pagina": 7,
+  "imagem": "1903316.webp",
+  "dim": [
+   184,
+   259
+  ],
+  "specs": [
+   [
+    "Peso máx. do pneu",
+    "75 kg"
+   ],
+   [
+    "Diâmetro máx. do pneu",
+    "1100 mm"
+   ],
+   [
+    "Diâmetro da jante",
+    "10\"- 30\""
+   ],
+   [
+    "Largura da jante",
+    "1.5\" - 20\""
+   ],
+   [
+    "Alimentação",
+    "230 V ~ 1Ph"
+   ],
+   [
+    "Ciclos de tempo",
+    "4.7 seg"
+   ],
+   [
+    "Velocidade de calibração",
+    "< 150 rpm"
+   ],
+   [
+    "Precisão de medição",
+    "+/- 1 g"
+   ],
+   [
+    "Peso",
+    "88 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "1200x1300x1650"
+   ]
+  ],
+  "pontos": [
+   "Visor duplo de LED",
+   "Medidor automático 2D de diâmetro e distância da roda",
+   "Início e paragem automáticos",
+   "Travão de pedal",
+   "Auto diagnóstico e autocalibração",
+   "Software OPTIMACH",
+   "Largura do aro sugerida automaticamente",
+   "Modo de auto seleção",
+   "Completa com protetor de roda, cones e porca de fixação rápida manual"
+  ]
+ },
+ {
+  "slug": "1903428",
+  "refs": [
+   {
+    "ref": "1903428",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de equilibrar pneus P44",
+  "categoria": "pneus",
+  "tipo": "Equilibrar",
+  "marca": "Giuliano",
+  "pagina": 7,
+  "imagem": "1903428.webp",
+  "dim": [
+   191,
+   261
+  ],
+  "specs": [
+   [
+    "Peso máx. do pneu",
+    "75 kg"
+   ],
+   [
+    "Diâmetro máx. do pneu",
+    "1100 mm"
+   ],
+   [
+    "Diâmetro da jante",
+    "10\"- 30\""
+   ],
+   [
+    "Largura da jante",
+    "1.5\" - 20\""
+   ],
+   [
+    "Alimentação",
+    "230 V ~ 1Ph"
+   ],
+   [
+    "Ciclos de tempo",
+    "4.7 seg"
+   ],
+   [
+    "Velocidade de calibração",
+    "< 150 rpm"
+   ],
+   [
+    "Precisão de medição",
+    "+/- 1 g"
+   ],
+   [
+    "Peso",
+    "114 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "1350x1150x1280-1540"
+   ]
+  ],
+  "pontos": [
+   "Máq. de equilibrar eletrónica 3D",
+   "Visor digital duplo LED",
+   "Sistema automático de aquisição de dados 3D (distância, diâmetro e largura do aro)",
+   "Linha laser integrada para indicação do ponto exato de aplicação dos pesos",
+   "Iluminação interna em LED",
+   "Travagem automática na posição de colocação dos pesos",
+   "Auto diagnóstico e autocalibração",
+   "Software OPTIMACH",
+   "Completa com protetor de roda, cones e porca de fixação rápida manual"
+  ]
+ },
+ {
+  "slug": "0652549",
+  "refs": [
+   {
+    "ref": "0652549",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de desmontar/montar pneus SL22",
+  "categoria": "pneus",
+  "tipo": "Desmontar ligeiros",
+  "marca": "Giuliano",
+  "pagina": 7,
+  "imagem": "0652549.webp",
+  "dim": [
+   143,
+   271
+  ],
+  "oferta": "Oferta: calibrador TG-3",
+  "specs": [
+   [
+    "Fixação exterior",
+    "10\"-22\""
+   ],
+   [
+    "Fixação interior",
+    "12\"-24\""
+   ],
+   [
+    "Diâmetro máximo do pneu",
+    "1010 mm (39\")"
+   ],
+   [
+    "Largura máxima do pneu",
+    "390 mm (15\")"
+   ],
+   [
+    "Força do cilindro descolador de talão a 10 bar",
+    "30800 N"
+   ],
+   [
+    "Pressão de funcionamento",
+    "10 bar (145 psi)"
+   ],
+   [
+    "Alimentação",
+    "400 V - 2Ph"
+   ],
+   [
+    "Velocidade de rotação do prato",
+    "7 rpm x 1"
+   ],
+   [
+    "Potência do motor",
+    "0,55 kW"
+   ],
+   [
+    "Pressão de insuflação do pneu pré-ajustada",
+    "3,5 bar (50 psi)"
+   ],
+   [
+    "Peso",
+    "220 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "1240x1740x2010"
+   ]
+  ],
+  "pontos": [
+   "Torre basculante, braço horizontal deslizante com braço de acionamento ø 41 mm",
+   "Cilindro de duplo efeito para descolar talões ø 200 mm, fabricado em alumínio",
+   "Chassi reforçado",
+   "Tampo da mesa com espessura de 12 mm",
+   "Cabeça de montagem concebida para aplicações em pneus normais e de baixo perfil",
+   "Indicador de enchimento CE"
+  ]
+ },
+ {
+  "slug": "1902937",
+  "refs": [
+   {
+    "ref": "1902937",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de equilibrar pneus S835",
+  "categoria": "pneus",
+  "tipo": "Equilibrar",
+  "marca": "Giuliano",
+  "pagina": 7,
+  "imagem": "1902937.webp",
+  "dim": [
+   156,
+   201
+  ],
+  "specs": [
+   [
+    "Peso máx. do pneu",
+    "75 kg"
+   ],
+   [
+    "Diâmetro máx. do pneu",
+    "1100 mm"
+   ],
+   [
+    "Diâmetro da jante",
+    "10\"- 30\""
+   ],
+   [
+    "Largura da jante",
+    "1.5\" - 20\""
+   ],
+   [
+    "Alimentação",
+    "230 V ~ 1Ph"
+   ],
+   [
+    "Ciclos de tempo",
+    "4.7 seg"
+   ],
+   [
+    "Velocidade de calibração",
+    "< 150 rpm"
+   ],
+   [
+    "Precisão de medição",
+    "+/- 1 g"
+   ],
+   [
+    "Peso",
+    "102 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "1350x1150x1440-1540"
+   ]
+  ],
+  "pontos": [
+   "Equilibrador de pneus digital eletrónico 3D com monitor TFT HD, sonar sem contacto, linha laser e luz LED",
+   "Entrada de dados superautomática em 3D através de medidor de distância e diâmetro e sonar sem contacto para a largura do aro (sem calibrador manual de largura do aro). Software preciso, fiável e fácil de usar",
+   "Todos os dados são introduzidos automaticamente, e a colocação do peso guiada a laser elimina qualquer possibilidade de erro humano",
+   "Completa com todos os programas de trabalho para aros de aço e alumínio, incluindo programas especiais para um ciclo de balanceamento mais fácil e rápido",
+   "Gráficos atraentes, display TFT brilhante e colorido, software atualizado para uma excelente experiência",
+   "Um prático elevador de rodas reduz o esforço e aumenta a produtividade (opcional)"
+  ]
+ },
+ {
+  "slug": "0652550",
+  "refs": [
+   {
+    "ref": "0652550",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de desmontar/montar pneus SL22 PRO",
+  "categoria": "pneus",
+  "tipo": "Desmontar ligeiros",
+  "marca": "Giuliano",
+  "pagina": 7,
+  "imagem": "0652550.webp",
+  "dim": [
+   175,
+   227
+  ],
+  "oferta": "Oferta: calibrador TG-3",
+  "specs": [
+   [
+    "Fixação exterior",
+    "10\"-22\""
+   ],
+   [
+    "Fixação interior",
+    "12\"-24\""
+   ],
+   [
+    "Diâmetro máximo do pneu",
+    "1010 mm (39\")"
+   ],
+   [
+    "Largura máxima do pneu",
+    "390 mm (15\")"
+   ],
+   [
+    "Força do cilindro descolador de talão a 10 bar",
+    "30800 N"
+   ],
+   [
+    "Pressão de funcionamento",
+    "10 bar (145 psi)"
+   ],
+   [
+    "Alimentação",
+    "400 V - 3Ph/2Vel"
+   ],
+   [
+    "Velocidade de rotação do prato",
+    "7-14 rpm x 2"
+   ],
+   [
+    "Potência do motor",
+    "0,9 kW"
+   ],
+   [
+    "Pressão de insuflação do pneu pré-ajustada",
+    "3,5 bar (50 psi)"
+   ],
+   [
+    "Peso",
+    "300 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "1420x1740x2010"
+   ]
+  ],
+  "pontos": [
+   "Torre basculante, braço horizontal deslizante com braço de acionamento ø 41 mm",
+   "Cilindro de duplo efeito para descolar talões ø 200 mm, fabricado em alumínio",
+   "Chassi reforçado",
+   "Tampo da mesa com espessura de 12 mm",
+   "Cabeça de montagem concebida para aplicações em pneus normais e de baixo perfil",
+   "Indicador de enchimento CE",
+   "Equipada com braço de assistência dupla HP4"
+  ]
+ },
+ {
+  "slug": "0203390",
+  "refs": [
+   {
+    "ref": "0203390",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de desmontar/montar pneus S226",
+  "categoria": "pneus",
+  "tipo": "Desmontar ligeiros",
+  "marca": "Giuliano",
+  "pagina": 7,
+  "imagem": "0203390.webp",
+  "dim": [
+   136,
+   284
+  ],
+  "oferta": "Oferta: calibrador TG-3",
+  "specs": [
+   [
+    "Fixação exterior",
+    "10\"-22\""
+   ],
+   [
+    "Fixação interior",
+    "12\"-24\""
+   ],
+   [
+    "Diâmetro máximo do pneu",
+    "1100 mm (43\")"
+   ],
+   [
+    "Largura máxima do pneu",
+    "390 mm (15\")"
+   ],
+   [
+    "Força do cilindro descolador de talão a 10 bar",
+    "30800 N"
+   ],
+   [
+    "Pressão de funcionamento",
+    "10 bar (145 psi)"
+   ],
+   [
+    "Alimentação",
+    "400 V - 3Ph 2vel"
+   ],
+   [
+    "Velocidade de rotação do prato",
+    "7 rpm x 2"
+   ],
+   [
+    "Potência do motor",
+    "0,55 kW"
+   ],
+   [
+    "Pressão de insuflação do pneu pré-ajustada",
+    "3,5 bar (50 psi)"
+   ],
+   [
+    "Peso",
+    "225 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "1170x1820x1910"
+   ]
+  ],
+  "pontos": [
+   "Torre basculante, braço horizontal deslizante com braço de acionamento ø 41 mm",
+   "Cilindro de duplo efeito para descolar talões ø 200 mm, fabricado em alumínio",
+   "Chassi reforçado",
+   "Tampo da mesa com espessura de 12 mm",
+   "Cabeça de montagem concebida para aplicações em pneus normais e de baixo perfil",
+   "Caixa de pedal extraível \"Easy Access\" para um serviço rápido"
+  ]
+ },
+ {
+  "slug": "0203388",
+  "refs": [
+   {
+    "ref": "0203388",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de desmontar/montar pneus S225 EVO",
+  "categoria": "pneus",
+  "tipo": "Desmontar ligeiros",
+  "marca": "Giuliano",
+  "pagina": 8,
+  "imagem": "0203388.webp",
+  "dim": [
+   184,
+   231
+  ],
+  "oferta": "Oferta: calibrador TG-3",
+  "specs": [
+   [
+    "Fixação exterior",
+    "10\"-22\""
+   ],
+   [
+    "Fixação interior",
+    "12\"-24\""
+   ],
+   [
+    "Diâmetro máximo do pneu",
+    "1010 mm (39\")"
+   ],
+   [
+    "Largura máxima do pneu",
+    "390 mm (15\")"
+   ],
+   [
+    "Força do cilindro descolador de talão a 10 bar",
+    "30800 N"
+   ],
+   [
+    "Pressão de funcionamento",
+    "10 bar (145 psi)"
+   ],
+   [
+    "Alimentação",
+    "400 V - 3Ph"
+   ],
+   [
+    "Velocidade de rotação do prato",
+    "7 rpm x 1"
+   ],
+   [
+    "Potência do motor",
+    "0,55 kW"
+   ],
+   [
+    "Pressão de insuflação do pneu pré-ajustada",
+    "3,5 bar (50 psi)"
+   ],
+   [
+    "Peso",
+    "310 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "1420x1740x2010"
+   ]
+  ],
+  "pontos": [
+   "Torre basculante, braço horizontal deslizante com braço de acionamento ø 41 mm",
+   "Cilindro de duplo efeito para descolar talões ø 200 mm, fabricado em alumínio",
+   "Chassi e torre reforçados",
+   "Tampo da mesa com espessura de 12 mm",
+   "Cabeça de montagem concebida para aplicações em pneus normais e de baixo perfil",
+   "Equipada com braço de assistência dupla leve (HP padrão)",
+   "Velocidade de rotação dupla com insuflação dos pneus por pedal",
+   "Sistema de insuflação sem câmara de ar GUN (opcional)"
+  ]
+ },
+ {
+  "slug": "0203381",
+  "refs": [
+   {
+    "ref": "0203381",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de desmontar/montar pneus S228 PRO",
+  "categoria": "pneus",
+  "tipo": "Desmontar ligeiros",
+  "marca": "Giuliano",
+  "pagina": 8,
+  "imagem": "0203381.webp",
+  "dim": [
+   166,
+   208
+  ],
+  "oferta": "Oferta: calibrador TG-3",
+  "specs": [
+   [
+    "Fixação exterior",
+    "10\"-24\""
+   ],
+   [
+    "Fixação interior",
+    "12\"-26\""
+   ],
+   [
+    "Diâmetro máximo do pneu",
+    "1100 mm (43\")"
+   ],
+   [
+    "Largura máxima do pneu",
+    "415 mm (16\")"
+   ],
+   [
+    "Força do cilindro descolador de talão a 10 bar",
+    "30800 N"
+   ],
+   [
+    "Pressão de funcionamento",
+    "10 bar (145 psi)"
+   ],
+   [
+    "Alimentação",
+    "400 V - 3Ph 2vel"
+   ],
+   [
+    "Velocidade de rotação do prato",
+    "7-14 rpm x 2"
+   ],
+   [
+    "Potência do motor",
+    "0,8/1.1 kW"
+   ],
+   [
+    "Pressão de insuflação do pneu pré-ajustada",
+    "3,5 bar (50 psi)"
+   ],
+   [
+    "Peso",
+    "265 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "1590x1890x2040"
+   ]
+  ],
+  "pontos": [
+   "Torre basculante, braço horizontal deslizante com braço de acionamento ø 41 mm",
+   "Cilindro de duplo efeito para descolar talões ø 200 mm, fabricado em alumínio",
+   "Chassi e torre reforçados",
+   "Tampo da mesa com espessura de 14 mm",
+   "Cabeça de montagem concebida para aplicações em pneus normais e de baixo perfil",
+   "Equipada com braço de assistência dupla leve HP2 e caixa de armazenamento",
+   "Velocidade de rotação dupla com insuflação dos pneus por pedal",
+   "Caixa de pedal extraível \"Easy Access\" para um serviço rápido"
+  ]
+ },
+ {
+  "slug": "0203365i",
+  "refs": [
+   {
+    "ref": "0203365I",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de desmontar/montar pneus Crossage EVO",
+  "categoria": "pneus",
+  "tipo": "Desmontar ligeiros",
+  "marca": "Giuliano",
+  "pagina": 8,
+  "imagem": "0203365i.webp",
+  "dim": [
+   147,
+   199
+  ],
+  "oferta": "Oferta: calibrador TG-3",
+  "specs": [
+   [
+    "Intervalo de aperto da jante",
+    "10\"-34\""
+   ],
+   [
+    "Diâmetro máximo do pneu",
+    "1200 mm (43\")"
+   ],
+   [
+    "Largura máxima do pneu",
+    "406 mm (16\")"
+   ],
+   [
+    "Força do cilindro descolador de talão a 10 bar",
+    "12037 N"
+   ],
+   [
+    "Pressão de funcionamento",
+    "8-10 bar(116-145Psi)"
+   ],
+   [
+    "Alimentação",
+    "220 V - 1Ph"
+   ],
+   [
+    "Velocidade de rotação do prato",
+    "7-16 rpm x 2"
+   ],
+   [
+    "Potência do motor",
+    "0,75 kW / 2vel"
+   ],
+   [
+    "Pressão de insuflação do pneu pré-ajustada",
+    "3,5 bar (50 psi)"
+   ],
+   [
+    "Peso",
+    "395 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "1980x1880x2300"
+   ]
+  ],
+  "pontos": [
+   "Sistema destalonador de ar com braço/disco duplo",
+   "Os discos destalonadores estão ligeiramente, mas intencionalmente, desalinhados com o centro da jante para ação mais eficaz e rápida e para um destalonamento imediato",
+   "Chassis e torre reforçados",
+   "Sistema de aperto de rodas ultra-rápido, através de cone e eixo com porca Smart Lock",
+   "Equipado com o sistema de montagem/desmontagem QX PLUS",
+   "Dupla velocidade de rotação por pedal",
+   "Enchimento de pneus por pedal",
+   "Equipado com braço de prensagem de talão BP1 Plus (de série), completo com função de armazenamento automático",
+   "Caixa de pedais extraível “Easy Access” para manutenção rápida",
+   "Adequado para elevador de rodas (opcional)",
+   "Adequado para sistema de assentamento de talão de pneus Tubeless (opcional)"
+  ]
+ },
+ {
+  "slug": "0203375i",
+  "refs": [
+   {
+    "ref": "0203375I",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de desmontar/montar pneus SX 119 PRO DUO LNL",
+  "categoria": "pneus",
+  "tipo": "Desmontar ligeiros",
+  "marca": "Giuliano",
+  "pagina": 8,
+  "imagem": "0203375i.webp",
+  "dim": [
+   154,
+   229
+  ],
+  "oferta": "Oferta: calibrador TG-3",
+  "specs": [
+   [
+    "Fixação exterior",
+    "10\"-27\""
+   ],
+   [
+    "Fixação interior",
+    "12\"-29\""
+   ],
+   [
+    "Diâmetro máximo do pneu",
+    "1100 mm (43\")"
+   ],
+   [
+    "Largura máxima do pneu",
+    "415 mm (16\")"
+   ],
+   [
+    "Força do cilindro descolador de talão a 10 bar",
+    "30800 N"
+   ],
+   [
+    "Pressão de funcionamento",
+    "10 bar (145 psi)"
+   ],
+   [
+    "Alimentação",
+    "400 V - 3Ph 2vel"
+   ],
+   [
+    "Velocidade de rotação do prato",
+    "7-14 rpm x 2"
+   ],
+   [
+    "Potência do motor",
+    "0,8/1.1 kW"
+   ],
+   [
+    "Pressão de insuflação do pneu pré-ajustada",
+    "3,5 bar (50 psi)"
+   ],
+   [
+    "Peso",
+    "452 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "1750x1350x2170"
+   ]
+  ],
+  "pontos": [
+   "Torre vertical robusta com braço de operação em paralelogramo e reservatório de ar incorporado. Permite o enchimento de pneus tubeless e o assentamento do talão (opcional), eliminando a necessidade de um reservatório de ar separado",
+   "Chassi reforçado",
+   "PO SYSTEM move automaticamente a pá destalonadora de volta à posição inicial",
+   "Cabeça de montagem concebida para aplicações em pneus normais e de baixo perfil",
+   "HP119 Sistema auxiliar adicional de assistência",
+   "Mesa rotativa com 14 mm de espessura, equipada com sistema de fixação POWERX de quatro cilindros",
+   "Dupla velocidade de rotação através de pedal",
+   "Um elevador de rodas muito prático reduz o esforço e aumenta a produtividade (opcional)"
+  ]
+ },
+ {
+  "slug": "0702984",
+  "refs": [
+   {
+    "ref": "0702984",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de desmontar/montar pneus S557 pesados",
+  "categoria": "pneus",
+  "tipo": "Desmontar pesados",
+  "marca": "Giuliano",
+  "pagina": 8,
+  "imagem": "0702984.webp",
+  "dim": [
+   192,
+   183
+  ],
+  "oferta": "Oferta: calibrador TG-3",
+  "specs": [
+   [
+    "Intervalo de aperto da jante",
+    "13\"-27\""
+   ],
+   [
+    "Diâmetro máximo do pneu",
+    "1600 mm (63\")"
+   ],
+   [
+    "Largura máxima do pneu",
+    "780 mm (16\")"
+   ],
+   [
+    "Força do braço",
+    "18300 N"
+   ],
+   [
+    "Pressão de funcionamento",
+    "130 bar (1885 psi)"
+   ],
+   [
+    "Alimentação",
+    "400 V - 3Ph / 2vel"
+   ],
+   [
+    "Potência do motor da bomba hidráulica",
+    "1.1 kW"
+   ],
+   [
+    "Potência do motor do mandril de fixação",
+    "1.3/1.8 kW"
+   ],
+   [
+    "Peso máximo do pneu",
+    "1500 kg"
+   ],
+   [
+    "Peso",
+    "560 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "1750x1740x1270"
+   ]
+  ],
+  "pontos": [
+   "O mandril de aperto é acionado por um motor elétrico de duas velocidades",
+   "Movimento hidráulico do braço de suporte do mandril de aperto (para cima/para baixo)",
+   "Movimento hidráulico do carro do braço de operação (esquerda-direita)",
+   "Braço de operação e braço do mandril de aperto frente a frente",
+   "Aperto da roda através de mandíbulas totalmente operadas por hidráulica",
+   "Intervalo de aperto do furo central da jante: ø 80 - 700 mm",
+   "Plataforma de baixo perfil facilita a colocação de rodas pesadas",
+   "Botão de emergência na consola de controlo, para parar todas as funções",
+   "Todos os movimentos controlados pela consola e pela caixa de pedais"
+  ]
+ },
+ {
+  "slug": "0702927",
+  "refs": [
+   {
+    "ref": "0702927",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de desmontar/montar pneus S551 XL pesados",
+  "categoria": "pneus",
+  "tipo": "Desmontar pesados",
+  "marca": "Giuliano",
+  "pagina": 8,
+  "imagem": "0702927.webp",
+  "dim": [
+   176,
+   144
+  ],
+  "oferta": "Oferta: calibrador TG-3",
+  "specs": [
+   [
+    "Intervalo de aperto da jante",
+    "14\"-46\""
+   ],
+   [
+    "Diâmetro máximo do pneu",
+    "2300 mm (90.5\")"
+   ],
+   [
+    "Largura máxima do pneu",
+    "1100 mm (16\")"
+   ],
+   [
+    "Força do braço",
+    "26900 N"
+   ],
+   [
+    "Pressão de funcionamento",
+    "130 bar (1885 psi)"
+   ],
+   [
+    "Alimentação",
+    "400 V - 3Ph / 2vel"
+   ],
+   [
+    "Potência do motor da bomba hidráulica",
+    "1.1 kW"
+   ],
+   [
+    "Potência do motor do mandril de fixação",
+    "1.3/1.8 kW"
+   ],
+   [
+    "Peso máximo do pneu",
+    "1500 kg"
+   ],
+   [
+    "Peso",
+    "830 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "2450x2390x1840"
+   ]
+  ],
+  "pontos": [
+   "Movimento hidráulico do braço de suporte do mandril de aperto (para cima/para baixo)",
+   "Movimento hidráulico de deslocamento do carro do braço de operação (esquerda- direita)",
+   "Ferramenta dupla (disco + dedo) com rotação manual",
+   "Aperto da roda através de mandíbulas totalmente operadas por sistema hidráulico",
+   "Braço de operação e braço do mandril de aperto posicionados frente a frente",
+   "Todos os movimentos controlados pela consola e pela caixa de pedais",
+   "Botão de emergência na consola de controlo para parar todas as funções",
+   "Intervalo de aperto do furo central da jante: ø 80 – 1200 mm",
+   "Adequado para instalação de comando à distância (opcional)"
+  ]
+ },
+ {
+  "slug": "rbt-100wl",
+  "refs": [
+   {
+    "ref": "RBT/100WL",
+    "nota": ""
+   }
+  ],
+  "titulo": "Teste de travão e suspensão / alinhamento RBT/100WL",
+  "categoria": "pneus",
+  "tipo": "Alinhamento e travões",
+  "marca": "Giuliano",
+  "pagina": 9,
+  "imagem": "rbt-100wl.webp",
+  "dim": [
+   195,
+   144
+  ],
+  "specs": [
+   [
+    "Peso máx. eixo testado",
+    "4 T"
+   ],
+   [
+    "Peso máx. eixo ao passar",
+    "5 T"
+   ],
+   [
+    "Faixa mín. - máx.",
+    "780-2200 mm"
+   ],
+   [
+    "Coeficiente de fricção (seco/molhado)",
+    ">0.7/>0.6"
+   ],
+   [
+    "Diâmetro dos rolos",
+    "200 mm"
+   ],
+   [
+    "Comprimento do rolo",
+    "680 mm"
+   ],
+   [
+    "Faixa medição da força de travagem",
+    "0-6.5 kN"
+   ],
+   [
+    "Velocidade dos rolos",
+    "5.2 km/h"
+   ],
+   [
+    "Faixa de medição de peso",
+    "0-4 T"
+   ],
+   [
+    "Força de travagem",
+    "2x5.5 kW"
+   ],
+   [
+    "Dimensões (mm)",
+    "2350x670x250"
+   ]
+  ],
+  "pontos": [
+   "Testador de travões de rolos tudo-em-um para automóveis de passageiros, veículos comerciais ligeiros (até 4t por eixo) e veículos de 2 rodas",
+   "Está pronto a usar: basta ligar a fonte de alimentação elétrica e o cabo de saída de dados",
+   "Todos os componentes estão integrados na bancada",
+   "Ecrã táctil sem fios"
+  ]
+ },
+ {
+  "slug": "0703346",
+  "refs": [
+   {
+    "ref": "0703346",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de desmontar/montar pneus S560 pesados",
+  "categoria": "pneus",
+  "tipo": "Desmontar pesados",
+  "marca": "Giuliano",
+  "pagina": 9,
+  "imagem": "0703346.webp",
+  "dim": [
+   191,
+   174
+  ],
+  "oferta": "Oferta: calibrador TG-3",
+  "specs": [
+   [
+    "Intervalo de aperto da jante",
+    "14\"-46\""
+   ],
+   [
+    "Diâmetro máximo do pneu",
+    "2400 mm (94.5\")"
+   ],
+   [
+    "Largura máxima do pneu",
+    "1300 mm (51\")"
+   ],
+   [
+    "Força do braço",
+    "36000 N"
+   ],
+   [
+    "Pressão de funcionamento",
+    "140 bar (2031 psi)"
+   ],
+   [
+    "Alimentação",
+    "400 V - 3Ph / 2vel"
+   ],
+   [
+    "Potência do motor da bomba hidráulica",
+    "1.5 kW"
+   ],
+   [
+    "Potência do motor do mandril de fixação",
+    "1.85/2.5 kW"
+   ],
+   [
+    "Peso máximo do pneu",
+    "1800 kg"
+   ],
+   [
+    "Peso",
+    "1025 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "2850x2025x1900"
+   ]
+  ],
+  "pontos": [
+   "Movimento hidráulico do braço de suporte do mandril de aperto (para cima/para baixo)",
+   "Movimento hidráulico de deslocamento do carro do braço de operação (esquerda-direita)",
+   "Braço de operação e braço do mandril de aperto posicionados frente a frente",
+   "Intervalo de aperto do furo central da jante: ø 80 – 1200 mm",
+   "A plataforma larga e de perfil baixo facilita o carregamento de rodas pesadas",
+   "Fixação da roda por garras totalmente acionadas por sistema hidráulico",
+   "Botão de emergência na consola de controlo para parar todas as funções",
+   "Todos os movimentos controlados por consola ou pedal",
+   "Adequado para instalação de comando à distância (opcional)"
+  ]
+ },
+ {
+  "slug": "1250017n",
+  "refs": [
+   {
+    "ref": "1250017N",
+    "nota": ""
+   }
+  ],
+  "titulo": "Alinhador de direções 3D CWA23",
+  "categoria": "pneus",
+  "tipo": "Alinhamento e travões",
+  "marca": "Giuliano",
+  "pagina": 9,
+  "imagem": "1250017n.webp",
+  "dim": [
+   219,
+   250
+  ],
+  "specs": [],
+  "pontos": [
+   "Alinhamento de rodas para automóveis de passageiros e veículos comerciais ligeiros (VCL), com imagem em 3D através de câmara e altura variável automática através de feixe de câmara motorizado",
+   "Feixe de câmara motorizado controlado pelo teclado do PC. Rápido e simples",
+   "Adequado para a Indústria 4.0. O Kit da Indústria 4.0 permite partilhar dados e informações recolhidas durante a operação de alinhamento de rodas com o PC da oficina, ajudando a organizar melhor as atividades diárias",
+   "Os dados do veículo, bem como a agenda diária, podem ser armazenados e geridos da forma mais eficiente",
+   "Combinado com imagens instantâneas de câmaras, ajuda a ajustar a posição de alinhamento manualmente sem desperdício de tempo",
+   "O software de gestão com interface amigável orienta os utilizadores passo a passo através de indicações claras e eficientes, permitindo a realização de medições rápidas e livres de erros",
+   "Tecnologia de imagem 3D baseada em visão usando 2 câmaras SI (Imagem Científica) de Alto Desempenho",
+   "Pode ser operado a partir de um PC com o Microsoft Windows, o sistema operativo mais difundido e compatível do mercado"
+  ]
+ },
+ {
+  "slug": "ecf302",
+  "refs": [
+   {
+    "ref": "ECF302",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de desmontar/montar pneus pesados 14\"-27\"",
+  "categoria": "pneus",
+  "tipo": "Desmontar pesados",
+  "marca": "ECF",
+  "pagina": 9,
+  "imagem": "ecf302.webp",
+  "dim": [
+   236,
+   139
+  ],
+  "oferta": "Oferta: calibrador TG-3",
+  "specs": [
+   [
+    "Capacidade de fixação",
+    "14\"-27\""
+   ],
+   [
+    "Diâmetro máximo do pneu",
+    "1600 mm (63\")"
+   ],
+   [
+    "Largura máxima do pneu",
+    "780 mm (31\")"
+   ],
+   [
+    "Torque máximo",
+    "1450 Nm"
+   ],
+   [
+    "Pressão de funcionamento",
+    "130 bar"
+   ],
+   [
+    "Força de destalonamento",
+    "1900 kg"
+   ],
+   [
+    "Potência motor da bomba hidráulica",
+    "1.1 kW 3Ph"
+   ],
+   [
+    "Motor c/ 2 velocidades",
+    "1.3/1.8 kW 3Ph"
+   ],
+   [
+    "Peso máximo do pneu",
+    "1500 kg"
+   ],
+   [
+    "Peso",
+    "800 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "1170x1330x1270"
+   ]
+  ],
+  "pontos": [
+   "Permite trabalhar com rodas com diâmetro do aro 14\" a 46\" | 56\" com extensões",
+   "Permite trabalhar com rodas com furo e sem furo central",
+   "Permite trabalhar com pneus tubulares ou tubeless",
+   "O potente fuso hidráulico permite bloquear com segurança vários aros em qualquer posição",
+   "Coluna de controlo portátil"
+  ]
+ },
+ {
+  "slug": "ecf303",
+  "refs": [
+   {
+    "ref": "ECF303",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de desmontar/montar pneus pesados 14\"-46\"",
+  "categoria": "pneus",
+  "tipo": "Desmontar pesados",
+  "marca": "ECF",
+  "pagina": 9,
+  "imagem": "ecf303.webp",
+  "dim": [
+   236,
+   157
+  ],
+  "oferta": "Oferta: calibrador TG-3",
+  "specs": [
+   [
+    "Capacidade de fixação",
+    "14\"-46\""
+   ],
+   [
+    "Diâmetro máximo do pneu",
+    "2300 mm (91\")"
+   ],
+   [
+    "Largura máxima do pneu",
+    "1065 mm (42\")"
+   ],
+   [
+    "Torque máximo",
+    "1780 Nm"
+   ],
+   [
+    "Pressão de funcionamento",
+    "130 bar"
+   ],
+   [
+    "Força de destalonamento",
+    "2700 kg"
+   ],
+   [
+    "Potência motor da bomba hidráulica",
+    "1.1 kW 3Ph"
+   ],
+   [
+    "Motor c/ 2 velocidades",
+    "1.3/1.8 kW 3Ph"
+   ],
+   [
+    "Peso máximo do pneu",
+    "1500 kg"
+   ],
+   [
+    "Peso",
+    "940 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "1980x1370x1500"
+   ]
+  ],
+  "pontos": [
+   "Permite trabalhar com rodas com diâmetro do aro 14\" a 46\" | 56\" com extensões",
+   "Permite trabalhar com rodas com furo e sem furo central",
+   "Permite trabalhar com pneus tubulares ou tubeless",
+   "O potente fuso hidráulico permite bloquear com segurança vários aros em qualquer posição",
+   "Coluna de controlo portátil"
+  ]
+ },
+ {
+  "slug": "ecf356",
+  "refs": [
+   {
+    "ref": "ECF356",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de desmontar/montar pneus pesados 14\"-56\"",
+  "categoria": "pneus",
+  "tipo": "Desmontar pesados",
+  "marca": "ECF",
+  "pagina": 10,
+  "imagem": "ecf356.webp",
+  "dim": [
+   229,
+   154
+  ],
+  "oferta": "Oferta: calibrador TG-3",
+  "specs": [
+   [
+    "Capacidade de fixação",
+    "14\"-56\""
+   ],
+   [
+    "Diâmetro máximo do pneu",
+    "2600 mm (103\")"
+   ],
+   [
+    "Largura máxima do pneu",
+    "1500 mm (59\")"
+   ],
+   [
+    "Torque máximo",
+    "3550 Nm"
+   ],
+   [
+    "Pressão de funcionamento",
+    "130 bar"
+   ],
+   [
+    "Força de destalonamento",
+    "3500 kg"
+   ],
+   [
+    "Potência motor da bomba hidráulica",
+    "4.0 kW"
+   ],
+   [
+    "Motor c/ 2 velocidades",
+    "2.6/3.2 kW"
+   ],
+   [
+    "Peso máximo do pneu",
+    "1700 kg"
+   ],
+   [
+    "Peso",
+    "1600 kg"
+   ],
+   [
+    "Dimensões embalagem (mm)",
+    "2700x1800x1000"
+   ]
+  ],
+  "pontos": [
+   "Adequada para pneus de máquinas agrícolas, camiões, autocarros e tratores",
+   "Cabeçote giratório totalmente automático para montagem e desmontagem, adequado para mais tipos de pneus",
+   "Duas velocidades de rotação",
+   "Várias configurações de fixação",
+   "A estrutura de travamento totalmente automático possui uma grande força e pressão",
+   "A estrutura de assistência hidráulica incorporada faz com que a unidade de remoção de pneus funcione de forma estável"
+  ]
+ },
+ {
+  "slug": "ecf204bgt",
+  "refs": [
+   {
+    "ref": "ECF204BGT",
+    "nota": ""
+   },
+   {
+    "ref": "ECF204BGT+HP1",
+    "nota": "com braço auxiliar para pneus de baixo perfil e Runflat"
+   }
+  ],
+  "titulo": "Máquina de desmontar/montar pneus 12\"-30\"",
+  "categoria": "pneus",
+  "tipo": "Desmontar ligeiros",
+  "marca": "ECF",
+  "pagina": 10,
+  "imagem": "ecf204bgt.webp",
+  "dim": [
+   147,
+   256
+  ],
+  "specs": [
+   [
+    "Capacidade de fixação",
+    "12\"-30\""
+   ],
+   [
+    "Diâmetro máximo do pneu",
+    "1200 mm (47\")"
+   ],
+   [
+    "Largura máxima do pneu",
+    "450 mm (17\")"
+   ],
+   [
+    "Binário máximo do fuso",
+    "1200 Nm"
+   ],
+   [
+    "Pressão de funcionamento",
+    "10 bar"
+   ],
+   [
+    "Força de destalonamento",
+    "3000 kg"
+   ],
+   [
+    "Potência motor",
+    "0.8/1.1 kW"
+   ],
+   [
+    "Peso",
+    "310 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "1280x1850x1970"
+   ]
+  ],
+  "pontos": [
+   "Máquina automática",
+   "Braço vertical basculante c/ comando no pedal",
+   "Prato giratório de 28\"",
+   "Bloqueio pneumático do braço",
+   "Descolador do pneu com cilindro pneumático de duplo efeito",
+   "Prato giratório com dupla velocidade para 3PH",
+   "Unidade de pedais extraível",
+   "Punho calibrador de ar para pneus",
+   "Sistema de tubeless incluído"
+  ]
+ },
+ {
+  "slug": "ecf202bgt",
+  "refs": [
+   {
+    "ref": "ECF202BGT",
+    "nota": ""
+   },
+   {
+    "ref": "ECF202BGT+HP1",
+    "nota": "com braço auxiliar para pneus de baixo perfil e Runflat"
+   }
+  ],
+  "titulo": "Máquina de desmontar/montar pneus 10\"-24\"",
+  "categoria": "pneus",
+  "tipo": "Desmontar ligeiros",
+  "marca": "ECF",
+  "pagina": 10,
+  "imagem": "ecf202bgt.webp",
+  "dim": [
+   151,
+   254
+  ],
+  "specs": [
+   [
+    "Capacidade de fixação",
+    "10\"-24\""
+   ],
+   [
+    "Diâmetro máximo do pneu",
+    "1000 mm (39\")"
+   ],
+   [
+    "Largura máxima do pneu",
+    "340 mm (13\")"
+   ],
+   [
+    "Binário máximo do fuso",
+    "1200 Nm"
+   ],
+   [
+    "Pressão de funcionamento",
+    "10 bar"
+   ],
+   [
+    "Força de destalonamento",
+    "3000 kg"
+   ],
+   [
+    "Potência motor",
+    "0.55/0.75 kW"
+   ],
+   [
+    "Peso",
+    "233 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "1110x1650x1850"
+   ]
+  ],
+  "pontos": [
+   "Máquina automática",
+   "Braço vertical basculante",
+   "Prato giratório de 24\"",
+   "Bloqueio pneumático do braço",
+   "Duas velocidades no pedal",
+   "Unidade de pedais extraível",
+   "Punho calibrador de ar para pneus",
+   "Sistema de tubeless incluído"
+  ]
+ },
+ {
+  "slug": "ecf414a",
+  "refs": [
+   {
+    "ref": "ECF414A",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de equilibrar pneus",
+  "categoria": "pneus",
+  "tipo": "Equilibrar",
+  "marca": "ECF",
+  "pagina": 10,
+  "imagem": "ecf414a.webp",
+  "dim": [
+   188,
+   194
+  ],
+  "specs": [
+   [
+    "Peso máx. do pneu",
+    "75 kg"
+   ],
+   [
+    "Diâmetro máx. do pneu",
+    "1000 mm"
+   ],
+   [
+    "Diâmetro da jante",
+    "12\"- 34\""
+   ],
+   [
+    "Largura da jante",
+    "1.5\" - 20\""
+   ],
+   [
+    "Alimentação",
+    "230 V ~ 1Ph"
+   ],
+   [
+    "Potência do motor",
+    "250 W"
+   ],
+   [
+    "Ciclos de tempo",
+    "9 seg"
+   ],
+   [
+    "Velocidade de calibração",
+    "120 rpm"
+   ],
+   [
+    "Precisão de medição",
+    "+/- 1 g"
+   ],
+   [
+    "Peso",
+    "185 kg"
+   ],
+   [
+    "Dimensões (mm)",
+    "1350x1150x1440-1540"
+   ]
+  ],
+  "pontos": [
+   "Interface de ecrã digital de grandes dimensões",
+   "Travagem automática no ponto de desequilíbrio",
+   "Seleção automática do modo de equilibragem ALU-S ao puxar a régua",
+   "Eliminação do desequilíbrio do eixo através de software",
+   "Medidor 3D por sonar incluído de série",
+   "Proteção da roda fornecida de série",
+   "Modos de equilibragem estática e dinâmica",
+   "Paragem de emergência ao levantar a proteção da roda",
+   "Modo de equilibragem para pneus de motociclos",
+   "Função de divisão para ocultar os pesos atrás dos raios da jante",
+   "Otimização rápida (OPT)",
+   "Visualização das unidades em gramas/onces ou mm/polegadas"
+  ]
+ },
+ {
+  "slug": "ecfdb88",
+  "refs": [
+   {
+    "ref": "ECFDB88",
+    "nota": ""
+   }
+  ],
+  "titulo": "Vulcanizador",
+  "categoria": "pneus",
+  "tipo": "Reparação de pneus",
+  "marca": "ECF",
+  "pagina": 10,
+  "imagem": "ecfdb88.webp",
+  "dim": [
+   132,
+   211
+  ],
+  "specs": [
+   [
+    "Voltagem",
+    "220 V/50 Hz"
+   ],
+   [
+    "Potência",
+    "0.8 kW"
+   ],
+   [
+    "Peso",
+    "50 kg"
+   ],
+   [
+    "Dimensões máx.",
+    "570x280x810"
+   ]
+  ],
+  "pontos": [
+   "Temperatura de vulcanização ajustável"
+  ]
+ },
+ {
+  "slug": "ecftwsa",
+  "refs": [
+   {
+    "ref": "ECFTWSA",
+    "nota": ""
+   }
+  ],
+  "titulo": "Tanque para ensaio e teste de pneus",
+  "categoria": "pneus",
+  "tipo": "Reparação de pneus",
+  "marca": "ECF",
+  "pagina": 10,
+  "imagem": "ecftwsa.webp",
+  "dim": [
+   97,
+   193
+  ],
+  "specs": [
+   [
+    "Diâmetro máx. do pneu",
+    "820 mm"
+   ],
+   [
+    "Altura máx. do pneu",
+    "340 mm"
+   ],
+   [
+    "Pressão de trabalho",
+    "6-8 bar"
+   ],
+   [
+    "Dimensões (mm)",
+    "1100x1200x670"
+   ]
+  ],
+  "pontos": [
+   "Tanque de ensaio para pneus com câmara de ar ou tubeless",
+   "Equipado com controlo de acionamento pneumático para subir e descer a cesta de suporte do pneu",
+   "Cuba em aço com tratamento epóxi no interior"
+  ]
+ },
+ {
+  "slug": "ecf1370bdn",
+  "refs": [
+   {
+    "ref": "ECF1370BDN",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de nitrogénio",
+  "categoria": "pneus",
+  "tipo": "Reparação de pneus",
+  "marca": "ECF",
+  "pagina": 10,
+  "imagem": "ecf1370bdn.webp",
+  "dim": [
+   126,
+   204
+  ],
+  "oferta": "Oferta: calibrador TG-3",
+  "specs": [
+   [
+    "Alimentação",
+    "220 V/50 Hz"
+   ],
+   [
+    "Pureza do nitrogénio",
+    "95-99%"
+   ],
+   [
+    "Pressão de entrada de ar",
+    "9-10 bar"
+   ],
+   [
+    "Compressor de ar requerido",
+    "5.5-7.5 kW, 10 bar"
+   ],
+   [
+    "Pressão de saída do nitrogénio",
+    "1-6 bar"
+   ],
+   [
+    "Capacidade de saída",
+    "50-70L/m"
+   ],
+   [
+    "Capacidade do tanque",
+    "50L"
+   ]
+  ],
+  "pontos": [
+   "Enche pneus com nitrogénio em vez de ar",
+   "Com geração independente de vácuo e dispositivo de insuflação de N2",
+   "Adequado para veículos ligeiros e camiões pequenos",
+   "Fornecido com 2 mangueiras, gerador de vácuo e insuflador de N2"
+  ]
+ },
+ {
+  "slug": "2712019",
+  "refs": [
+   {
+    "ref": "2712019",
+    "nota": ""
+   }
+  ],
+  "titulo": "Focador de faróis 2019",
+  "categoria": "pneus",
+  "tipo": "Alinhamento e travões",
+  "marca": "",
+  "pagina": 12,
+  "imagem": "2712019.webp",
+  "dim": [
+   105,
+   352
+  ],
+  "specs": [],
+  "pontos": [
+   "Alinhador mecânico de feixe de faróis, completo com luxómetro digital graduado e placa de aplicação com espelho",
+   "Ângulo de inclinação ajustável",
+   "Mecanismo de deslizamento preciso composto por guias de nylon autolubrificantes",
+   "Coluna de 170 cm dobrável em duas partes",
+   "Lentes de policarbonato",
+   "Dois fotodiodos verificam a intensidade das luzes de curto e longo alcance",
+   "Nível de bolha integrado"
+  ]
+ },
+ {
+  "slug": "sif2-a-73",
+  "refs": [
+   {
+    "ref": "SIF2/A/73",
+    "nota": "600 kg"
+   },
+   {
+    "ref": "SIF2/73",
+    "nota": "1000 kg"
+   }
+  ],
+  "titulo": "Macaco de fossa 600 / 1000 kg",
+  "categoria": "macacos",
+  "tipo": "Macacos de fossa",
+  "marca": "OMCN",
+  "pagina": 4,
+  "imagem": "sif2-a-73.webp",
+  "dim": [
+   114,
+   229
+  ],
+  "ficha": [
+   867,
+   763
+  ],
+  "specs": [],
+  "pontos": []
+ },
+ {
+  "slug": "sif1-73",
+  "refs": [
+   {
+    "ref": "SIF1/73",
+    "nota": "250 kg"
+   },
+   {
+    "ref": "SIF1/A/73",
+    "nota": "400 kg"
+   }
+  ],
+  "titulo": "Macaco de fossa 250 / 400 kg",
+  "categoria": "macacos",
+  "tipo": "Macacos de fossa",
+  "marca": "OMCN",
+  "pagina": 4,
+  "imagem": "sif1-73.webp",
+  "dim": [
+   83,
+   229
+  ],
+  "ficha": [
+   877,
+   608
+  ],
+  "specs": [],
+  "pontos": []
+ },
+ {
+  "slug": "243",
+  "refs": [
+   {
+    "ref": "243",
+    "nota": "1000 kg"
+   },
+   {
+    "ref": "243/A",
+    "nota": "1500 kg"
+   }
+  ],
+  "titulo": "Macaco para caixa de velocidades",
+  "categoria": "macacos",
+  "tipo": "Macacos de fossa",
+  "marca": "OMCN",
+  "pagina": 5,
+  "imagem": "243.webp",
+  "dim": [
+   200,
+   216
+  ],
+  "ficha": [
+   569,
+   642
+  ],
+  "specs": [],
+  "pontos": []
+ },
+ {
+  "slug": "112-s",
+  "refs": [
+   {
+    "ref": "112/S",
+    "nota": ""
+   }
+  ],
+  "titulo": "Macaco de rodas 2 T",
+  "categoria": "macacos",
+  "tipo": "Macacos de rodas",
+  "marca": "OMCN",
+  "pagina": 5,
+  "imagem": "112-s.webp",
+  "dim": [
+   130,
+   218
+  ],
+  "ficha": [
+   810,
+   689
+  ],
+  "specs": [],
+  "pontos": []
+ },
+ {
+  "slug": "122",
+  "refs": [
+   {
+    "ref": "122",
+    "nota": "10 T"
+   },
+   {
+    "ref": "123",
+    "nota": "15 T"
+   },
+   {
+    "ref": "123/A",
+    "nota": "20 T"
+   }
+  ],
+  "titulo": "Macaco de rodas 10 a 20 T",
+  "categoria": "macacos",
+  "tipo": "Macacos de rodas",
+  "marca": "OMCN",
+  "pagina": 5,
+  "imagem": "122.webp",
+  "dim": [
+   190,
+   206
+  ],
+  "ficha": [
+   940,
+   626
+  ],
+  "specs": [],
+  "pontos": []
+ },
+ {
+  "slug": "114",
+  "refs": [
+   {
+    "ref": "114",
+    "nota": "2 T"
+   },
+   {
+    "ref": "116",
+    "nota": "3 T"
+   },
+   {
+    "ref": "118",
+    "nota": "5 T"
+   }
+  ],
+  "titulo": "Macaco de rodas 2 a 5 T",
+  "categoria": "macacos",
+  "tipo": "Macacos de rodas",
+  "marca": "OMCN",
+  "pagina": 5,
+  "imagem": "114.webp",
+  "dim": [
+   140,
+   199
+  ],
+  "ficha": [
+   855,
+   629
+  ],
+  "specs": [],
+  "pontos": []
+ },
+ {
+  "slug": "3010",
+  "refs": [
+   {
+    "ref": "3010",
+    "nota": ""
+   }
+  ],
+  "titulo": "Macaco de rodas para pisos irregulares",
+  "categoria": "macacos",
+  "tipo": "Macacos de rodas",
+  "marca": "OMCN",
+  "pagina": 5,
+  "imagem": "3010.webp",
+  "dim": [
+   188,
+   207
+  ],
+  "ficha": [
+   859,
+   744
+  ],
+  "specs": [],
+  "pontos": []
+ },
+ {
+  "slug": "3000",
+  "refs": [
+   {
+    "ref": "3000",
+    "nota": ""
+   }
+  ],
+  "titulo": "Macaco de rodas nylon Top Line",
+  "categoria": "macacos",
+  "tipo": "Macacos de rodas",
+  "marca": "OMCN",
+  "pagina": 5,
+  "imagem": "3000.webp",
+  "dim": [
+   176,
+   280
+  ],
+  "ficha": [
+   859,
+   749
+  ],
+  "specs": [],
+  "pontos": []
+ },
+ {
+  "slug": "1120e",
+  "refs": [
+   {
+    "ref": "1120E",
+    "nota": ""
+   },
+   {
+    "ref": "1120F",
+    "nota": ""
+   }
+  ],
+  "titulo": "Macaco de rodas 2 T para pisos irregulares",
+  "categoria": "macacos",
+  "tipo": "Macacos de rodas",
+  "marca": "OMCN",
+  "pagina": 6,
+  "imagem": "1120e.webp",
+  "dim": [
+   125,
+   207
+  ],
+  "ficha": [
+   859,
+   689
+  ],
+  "specs": [],
+  "pontos": []
+ },
+ {
+  "slug": "3020",
+  "refs": [
+   {
+    "ref": "3020",
+    "nota": ""
+   }
+  ],
+  "titulo": "Macaco de rodas nylon Top Line",
+  "categoria": "macacos",
+  "tipo": "Macacos de rodas",
+  "marca": "OMCN",
+  "pagina": 6,
+  "imagem": "3020.webp",
+  "dim": [
+   206,
+   258
+  ],
+  "ficha": [
+   859,
+   753
+  ],
+  "specs": [],
+  "pontos": []
+ },
+ {
+  "slug": "250-a",
+  "refs": [
+   {
+    "ref": "250/A",
+    "nota": ""
+   }
+  ],
+  "titulo": "Carro de transporte de viatura",
+  "categoria": "macacos",
+  "tipo": "Transporte de viaturas",
+  "marca": "OMCN",
+  "pagina": 6,
+  "imagem": "250-a.webp",
+  "dim": [
+   270,
+   187
+  ],
+  "ficha": [
+   526,
+   567
+  ],
+  "specs": [
+   [
+    "Capacidade",
+    "800 kg"
+   ]
+  ],
+  "pontos": []
+ },
+ {
+  "slug": "ecfsc600",
+  "refs": [
+   {
+    "ref": "ECFSC600",
+    "nota": "600 kg"
+   },
+   {
+    "ref": "ECFSC1000",
+    "nota": "1 T"
+   }
+  ],
+  "titulo": "Grua articulada 600 kg / 1 T",
+  "categoria": "macacos",
+  "tipo": "Gruas e motores",
+  "marca": "ECF",
+  "pagina": 10,
+  "imagem": "ecfsc600.webp",
+  "dim": [
+   203,
+   226
+  ],
+  "oferta": "Oferta: gambiarra ECFNL",
+  "specs": [],
+  "pontos": [
+   "Libertação manual de segurança para um abaixamento seguro",
+   "Válvula de sobrecarga de segurança incorporada",
+   "5 engrenagens no braço da lança",
+   "Pernas dobráveis em segundos"
+  ]
+ },
+ {
+  "slug": "ecf8009j",
+  "refs": [
+   {
+    "ref": "ECF8009J",
+    "nota": ""
+   }
+  ],
+  "titulo": "Suporte móvel para carros de stand",
+  "categoria": "macacos",
+  "tipo": "Transporte de viaturas",
+  "marca": "ECF",
+  "pagina": 10,
+  "imagem": "ecf8009j.webp",
+  "dim": [
+   224,
+   176
+  ],
+  "specs": [],
+  "pontos": [
+   "Estrutura de armazenamento para organizar e guardar carros de stand de forma eficiente"
+  ]
+ },
+ {
+  "slug": "ecf8012",
+  "refs": [
+   {
+    "ref": "ECF8012",
+    "nota": ""
+   }
+  ],
+  "titulo": "Carro de stand (par)",
+  "categoria": "macacos",
+  "tipo": "Transporte de viaturas",
+  "marca": "ECF",
+  "pagina": 10,
+  "imagem": "ecf8012.webp",
+  "dim": [
+   260,
+   232
+  ],
+  "oferta": "Oferta: pistola de ar",
+  "specs": [
+   [
+    "Capacidade",
+    "680 kg"
+   ],
+   [
+    "Largura máx. do pneu",
+    "12\""
+   ]
+  ],
+  "pontos": [
+   "Dispositivo utilizado para mover e posicionar veículos sem necessidade de elevação",
+   "Vendido ao par"
+  ]
+ },
+ {
+  "slug": "ecfsp15hl",
+  "refs": [
+   {
+    "ref": "ECFSP15HL",
+    "nota": ""
+   }
+  ],
+  "titulo": "Prensa de bancada 15 T",
+  "categoria": "macacos",
+  "tipo": "Prensas",
+  "marca": "ECF",
+  "pagina": 10,
+  "imagem": "ecfsp15hl.webp",
+  "dim": [
+   117,
+   195
+  ],
+  "ficha": [
+   442,
+   494
+  ],
+  "specs": [],
+  "pontos": [
+   "Válvula de segurança",
+   "Guincho com manivela giratória",
+   "Robôs de soldadura",
+   "Estrutura de corte a laser",
+   "Bomba de duas velocidades"
+  ]
+ },
+ {
+  "slug": "ecfs30-2el",
+  "refs": [
+   {
+    "ref": "ECFS30-2EL",
+    "nota": ""
+   }
+  ],
+  "titulo": "Macaco hidropneumático 30 T / 15 T",
+  "categoria": "macacos",
+  "tipo": "Hidropneumáticos",
+  "marca": "ECF",
+  "pagina": 11,
+  "imagem": "ecfs30-2el.webp",
+  "dim": [
+   90,
+   253
+  ],
+  "ficha": [
+   604,
+   582
+  ],
+  "specs": [
+   [
+    "Peso",
+    "34 kg"
+   ]
+  ],
+  "pontos": [
+   "Válvula de desaceleração",
+   "Válvula de sobrecarga de segurança",
+   "Interruptor de retorno automático",
+   "Sistema anti-retorno de óleo"
+  ]
+ },
+ {
+  "slug": "ecfst600",
+  "refs": [
+   {
+    "ref": "ECFST600",
+    "nota": ""
+   }
+  ],
+  "titulo": "Macaco de fossa 600 kg",
+  "categoria": "macacos",
+  "tipo": "Macacos de fossa",
+  "marca": "ECF",
+  "pagina": 11,
+  "imagem": "ecfst600.webp",
+  "dim": [
+   141,
+   254
+  ],
+  "ficha": [
+   511,
+   580
+  ],
+  "specs": [
+   [
+    "Peso",
+    "35 kg"
+   ]
+  ],
+  "pontos": [
+   "Bombas duplas",
+   "2 velocidades",
+   "Válvula de sobrecarga de segurança",
+   "Rodas de nylon de alta resistência",
+   "Ajuste preciso para posicionamento da transmissão",
+   "Bomba operada por pedal"
+  ]
+ },
+ {
+  "slug": "ecfse40-2els",
+  "refs": [
+   {
+    "ref": "ECFSE40-2ELS",
+    "nota": ""
+   }
+  ],
+  "titulo": "Macaco eletro-hidráulico a bateria 40 T / 20 T",
+  "categoria": "macacos",
+  "tipo": "Hidropneumáticos",
+  "marca": "ECF",
+  "pagina": 11,
+  "imagem": "ecfse40-2els.webp",
+  "dim": [
+   94,
+   235
+  ],
+  "ficha": [
+   631,
+   586
+  ],
+  "specs": [
+   [
+    "Altura máx.",
+    "418 mm"
+   ],
+   [
+    "Altura mín.",
+    "150 mm"
+   ],
+   [
+    "Capacidade da bateria",
+    "5000 mAh"
+   ],
+   [
+    "Voltagem",
+    "DC 18 V"
+   ],
+   [
+    "Potência",
+    "450 W"
+   ],
+   [
+    "Energia da bateria",
+    "90 Wh"
+   ],
+   [
+    "Elevação máx.",
+    "40 T:78 mm/20 T:70 mm"
+   ],
+   [
+    "Peso",
+    "42 kg"
+   ],
+   [
+    "Dimensões embalagem",
+    "590x315x315 mm"
+   ]
+  ],
+  "pontos": [
+   "A bateria",
+   "Válvula de desaceleração",
+   "Válvula de sobrecarga de segurança",
+   "O mecanismo de 2 velocidades permite que a barra do pistão encontre uma posição precisa c/ a vel. lenta e se estenda mais rapidamente c/ a vel. alta",
+   "Selos industriais c/ melhor desempenho de vedação"
+  ]
+ },
+ {
+  "slug": "ecfsp30-2",
+  "refs": [
+   {
+    "ref": "ECFSP30-2",
+    "nota": ""
+   }
+  ],
+  "titulo": "Macaco hidropneumático 30 T / 15 T, braço amovível",
+  "categoria": "macacos",
+  "tipo": "Hidropneumáticos",
+  "marca": "ECF",
+  "pagina": 11,
+  "imagem": "ecfsp30-2.webp",
+  "dim": [
+   146,
+   67
+  ],
+  "ficha": [
+   583,
+   583
+  ],
+  "specs": [
+   [
+    "Peso",
+    "32 kg"
+   ]
+  ],
+  "pontos": [
+   "Bombas duplas",
+   "2 velocidades",
+   "Válvula de sobrecarga de segurança",
+   "Rodas de nylon de alta resistência",
+   "Ajuste preciso para posicionamento da transmissão",
+   "Bomba operada por pedal"
+  ]
+ },
+ {
+  "slug": "ecfs80-2j",
+  "refs": [
+   {
+    "ref": "ECFS80-2J",
+    "nota": ""
+   }
+  ],
+  "titulo": "Macaco hidropneumático 80 T / 50 T",
+  "categoria": "macacos",
+  "tipo": "Hidropneumáticos",
+  "marca": "ECF",
+  "pagina": 11,
+  "imagem": "ecfs80-2j.webp",
+  "dim": [
+   151,
+   239
+  ],
+  "ficha": [
+   583,
+   578
+  ],
+  "specs": [
+   [
+    "Peso",
+    "105 kg"
+   ]
+  ],
+  "pontos": [
+   "Bombas duplas",
+   "2 velocidades",
+   "Válvula de sobrecarga de segurança",
+   "Rodas de nylon de alta resistência",
+   "Ajuste preciso para posicionamento da transmissão",
+   "Bomba operada por pedal"
+  ]
+ },
+ {
+  "slug": "ecfs60-3jl",
+  "refs": [
+   {
+    "ref": "ECFS60-3JL",
+    "nota": ""
+   }
+  ],
+  "titulo": "Macaco hidropneumático 60 T / 40 T / 20 T",
+  "categoria": "macacos",
+  "tipo": "Hidropneumáticos",
+  "marca": "ECF",
+  "pagina": 11,
+  "imagem": "ecfs60-3jl.webp",
+  "dim": [
+   158,
+   236
+  ],
+  "ficha": [
+   583,
+   580
+  ],
+  "specs": [
+   [
+    "Peso",
+    "60 kg"
+   ]
+  ],
+  "pontos": [
+   "Bombas duplas",
+   "2 velocidades",
+   "Válvula de sobrecarga de segurança",
+   "Rodas de nylon de alta resistência",
+   "Ajuste preciso para posicionamento da transmissão",
+   "Bomba operada por pedal"
+  ]
+ },
+ {
+  "slug": "ecfs2tel",
+  "refs": [
+   {
+    "ref": "ECFS2TEL",
+    "nota": ""
+   }
+  ],
+  "titulo": "Macaco de rodas 2 T, baixo perfil",
+  "categoria": "macacos",
+  "tipo": "Macacos de rodas",
+  "marca": "ECF",
+  "pagina": 11,
+  "imagem": "ecfs2tel.webp",
+  "dim": [
+   141,
+   219
+  ],
+  "ficha": [
+   582,
+   539
+  ],
+  "oferta": "Oferta: gambiarra ECFNL",
+  "specs": [
+   [
+    "Elevação máx.",
+    "530 mm"
+   ],
+   [
+    "Altura mín.",
+    "75 mm"
+   ],
+   [
+    "Peso",
+    "42 kg"
+   ]
+  ],
+  "pontos": [
+   "Pega de retorno automático",
+   "Bomba dupla",
+   "Sistema de controlo de descida",
+   "Pedal de pé com almofada de borracha para elevação rápida",
+   "Rodas fabricadas em fibra de vidro e nylon"
+  ]
+ },
+ {
+  "slug": "ecfs3tk",
+  "refs": [
+   {
+    "ref": "ECFS3TK",
+    "nota": ""
+   }
+  ],
+  "titulo": "Macaco de rodas 3 T",
+  "categoria": "macacos",
+  "tipo": "Macacos de rodas",
+  "marca": "ECF",
+  "pagina": 11,
+  "imagem": "ecfs3tk.webp",
+  "dim": [
+   135,
+   219
+  ],
+  "ficha": [
+   582,
+   541
+  ],
+  "oferta": "Oferta: gambiarra ECFNL",
+  "specs": [
+   [
+    "Elevação máx.",
+    "510 mm"
+   ],
+   [
+    "Altura mín.",
+    "95 mm"
+   ],
+   [
+    "Peso",
+    "39.5 kg"
+   ]
+  ],
+  "pontos": [
+   "Pega de retorno automático",
+   "Bomba dupla",
+   "Sistema de controlo de descida",
+   "Pedal de pé com almofada de borracha para elevação rápida",
+   "Rodas fabricadas em fibra de vidro e nylon"
+  ]
+ },
+ {
+  "slug": "ecfs2tk",
+  "refs": [
+   {
+    "ref": "ECFS2TK",
+    "nota": ""
+   }
+  ],
+  "titulo": "Macaco de rodas 2 T",
+  "categoria": "macacos",
+  "tipo": "Macacos de rodas",
+  "marca": "ECF",
+  "pagina": 11,
+  "imagem": "ecfs2tk.webp",
+  "dim": [
+   144,
+   236
+  ],
+  "ficha": [
+   582,
+   541
+  ],
+  "oferta": "Oferta: gambiarra ECFNL",
+  "specs": [
+   [
+    "Elevação máx.",
+    "500 mm"
+   ],
+   [
+    "Altura mín.",
+    "75 mm"
+   ],
+   [
+    "Peso",
+    "32.9 kg"
+   ]
+  ],
+  "pontos": [
+   "Pega de retorno automático",
+   "Bomba dupla",
+   "Sistema de controlo de descida",
+   "Pedal de pé com almofada de borracha para elevação rápida",
+   "Rodas fabricadas em fibra de vidro e nylon"
+  ]
+ },
+ {
+  "slug": "ecf9002s",
+  "refs": [
+   {
+    "ref": "ECF9002S",
+    "nota": ""
+   }
+  ],
+  "titulo": "Suporte de motores 250 kg",
+  "categoria": "macacos",
+  "tipo": "Gruas e motores",
+  "marca": "ECF",
+  "pagina": 20,
+  "imagem": "ecf9002s.webp",
+  "dim": [
+   187,
+   214
+  ],
+  "specs": [
+   [
+    "Capacidade",
+    "250 kg"
+   ],
+   [
+    "Dimensões",
+    "1050x700x990 mm"
+   ]
+  ],
+  "pontos": []
+ },
+ {
+  "slug": "ecf54y",
+  "refs": [
+   {
+    "ref": "ECF54Y",
+    "nota": ""
+   }
+  ],
+  "titulo": "Cavalete para pesados 8,5 T",
+  "categoria": "macacos",
+  "tipo": "Cavaletes",
+  "marca": "ECF",
+  "pagina": 20,
+  "imagem": "ecf54y.webp",
+  "dim": [
+   93,
+   232
+  ],
+  "specs": [
+   [
+    "Capacidade",
+    "8.5 T"
+   ],
+   [
+    "Altura",
+    "1370-1970 mm"
+   ],
+   [
+    "Peso",
+    "85 kg"
+   ]
+  ],
+  "pontos": [
+   "Base móvel de duas rodas",
+   "Suporte de 1 eixo ajustável com mola integrada"
+  ]
+ },
+ {
+  "slug": "ecf12003",
+  "refs": [
+   {
+    "ref": "ECF12003",
+    "nota": ""
+   },
+   {
+    "ref": "ECF3D",
+    "nota": "acessório opcional"
+   }
+  ],
+  "titulo": "Plataforma elevatória 1,2 T, 6 calços",
+  "categoria": "macacos",
+  "tipo": "Plataformas elevatórias",
+  "marca": "ECF",
+  "pagina": 20,
+  "imagem": "ecf12003.webp",
+  "dim": [
+   340,
+   274
+  ],
+  "specs": [
+   [
+    "Capacidade",
+    "1.2 T"
+   ],
+   [
+    "Altura máx. elevação",
+    "1840 mm"
+   ],
+   [
+    "Altura mín.",
+    "650 mm"
+   ],
+   [
+    "Comprimento da plataforma",
+    "1290 mm"
+   ],
+   [
+    "Largura da plataforma",
+    "770 mm"
+   ],
+   [
+    "Potência do motor",
+    "0.7 HP | 220 V | 50 Hz"
+   ],
+   [
+    "Peso",
+    "418 kg"
+   ]
+  ],
+  "pontos": [
+   "Monofásica",
+   "6 calços de borracha isolados c/ altura ajustável em 3 níveis",
+   "Interruptor de fim de curso",
+   "Ajuste manual",
+   "Válvula à prova de explosão",
+   "Bomba dupla"
+  ]
+ },
+ {
+  "slug": "ecf7",
+  "refs": [
+   {
+    "ref": "ECF7",
+    "nota": ""
+   },
+   {
+    "ref": "ECF3D",
+    "nota": "acessório opcional"
+   }
+  ],
+  "titulo": "Plataforma elevatória 1,2 T",
+  "categoria": "macacos",
+  "tipo": "Plataformas elevatórias",
+  "marca": "ECF",
+  "pagina": 20,
+  "imagem": "ecf7.webp",
+  "dim": [
+   215,
+   236
+  ],
+  "specs": [
+   [
+    "Capacidade",
+    "1.2 T"
+   ],
+   [
+    "Altura máx. elevação",
+    "1800 mm"
+   ],
+   [
+    "Altura mín.",
+    "800 mm"
+   ],
+   [
+    "Comprimento da plataforma",
+    "1750 mm"
+   ],
+   [
+    "Largura da plataforma",
+    "800 mm"
+   ],
+   [
+    "Potência do motor",
+    "2 HP | 220 V | 50 Hz"
+   ],
+   [
+    "Peso",
+    "720 kg"
+   ]
+  ],
+  "pontos": [
+   "Monofásica",
+   "Capacidade de elevação robusta e ajustes versáteis",
+   "Travão de segurança hidráulico e mecânico",
+   "Travão de subida e de descida",
+   "Ajuste manual",
+   "Plataformas superiores com furação"
+  ]
+ },
+ {
+  "slug": "ecf10002",
+  "refs": [
+   {
+    "ref": "ECF10002",
+    "nota": ""
+   },
+   {
+    "ref": "ECF3D",
+    "nota": "acessório opcional"
+   }
+  ],
+  "titulo": "Plataforma elevatória 1 T",
+  "categoria": "macacos",
+  "tipo": "Plataformas elevatórias",
+  "marca": "ECF",
+  "pagina": 20,
+  "imagem": "ecf10002.webp",
+  "dim": [
+   244,
+   283
+  ],
+  "specs": [
+   [
+    "Capacidade",
+    "1 T"
+   ],
+   [
+    "Altura máx. elevação",
+    "1700 mm"
+   ],
+   [
+    "Comprimento da plataforma",
+    "1200 mm"
+   ],
+   [
+    "Largura da plataforma",
+    "610 mm"
+   ],
+   [
+    "Peso",
+    "190 kg"
+   ]
+  ],
+  "pontos": [
+   "Carrinho com mesa hidráulica",
+   "Tampo elevatório tipo tesoura com acionamento por pedal",
+   "Libertação da pressão na alça",
+   "Plataforma com 8 furações e tapete de borracha"
+  ]
+ },
+ {
+  "slug": "ecf03001",
+  "refs": [
+   {
+    "ref": "ECF03001",
+    "nota": ""
+   }
+  ],
+  "titulo": "Plataforma elevatória 300 kg",
+  "categoria": "macacos",
+  "tipo": "Plataformas elevatórias",
+  "marca": "ECF",
+  "pagina": 20,
+  "imagem": "ecf03001.webp",
+  "dim": [
+   283,
+   312
+  ],
+  "specs": [
+   [
+    "Capacidade",
+    "300 kg"
+   ],
+   [
+    "Altura máx. elevação",
+    "760 mm"
+   ],
+   [
+    "Altura mín.",
+    "270 mm"
+   ],
+   [
+    "Comprimento da plataforma",
+    "810 mm"
+   ],
+   [
+    "Largura da plataforma",
+    "500 mm"
+   ],
+   [
+    "Peso",
+    "61 kg"
+   ]
+  ],
+  "pontos": [
+   "Carrinho com mesa hidráulica",
+   "Tampo elevatório tipo tesoura com acionamento por pedal",
+   "Válvula de descarga localizada na pega"
+  ]
+ },
+ {
+  "slug": "cmopsa-p-rlz",
+  "refs": [
+   {
+    "ref": "CMOPSA.P.RLZ",
+    "nota": ""
+   },
+   {
+    "ref": "PSA.VCE",
+    "nota": "alicate para amortecedor"
+   }
+  ],
+  "titulo": "Prensa desmonta-amortecedores",
+  "categoria": "macacos",
+  "tipo": "Prensas",
+  "marca": "CMO",
+  "pagina": 21,
+  "imagem": "cmopsa-p-rlz.webp",
+  "dim": [
+   175,
+   364
+  ],
+  "specs": [
+   [
+    "Potência de pressão",
+    "4000 kg"
+   ],
+   [
+    "Peso total",
+    "65 kg"
+   ]
+  ],
+  "pontos": [
+   "Prensa para desmontar amortecedores com bomba hidráulica",
+   "PSA.VCE Alicate para amortecedor"
+  ]
+ },
+ {
+  "slug": "ket-ic-2b",
+  "refs": [
+   {
+    "ref": "KET.IC.2B",
+    "nota": ""
+   }
+  ],
+  "titulo": "Prensa a bateria 5 T",
+  "categoria": "macacos",
+  "tipo": "Prensas",
+  "marca": "CMO",
+  "pagina": 21,
+  "imagem": "ket-ic-2b.webp",
+  "dim": [
+   229,
+   176
+  ],
+  "specs": [
+   [
+    "Potência a puxar",
+    "5 T"
+   ],
+   [
+    "Potência a empurrar",
+    "5 T"
+   ],
+   [
+    "Curso do pistão",
+    "130 mm"
+   ],
+   [
+    "Dimensões",
+    "620x420x150 mm"
+   ],
+   [
+    "Peso",
+    "18 kg"
+   ]
+  ],
+  "pontos": [
+   "Operada por bateria eletroenergética",
+   "Sem cabos nem mangueiras hidráulicas",
+   "Pode ser combinada com vasta gama de acessórios opcionais"
+  ]
+ },
+ {
+  "slug": "ecf11057230os",
+  "refs": [
+   {
+    "ref": "ECF11057230OS",
+    "nota": ""
+   }
+  ],
+  "titulo": "Calibrador/insuflador de ar digital para pneus",
+  "categoria": "ar",
+  "tipo": "Enchimento de pneus",
+  "marca": "ECF",
+  "pagina": 13,
+  "imagem": "ecf11057230os.webp",
+  "dim": [
+   103,
+   173
+  ],
+  "specs": [
+   [
+    "Pressão",
+    "0.5-12 bar"
+   ],
+   [
+    "Comprimento da mangueira",
+    "1.5m"
+   ]
+  ],
+  "pontos": []
+ },
+ {
+  "slug": "ecf931bdlx",
+  "refs": [
+   {
+    "ref": "ECF931BDLX",
+    "nota": ""
+   }
+  ],
+  "titulo": "Balança de ar de pedestal",
+  "categoria": "ar",
+  "tipo": "Enchimento de pneus",
+  "marca": "ECF",
+  "pagina": 13,
+  "imagem": "ecf931bdlx.webp",
+  "dim": [
+   43,
+   183
+  ],
+  "specs": [
+   [
+    "Alimentação",
+    "220 V"
+   ],
+   [
+    "Pressão entrada de ar",
+    "4-16 bar"
+   ],
+   [
+    "Pressão de trabalho",
+    "1-13 bar"
+   ],
+   [
+    "Vel. enchimento",
+    "400L/m"
+   ]
+  ],
+  "pontos": [
+   "Tubo de enchimento 10m",
+   "Display led"
+  ]
+ },
+ {
+  "slug": "ecfya016-q15",
+  "refs": [
+   {
+    "ref": "ECFYA016-Q15",
+    "nota": ""
+   }
+  ],
+  "titulo": "Enrolador de ar comprimido",
+  "categoria": "ar",
+  "tipo": "Tratamento e distribuição",
+  "marca": "ECF",
+  "pagina": 13,
+  "imagem": "ecfya016-q15.webp",
+  "dim": [
+   203,
+   163
+  ],
+  "specs": [
+   [
+    "Ligação",
+    "1/4\""
+   ],
+   [
+    "Pressão de trabalho",
+    "10 bar"
+   ]
+  ],
+  "pontos": [
+   "Mangueira de 15m",
+   "Diâmetro interno da mangueira 3/8\" (9.2 mm)",
+   "Inclui tubo de 1.5m para ligar o enrolador à sua fonte"
+  ]
+ },
+ {
+  "slug": "ecf931bd",
+  "refs": [
+   {
+    "ref": "ECF931BD",
+    "nota": ""
+   }
+  ],
+  "titulo": "Balança de ar de parede",
+  "categoria": "ar",
+  "tipo": "Enchimento de pneus",
+  "marca": "ECF",
+  "pagina": 13,
+  "imagem": "ecf931bd.webp",
+  "dim": [
+   71,
+   170
+  ],
+  "specs": [
+   [
+    "Alimentação",
+    "220 V"
+   ],
+   [
+    "Pressão entrada de ar",
+    "4-16 bar"
+   ],
+   [
+    "Pressão de trabalho",
+    "1-13 bar"
+   ],
+   [
+    "Vel. enchimento",
+    "400L/m"
+   ]
+  ],
+  "pontos": [
+   "Tubo de enchimento 10m",
+   "Display led"
+  ]
+ },
+ {
+  "slug": "ecfc150",
+  "refs": [
+   {
+    "ref": "ECFC150",
+    "nota": ""
+   }
+  ],
+  "titulo": "Compressor de parafuso 15 HP",
+  "categoria": "ar",
+  "tipo": "Compressores de parafuso",
+  "marca": "ECF",
+  "pagina": 15,
+  "imagem": "ecfc150.webp",
+  "dim": [
+   166,
+   173
+  ],
+  "specs": [
+   [
+    "Motor",
+    "15 HP"
+   ],
+   [
+    "Potência",
+    "11 kW"
+   ],
+   [
+    "Pressão",
+    "10 bar"
+   ],
+   [
+    "Taxa de fluxo",
+    "1500 L/min"
+   ]
+  ],
+  "pontos": [
+   "380 V/50 Hz-3P",
+   "Com variador"
+  ]
+ },
+ {
+  "slug": "ecfc100",
+  "refs": [
+   {
+    "ref": "ECFC100",
+    "nota": ""
+   }
+  ],
+  "titulo": "Compressor de parafuso 10 HP",
+  "categoria": "ar",
+  "tipo": "Compressores de parafuso",
+  "marca": "ECF",
+  "pagina": 15,
+  "imagem": "ecfc100.webp",
+  "dim": [
+   166,
+   173
+  ],
+  "specs": [
+   [
+    "Motor",
+    "10 HP"
+   ],
+   [
+    "Potência",
+    "7.5 kW"
+   ],
+   [
+    "Pressão",
+    "10 bar"
+   ],
+   [
+    "Taxa de fluxo",
+    "880 L/min"
+   ]
+  ],
+  "pontos": [
+   "380 V/50 Hz-3P",
+   "Com variador"
+  ]
+ },
+ {
+  "slug": "ecfc75",
+  "refs": [
+   {
+    "ref": "ECFC75",
+    "nota": ""
+   }
+  ],
+  "titulo": "Compressor de parafuso 7,5 HP",
+  "categoria": "ar",
+  "tipo": "Compressores de parafuso",
+  "marca": "ECF",
+  "pagina": 15,
+  "imagem": "ecfc75.webp",
+  "dim": [
+   166,
+   173
+  ],
+  "specs": [
+   [
+    "Motor",
+    "7.5 HP"
+   ],
+   [
+    "Potência",
+    "5.5 kW"
+   ],
+   [
+    "Pressão",
+    "10 bar"
+   ],
+   [
+    "Taxa de fluxo",
+    "700 L/min"
+   ]
+  ],
+  "pontos": [
+   "380 V/50 Hz-3P",
+   "Com variador"
+  ]
+ },
+ {
+  "slug": "ecfc55",
+  "refs": [
+   {
+    "ref": "ECFC55",
+    "nota": ""
+   }
+  ],
+  "titulo": "Compressor de parafuso 5,5 HP",
+  "categoria": "ar",
+  "tipo": "Compressores de parafuso",
+  "marca": "ECF",
+  "pagina": 15,
+  "imagem": "ecfc55.webp",
+  "dim": [
+   166,
+   173
+  ],
+  "specs": [
+   [
+    "Motor",
+    "5.5 HP"
+   ],
+   [
+    "Potência",
+    "3.7 kW"
+   ],
+   [
+    "Pressão",
+    "10 bar"
+   ],
+   [
+    "Taxa de fluxo",
+    "500 L/min"
+   ]
+  ],
+  "pontos": [
+   "380 V/50 Hz-3P"
+  ]
+ },
+ {
+  "slug": "ecfc100r270-s",
+  "refs": [
+   {
+    "ref": "ECFC100R270+S",
+    "nota": ""
+   }
+  ],
+  "titulo": "Compressor de parafuso 10 HP com variador, reservatório 270 L e secador",
+  "categoria": "ar",
+  "tipo": "Compressores de parafuso",
+  "marca": "ECF",
+  "pagina": 15,
+  "imagem": "ecfc100r270-s.webp",
+  "dim": [
+   167,
+   183
+  ],
+  "specs": [
+   [
+    "Reservatório",
+    "270 L"
+   ]
+  ],
+  "pontos": [
+   "Compressor de parafuso com variador",
+   "Secador de ar"
+  ]
+ },
+ {
+  "slug": "ecfc75r270-s",
+  "refs": [
+   {
+    "ref": "ECFC75R270+S",
+    "nota": ""
+   }
+  ],
+  "titulo": "Compressor de parafuso 7,5 HP com variador, reservatório 270 L e secador",
+  "categoria": "ar",
+  "tipo": "Compressores de parafuso",
+  "marca": "ECF",
+  "pagina": 15,
+  "imagem": "ecfc75r270-s.webp",
+  "dim": [
+   167,
+   183
+  ],
+  "specs": [
+   [
+    "Reservatório",
+    "270 L"
+   ]
+  ],
+  "pontos": [
+   "Compressor de parafuso com variador",
+   "Secador de ar"
+  ]
+ },
+ {
+  "slug": "ecfc150r270-s",
+  "refs": [
+   {
+    "ref": "ECFC150R270+S",
+    "nota": ""
+   }
+  ],
+  "titulo": "Compressor de parafuso 15 HP com variador, reservatório 270 L e secador",
+  "categoria": "ar",
+  "tipo": "Compressores de parafuso",
+  "marca": "ECF",
+  "pagina": 15,
+  "imagem": "ecfc150r270-s.webp",
+  "dim": [
+   167,
+   183
+  ],
+  "specs": [
+   [
+    "Reservatório",
+    "270 L"
+   ]
+  ],
+  "pontos": [
+   "Compressor de parafuso com variador",
+   "Secador de ar"
+  ]
+ },
+ {
+  "slug": "ecfc200",
+  "refs": [
+   {
+    "ref": "ECFC200",
+    "nota": ""
+   }
+  ],
+  "titulo": "Compressor de parafuso 20 HP",
+  "categoria": "ar",
+  "tipo": "Compressores de parafuso",
+  "marca": "ECF",
+  "pagina": 15,
+  "imagem": "ecfc200.webp",
+  "dim": [
+   166,
+   173
+  ],
+  "specs": [
+   [
+    "Motor",
+    "20 HP"
+   ],
+   [
+    "Potência",
+    "15 kW"
+   ],
+   [
+    "Pressão",
+    "10 bar"
+   ],
+   [
+    "Taxa de fluxo",
+    "1800 L/min"
+   ]
+  ],
+  "pontos": [
+   "380 V/50 Hz-3P",
+   "Com variador"
+  ]
+ },
+ {
+  "slug": "ecf270l",
+  "refs": [
+   {
+    "ref": "ECF270L",
+    "nota": ""
+   }
+  ],
+  "titulo": "Reservatório vertical 270 L",
+  "categoria": "ar",
+  "tipo": "Tratamento e distribuição",
+  "marca": "ECF",
+  "pagina": 15,
+  "imagem": "ecf270l.webp",
+  "dim": [
+   58,
+   171
+  ],
+  "specs": [
+   [
+    "Capacidade",
+    "270 L"
+   ],
+   [
+    "Pressão",
+    "10 bar"
+   ]
+  ],
+  "pontos": [
+   "Para ar comprimido",
+   "Em chapa de aço carbono e soldado por processos automáticos de arco submerso",
+   "Fornecido com manómetro e válvula de segurança"
+  ]
+ },
+ {
+  "slug": "ecfscs958",
+  "refs": [
+   {
+    "ref": "ECFSCS958",
+    "nota": ""
+   }
+  ],
+  "titulo": "Compressor de pistão insonorizado 7,5 HP",
+  "categoria": "ar",
+  "tipo": "Compressores de pistão",
+  "marca": "ECF",
+  "pagina": 15,
+  "imagem": "ecfscs958.webp",
+  "dim": [
+   186,
+   174
+  ],
+  "specs": [
+   [
+    "Pressão",
+    "10 bar"
+   ],
+   [
+    "dB(A)",
+    "65"
+   ],
+   [
+    "Dimensões",
+    "1450x540x1250"
+   ],
+   [
+    "Peso",
+    "217 kg"
+   ]
+  ],
+  "pontos": []
+ },
+ {
+  "slug": "ecfc200r270-s",
+  "refs": [
+   {
+    "ref": "ECFC200R270+S",
+    "nota": ""
+   }
+  ],
+  "titulo": "Compressor de parafuso 20 HP com variador, reservatório 270 L e secador",
+  "categoria": "ar",
+  "tipo": "Compressores de parafuso",
+  "marca": "ECF",
+  "pagina": 15,
+  "imagem": "ecfc200r270-s.webp",
+  "dim": [
+   167,
+   183
+  ],
+  "specs": [
+   [
+    "Reservatório",
+    "270 L"
+   ]
+  ],
+  "pontos": [
+   "Compressor de parafuso com variador",
+   "Secador de ar"
+  ]
+ },
+ {
+  "slug": "ecfab200",
+  "refs": [
+   {
+    "ref": "ECFAB200",
+    "nota": ""
+   }
+  ],
+  "titulo": "Compressor de pistão 3 HP, 200 L",
+  "categoria": "ar",
+  "tipo": "Compressores de pistão",
+  "marca": "ECF",
+  "pagina": 15,
+  "imagem": "ecfab200.webp",
+  "dim": [
+   231,
+   160
+  ],
+  "oferta": "Oferta: pistola de ar ECFB10B",
+  "specs": [
+   [
+    "Motor",
+    "3 HP"
+   ],
+   [
+    "Débito",
+    "350 L/min"
+   ],
+   [
+    "Reservatório",
+    "200 L"
+   ],
+   [
+    "Pressão",
+    "10 bar"
+   ],
+   [
+    "Peso",
+    "102 kg"
+   ],
+   [
+    "Dimensões",
+    "1460x640x1140 mm"
+   ]
+  ],
+  "pontos": [
+   "Monofásico ou Trifásico"
+  ]
+ },
+ {
+  "slug": "ecfab300",
+  "refs": [
+   {
+    "ref": "ECFAB300",
+    "nota": ""
+   }
+  ],
+  "titulo": "Compressor de pistão 5,5 HP, 270 L",
+  "categoria": "ar",
+  "tipo": "Compressores de pistão",
+  "marca": "ECF",
+  "pagina": 15,
+  "imagem": "ecfab300.webp",
+  "dim": [
+   214,
+   182
+  ],
+  "oferta": "Oferta: pistola de ar ECFB10B",
+  "specs": [
+   [
+    "Motor",
+    "5.5 HP"
+   ],
+   [
+    "Débito",
+    "525 L/min"
+   ],
+   [
+    "Reservatório",
+    "270 L"
+   ],
+   [
+    "Pressão",
+    "10 bar"
+   ],
+   [
+    "Peso",
+    "145 kg"
+   ],
+   [
+    "Dimensões",
+    "1600x560x1230 mm"
+   ]
+  ],
+  "pontos": [
+   "Trifásico"
+  ]
+ },
+ {
+  "slug": "ecfab100",
+  "refs": [
+   {
+    "ref": "ECFAB100",
+    "nota": ""
+   }
+  ],
+  "titulo": "Compressor de pistão 2 HP, 100 L",
+  "categoria": "ar",
+  "tipo": "Compressores de pistão",
+  "marca": "ECF",
+  "pagina": 15,
+  "imagem": "ecfab100.webp",
+  "dim": [
+   184,
+   177
+  ],
+  "oferta": "Oferta: pistola de ar ECFB10B",
+  "specs": [
+   [
+    "Motor",
+    "2 HP"
+   ],
+   [
+    "Débito",
+    "250 L/min"
+   ],
+   [
+    "Reservatório",
+    "100 L"
+   ],
+   [
+    "Pressão",
+    "10 bar"
+   ],
+   [
+    "Peso",
+    "62 kg"
+   ],
+   [
+    "Dimensões",
+    "1100x400x830 mm"
+   ]
+  ],
+  "pontos": [
+   "Monofásico"
+  ]
+ },
+ {
+  "slug": "ecftdry30",
+  "refs": [
+   {
+    "ref": "ECFTDRY30",
+    "nota": ""
+   }
+  ],
+  "titulo": "Secador de ar 2350 L/min",
+  "categoria": "ar",
+  "tipo": "Tratamento e distribuição",
+  "marca": "ECF",
+  "pagina": 16,
+  "imagem": "ecftdry30.webp",
+  "dim": [
+   128,
+   165
+  ],
+  "specs": [
+   [
+    "Débito",
+    "2350 L/min"
+   ]
+  ],
+  "pontos": []
+ },
+ {
+  "slug": "ecftdry18",
+  "refs": [
+   {
+    "ref": "ECFTDRY18",
+    "nota": ""
+   }
+  ],
+  "titulo": "Secador de ar 1200 L/min",
+  "categoria": "ar",
+  "tipo": "Tratamento e distribuição",
+  "marca": "ECF",
+  "pagina": 16,
+  "imagem": "ecftdry18.webp",
+  "dim": [
+   128,
+   165
+  ],
+  "specs": [
+   [
+    "Débito",
+    "1200 L/min"
+   ]
+  ],
+  "pontos": []
+ },
+ {
+  "slug": "ecftdry24",
+  "refs": [
+   {
+    "ref": "ECFTDRY24",
+    "nota": ""
+   }
+  ],
+  "titulo": "Secador de ar 1800 L/min",
+  "categoria": "ar",
+  "tipo": "Tratamento e distribuição",
+  "marca": "ECF",
+  "pagina": 16,
+  "imagem": "ecftdry24.webp",
+  "dim": [
+   128,
+   165
+  ],
+  "specs": [
+   [
+    "Débito",
+    "1800 L/min"
+   ]
+  ],
+  "pontos": []
+ },
+ {
+  "slug": "ecftdry12",
+  "refs": [
+   {
+    "ref": "ECFTDRY12",
+    "nota": ""
+   }
+  ],
+  "titulo": "Secador de ar 850 L/min",
+  "categoria": "ar",
+  "tipo": "Tratamento e distribuição",
+  "marca": "ECF",
+  "pagina": 16,
+  "imagem": "ecftdry12.webp",
+  "dim": [
+   128,
+   165
+  ],
+  "specs": [
+   [
+    "Débito",
+    "850 L/min"
+   ]
+  ],
+  "pontos": []
+ },
+ {
+  "slug": "ecffp2000",
+  "refs": [
+   {
+    "ref": "ECFFP2000",
+    "nota": "1 micron"
+   },
+   {
+    "ref": "ECFFD2000",
+    "nota": "0,01 micron"
+   }
+  ],
+  "titulo": "Filtro de linha",
+  "categoria": "ar",
+  "tipo": "Tratamento e distribuição",
+  "marca": "ECF",
+  "pagina": 16,
+  "imagem": "ecffp2000.webp",
+  "dim": [
+   80,
+   247
+  ],
+  "specs": [
+   [
+    "Caudal",
+    "2000 L/min"
+   ],
+   [
+    "Temperatura de entrada",
+    "≤ 80ºC"
+   ],
+   [
+    "Pressão",
+    "10 bar"
+   ]
+  ],
+  "pontos": []
+ },
+ {
+  "slug": "ecf323015",
+  "refs": [
+   {
+    "ref": "ECF323015",
+    "nota": "1/4\""
+   },
+   {
+    "ref": "ECF333015",
+    "nota": "3/8\""
+   }
+  ],
+  "titulo": "Roquete pneumático",
+  "categoria": "ar",
+  "tipo": "Ferramentas pneumáticas",
+  "marca": "ECF",
+  "pagina": 16,
+  "imagem": "ecf323015.webp",
+  "dim": [
+   225,
+   95
+  ],
+  "specs": [
+   [
+    "Rotação em vazio",
+    "350 RPM"
+   ],
+   [
+    "Torque máximo",
+    "40.7 Nm"
+   ],
+   [
+    "Entrada de ar",
+    "1/4\""
+   ],
+   [
+    "Consumo médio de ar",
+    "96 L/min"
+   ],
+   [
+    "Comprimento",
+    "133 mm"
+   ]
+  ],
+  "pontos": [
+   "Pneumático"
+  ]
+ },
+ {
+  "slug": "ecf434010",
+  "refs": [
+   {
+    "ref": "ECF434010",
+    "nota": ""
+   }
+  ],
+  "titulo": "Chave de impacto mini 1/2\"",
+  "categoria": "ar",
+  "tipo": "Ferramentas pneumáticas",
+  "marca": "ECF",
+  "pagina": 16,
+  "imagem": "ecf434010.webp",
+  "dim": [
+   97,
+   191
+  ],
+  "specs": [
+   [
+    "Rotação em vazio",
+    "8.500 RPM"
+   ],
+   [
+    "Encaixe",
+    "1/2\""
+   ],
+   [
+    "Torque máximo",
+    "325 Nm"
+   ],
+   [
+    "Entrada de ar",
+    "1/4\""
+   ],
+   [
+    "Consumo médio de ar",
+    "91 L/min"
+   ],
+   [
+    "Comprimento",
+    "237 mm"
+   ]
+  ],
+  "pontos": [
+   "Pneumática"
+  ]
+ },
+ {
+  "slug": "ecf434015p",
+  "refs": [
+   {
+    "ref": "ECF434015P",
+    "nota": ""
+   }
+  ],
+  "titulo": "Chave de impacto mini 1/2\"",
+  "categoria": "ar",
+  "tipo": "Ferramentas pneumáticas",
+  "marca": "ECF",
+  "pagina": 16,
+  "imagem": "ecf434015p.webp",
+  "dim": [
+   119,
+   216
+  ],
+  "specs": [
+   [
+    "Rotação em vazio",
+    "10.000 RPM"
+   ],
+   [
+    "Encaixe",
+    "1/2\""
+   ],
+   [
+    "Torque máximo",
+    "949 Nm"
+   ],
+   [
+    "Entrada de ar",
+    "1/4\""
+   ],
+   [
+    "Consumo médio de ar",
+    "161 L/min"
+   ],
+   [
+    "Comprimento",
+    "112 mm"
+   ]
+  ],
+  "pontos": [
+   "Pneumática"
+  ]
+ },
+ {
+  "slug": "ecf434019p",
+  "refs": [
+   {
+    "ref": "ECF434019P",
+    "nota": ""
+   }
+  ],
+  "titulo": "Chave de impacto mini 1/2\"",
+  "categoria": "ar",
+  "tipo": "Ferramentas pneumáticas",
+  "marca": "ECF",
+  "pagina": 16,
+  "imagem": "ecf434019p.webp",
+  "dim": [
+   150,
+   183
+  ],
+  "specs": [
+   [
+    "Rotação em vazio",
+    "11.000 RPM"
+   ],
+   [
+    "Encaixe",
+    "1/2\""
+   ],
+   [
+    "Torque máximo",
+    "624 Nm"
+   ],
+   [
+    "Entrada de ar",
+    "1/4\""
+   ],
+   [
+    "Consumo médio de ar",
+    "125 L/min"
+   ],
+   [
+    "Comprimento",
+    "153 mm"
+   ]
+  ],
+  "pontos": [
+   "Pneumática"
+  ]
+ },
+ {
+  "slug": "ecf474059p",
+  "refs": [
+   {
+    "ref": "ECF474059P",
+    "nota": ""
+   }
+  ],
+  "titulo": "Chave de impacto 1\"",
+  "categoria": "ar",
+  "tipo": "Ferramentas pneumáticas",
+  "marca": "ECF",
+  "pagina": 16,
+  "imagem": "ecf474059p.webp",
+  "dim": [
+   158,
+   181
+  ],
+  "specs": [
+   [
+    "Rotação em vazio",
+    "5.500 RPM"
+   ],
+   [
+    "Encaixe",
+    "1\""
+   ],
+   [
+    "Torque máximo",
+    "2.034 Nm"
+   ],
+   [
+    "Entrada de ar",
+    "3/8\""
+   ],
+   [
+    "Consumo médio de ar",
+    "226 L/min"
+   ],
+   [
+    "Comprimento",
+    "223 mm"
+   ]
+  ],
+  "pontos": [
+   "Pneumática"
+  ]
+ },
+ {
+  "slug": "ecf434039p",
+  "refs": [
+   {
+    "ref": "ECF434039P",
+    "nota": ""
+   }
+  ],
+  "titulo": "Chave de impacto 1/2\"",
+  "categoria": "ar",
+  "tipo": "Ferramentas pneumáticas",
+  "marca": "ECF",
+  "pagina": 16,
+  "imagem": "ecf434039p.webp",
+  "dim": [
+   160,
+   184
+  ],
+  "specs": [
+   [
+    "Rotação em vazio",
+    "7.000 RPM"
+   ],
+   [
+    "Encaixe",
+    "1/2\""
+   ],
+   [
+    "Torque máximo",
+    "1.112 Nm"
+   ],
+   [
+    "Entrada de ar",
+    "1/4\""
+   ],
+   [
+    "Consumo médio de ar",
+    "139 L/min"
+   ],
+   [
+    "Comprimento",
+    "183 mm"
+   ]
+  ],
+  "pontos": [
+   "Pneumática"
+  ]
+ },
+ {
+  "slug": "ecf454059p",
+  "refs": [
+   {
+    "ref": "ECF454059P",
+    "nota": ""
+   }
+  ],
+  "titulo": "Chave de impacto 3/4\"",
+  "categoria": "ar",
+  "tipo": "Ferramentas pneumáticas",
+  "marca": "ECF",
+  "pagina": 16,
+  "imagem": "ecf454059p.webp",
+  "dim": [
+   176,
+   192
+  ],
+  "specs": [
+   [
+    "Rotação em vazio",
+    "5.500 RPM"
+   ],
+   [
+    "Encaixe",
+    "3/4\""
+   ],
+   [
+    "Torque máximo",
+    "2.034 Nm"
+   ],
+   [
+    "Entrada de ar",
+    "3/8\""
+   ],
+   [
+    "Consumo médio de ar",
+    "226 L/min"
+   ],
+   [
+    "Comprimento",
+    "215 mm"
+   ]
+  ],
+  "pontos": [
+   "Pneumática"
+  ]
+ },
+ {
+  "slug": "ecf665237c",
+  "refs": [
+   {
+    "ref": "ECF665237C",
+    "nota": "2.5"
+   },
+   {
+    "ref": "ECF665137C",
+    "nota": "5"
+   }
+  ],
+  "titulo": "Lixadora orbital 150 mm",
+  "categoria": "ar",
+  "tipo": "Ferramentas pneumáticas",
+  "marca": "ECF",
+  "pagina": 16,
+  "imagem": "ecf665237c.webp",
+  "dim": [
+   230,
+   146
+  ],
+  "specs": [
+   [
+    "Rotação em vazio",
+    "12.000 RPM"
+   ],
+   [
+    "Tamanho do disco",
+    "150 mm"
+   ],
+   [
+    "Rosca do fuso",
+    "5/16\""
+   ],
+   [
+    "Entrada de ar",
+    "1/4\""
+   ],
+   [
+    "Consumo médio de ar",
+    "175 L/min"
+   ],
+   [
+    "Comprimento",
+    "187 mm"
+   ]
+  ],
+  "pontos": [
+   "Pneumática"
+  ]
+ },
+ {
+  "slug": "ecf474073l",
+  "refs": [
+   {
+    "ref": "ECF474073L",
+    "nota": ""
+   }
+  ],
+  "titulo": "Chave de impacto longa 1\"",
+  "categoria": "ar",
+  "tipo": "Ferramentas pneumáticas",
+  "marca": "ECF",
+  "pagina": 16,
+  "imagem": "ecf474073l.webp",
+  "dim": [
+   214,
+   181
+  ],
+  "specs": [
+   [
+    "Rotação em vazio",
+    "6.000 RPM"
+   ],
+   [
+    "Encaixe",
+    "1\""
+   ],
+   [
+    "Torque máximo",
+    "2.441 Nm"
+   ],
+   [
+    "Entrada de ar",
+    "1/2\""
+   ],
+   [
+    "Consumo médio de ar",
+    "226 L/min"
+   ],
+   [
+    "Comprimento",
+    "466 mm"
+   ]
+  ],
+  "pontos": [
+   "Pneumática"
+  ]
+ },
+ {
+  "slug": "ecf757500",
+  "refs": [
+   {
+    "ref": "ECF757500",
+    "nota": ""
+   }
+  ],
+  "titulo": "Berbequim pneumático",
+  "categoria": "ar",
+  "tipo": "Ferramentas pneumáticas",
+  "marca": "ECF",
+  "pagina": 16,
+  "imagem": "ecf757500.webp",
+  "dim": [
+   193,
+   173
+  ],
+  "specs": [
+   [
+    "Rotação em vazio",
+    "2.000 RPM"
+   ],
+   [
+    "Tamanho do mandril",
+    "10 mm"
+   ],
+   [
+    "Rosca do fuso",
+    "3/8\""
+   ],
+   [
+    "Entrada de ar",
+    "1/4\""
+   ],
+   [
+    "Consumo médio de ar",
+    "113 L/min"
+   ],
+   [
+    "Comprimento",
+    "195 mm"
+   ]
+  ],
+  "pontos": [
+   "Pneumático"
+  ]
+ },
+ {
+  "slug": "ecf5c6192ps",
+  "refs": [
+   {
+    "ref": "ECF5C6192PS",
+    "nota": ""
+   }
+  ],
+  "titulo": "Rebarbadora pneumática 115 mm",
+  "categoria": "ar",
+  "tipo": "Ferramentas pneumáticas",
+  "marca": "ECF",
+  "pagina": 16,
+  "imagem": "ecf5c6192ps.webp",
+  "dim": [
+   226,
+   140
+  ],
+  "specs": [
+   [
+    "Rotação em vazio",
+    "12.000 RPM"
+   ],
+   [
+    "Tamanho do disco de rebarbar",
+    "115 mm"
+   ],
+   [
+    "Rosca do fuso",
+    "3/8\""
+   ],
+   [
+    "Entrada de ar",
+    "1/4\""
+   ],
+   [
+    "Consumo de ar sob carga",
+    "630 L/min"
+   ],
+   [
+    "Comprimento",
+    "239 mm"
+   ]
+  ],
+  "pontos": [
+   "Pneumática"
+  ]
+ },
+ {
+  "slug": "ecfp196600",
+  "refs": [
+   {
+    "ref": "ECFP196600",
+    "nota": ""
+   }
+  ],
+  "titulo": "Bomba de transfega de alavanca para óleo",
+  "categoria": "lubrificacao",
+  "tipo": "Bombas e punhos",
+  "marca": "ECF",
+  "pagina": 13,
+  "imagem": "ecfp196600.webp",
+  "dim": [
+   62,
+   173
+  ],
+  "specs": [],
+  "pontos": [
+   "Aplicação bidões 200L",
+   "Material metal",
+   "Utilização óleos"
+  ]
+ },
+ {
+  "slug": "uk3008",
+  "refs": [
+   {
+    "ref": "UK3008",
+    "nota": ""
+   }
+  ],
+  "titulo": "Bomba elétrica 230 V com contador para AdBlue",
+  "categoria": "lubrificacao",
+  "tipo": "Bombas e punhos",
+  "marca": "",
+  "pagina": 13,
+  "imagem": "uk3008.webp",
+  "dim": [
+   157,
+   156
+  ],
+  "specs": [
+   [
+    "Alimentação",
+    "230 V"
+   ],
+   [
+    "Caudal",
+    "33 L/min"
+   ]
+  ],
+  "pontos": [
+   "Aplicação em reservatórios de 1000L",
+   "Mangueira de 5m",
+   "Contador digital"
+  ]
+ },
+ {
+  "slug": "ecfhy90003",
+  "refs": [
+   {
+    "ref": "ECFHY90003",
+    "nota": ""
+   }
+  ],
+  "titulo": "Bomba manual de alavanca para massa",
+  "categoria": "lubrificacao",
+  "tipo": "Bombas e punhos",
+  "marca": "ECF",
+  "pagina": 13,
+  "imagem": "ecfhy90003.webp",
+  "dim": [
+   164,
+   176
+  ],
+  "specs": [
+   [
+    "Dimensões",
+    "330x55 mm"
+   ],
+   [
+    "Peso",
+    "0.5 kg"
+   ]
+  ],
+  "pontos": []
+ },
+ {
+  "slug": "ecf1785701",
+  "refs": [
+   {
+    "ref": "ECF1785701",
+    "nota": ""
+   }
+  ],
+  "titulo": "Punho para massa 1/4\"",
+  "categoria": "lubrificacao",
+  "tipo": "Bombas e punhos",
+  "marca": "ECF",
+  "pagina": 13,
+  "imagem": "ecf1785701.webp",
+  "dim": [
+   149,
+   207
+  ],
+  "specs": [
+   [
+    "Ligação",
+    "1/4\""
+   ]
+  ],
+  "pontos": [
+   "Com cardan"
+  ]
+ },
+ {
+  "slug": "ecf1700536-r",
+  "refs": [
+   {
+    "ref": "ECF1700536-R",
+    "nota": ""
+   }
+  ],
+  "titulo": "Kit pneumático de massa, bidões de 200 kg",
+  "categoria": "lubrificacao",
+  "tipo": "Kits pneumáticos",
+  "marca": "ECF",
+  "pagina": 13,
+  "imagem": "ecf1700536-r.webp",
+  "dim": [
+   159,
+   229
+  ],
+  "specs": [
+   [
+    "Bomba de massa",
+    "50:1 com 940 mm"
+   ]
+  ],
+  "pontos": [
+   "Carro para bidões de 200 kg",
+   "Punho e cardan",
+   "Mangueira de 1/4\" com enrolador",
+   "Com tampa de 600 mm e prato seguidor de 21.3\"-22.8\""
+  ]
+ },
+ {
+  "slug": "ecfprp01",
+  "refs": [
+   {
+    "ref": "ECFPRP01",
+    "nota": ""
+   }
+  ],
+  "titulo": "Bomba de transfega rotativa nylon para químicos",
+  "categoria": "lubrificacao",
+  "tipo": "Bombas e punhos",
+  "marca": "ECF",
+  "pagina": 13,
+  "imagem": "ecfprp01.webp",
+  "dim": [
+   68,
+   161
+  ],
+  "specs": [],
+  "pontos": [
+   "Aplicação bidões de 200L",
+   "Desenvolvida para transferência substâncias não manuseáveis com bombas tradicionais de ferro fundido ou aço",
+   "Corpo em polipropileno e punho reforçado com 40% de fibra de vidro",
+   "Tubo de sucção roscado em 3 peças com válvula de retenção na entrada do tubo",
+   "Inclui adaptador de 2\" para tambores metálicos e adaptador para tambores de plástico"
+  ]
+ },
+ {
+  "slug": "ecf1700233",
+  "refs": [
+   {
+    "ref": "ECF1700233",
+    "nota": ""
+   }
+  ],
+  "titulo": "Kit pneumático de óleo, bidões de 200 L",
+  "categoria": "lubrificacao",
+  "tipo": "Kits pneumáticos",
+  "marca": "ECF",
+  "pagina": 13,
+  "imagem": "ecf1700233.webp",
+  "dim": [
+   159,
+   236
+  ],
+  "specs": [
+   [
+    "Bomba de óleo",
+    "5:1 com 940 mm"
+   ]
+  ],
+  "pontos": [
+   "Carro para bidões de 200L",
+   "Punho eletrónico",
+   "Mangueira de 1/2\" com enrolador",
+   "Sem tampa para bidão e sem prato seguidor"
+  ]
+ },
+ {
+  "slug": "ecf61501480",
+  "refs": [
+   {
+    "ref": "ECF61501480",
+    "nota": ""
+   }
+  ],
+  "titulo": "Kit pneumático de massa, bidões de 20-60 kg",
+  "categoria": "lubrificacao",
+  "tipo": "Kits pneumáticos",
+  "marca": "ECF",
+  "pagina": 13,
+  "imagem": "ecf61501480.webp",
+  "dim": [
+   134,
+   231
+  ],
+  "specs": [
+   [
+    "Bomba de massa",
+    "50:1"
+   ]
+  ],
+  "pontos": [
+   "Carro para bidões de 20-60 kg",
+   "Punho e cardan",
+   "Mangueira de 1/4\" sem enrolador",
+   "Com tampa de 385 mm e prato seguidor de 370 mm"
+  ]
+ },
+ {
+  "slug": "ecfhc3026",
+  "refs": [
+   {
+    "ref": "ECFHC3026",
+    "nota": ""
+   }
+  ],
+  "titulo": "Aspirador de óleo 30 L",
+  "categoria": "lubrificacao",
+  "tipo": "Aspiradores e aparadeiras",
+  "marca": "ECF",
+  "pagina": 14,
+  "imagem": "ecfhc3026.webp",
+  "dim": [
+   65,
+   172
+  ],
+  "oferta": "Oferta: gambiarra ECFNL",
+  "specs": [
+   [
+    "Pressão de entrada de ar",
+    "6-8 bar"
+   ],
+   [
+    "Ligação",
+    "1/4\""
+   ],
+   [
+    "Velocidade de sucção",
+    "6.5 L/min"
+   ]
+  ],
+  "pontos": [
+   "Tanque com capacidade de 30 L",
+   "Gerador de vácuo",
+   "Sem visor"
+  ]
+ },
+ {
+  "slug": "ecfhg32026",
+  "refs": [
+   {
+    "ref": "ECFHG32026",
+    "nota": ""
+   }
+  ],
+  "titulo": "Dispensador de óleo manual",
+  "categoria": "lubrificacao",
+  "tipo": "Dispensadores",
+  "marca": "ECF",
+  "pagina": 14,
+  "imagem": "ecfhg32026.webp",
+  "dim": [
+   116,
+   175
+  ],
+  "oferta": "Oferta: gambiarra ECFNL",
+  "specs": [],
+  "pontos": [
+   "Tanque com capacidade de 30 L",
+   "Mangueira de abastecimento com 3.5 m de comprimento e 12 mm de diâmetro",
+   "Adequado para óleos com baixa viscosidade"
+  ]
+ },
+ {
+  "slug": "ecf-33026",
+  "refs": [
+   {
+    "ref": "ECF-33026",
+    "nota": ""
+   }
+  ],
+  "titulo": "Dispensador de óleo pneumático",
+  "categoria": "lubrificacao",
+  "tipo": "Dispensadores",
+  "marca": "ECF",
+  "pagina": 14,
+  "imagem": "ecf-33026.webp",
+  "dim": [
+   91,
+   158
+  ],
+  "oferta": "Oferta: gambiarra ECFNL",
+  "specs": [
+   [
+    "Velocidade de entrega",
+    "600g/min"
+   ],
+   [
+    "Pressão máx. trabalho",
+    "4-6 bar"
+   ]
+  ],
+  "pontos": [
+   "Tanque com capacidade de 30 L",
+   "Mangueira de abastecimento com 3.5 m de comprimento e 12 mm de diâmetro"
+  ]
+ },
+ {
+  "slug": "ecf-3027",
+  "refs": [
+   {
+    "ref": "ECF-3027",
+    "nota": ""
+   }
+  ],
+  "titulo": "Aspirador de óleo 30 L com visor",
+  "categoria": "lubrificacao",
+  "tipo": "Aspiradores e aparadeiras",
+  "marca": "ECF",
+  "pagina": 14,
+  "imagem": "ecf-3027.webp",
+  "dim": [
+   65,
+   159
+  ],
+  "oferta": "Oferta: gambiarra ECFNL",
+  "specs": [
+   [
+    "Pressão de entrada de ar",
+    "6-8 bar"
+   ],
+   [
+    "Ligação",
+    "1/4\""
+   ],
+   [
+    "Velocidade de sucção",
+    "6.5 L/min"
+   ]
+  ],
+  "pontos": [
+   "Tanque com capacidade de 30 L",
+   "Gerador de vácuo",
+   "Visor acrílico com capacidade para 9-10 litros"
+  ]
+ },
+ {
+  "slug": "ecf-2097",
+  "refs": [
+   {
+    "ref": "ECF-2097",
+    "nota": "65 litros"
+   },
+   {
+    "ref": "ECF-2197",
+    "nota": "80 litros"
+   }
+  ],
+  "titulo": "Aspirador de óleo com aparadeira e visor",
+  "categoria": "lubrificacao",
+  "tipo": "Aspiradores e aparadeiras",
+  "marca": "ECF",
+  "pagina": 14,
+  "imagem": "ecf-2097.webp",
+  "dim": [
+   90,
+   216
+  ],
+  "oferta": "Oferta: gambiarra ECFNL",
+  "specs": [
+   [
+    "Pressão de entrada de ar",
+    "6-8 bar"
+   ],
+   [
+    "Ligação",
+    "1/4\""
+   ],
+   [
+    "Consumo de ar",
+    "150 L/min"
+   ]
+  ],
+  "pontos": [
+   "Aspiradores pneumáticos",
+   "Com aparadeira e visor",
+   "Visor acrílico com capacidade para 16 litros",
+   "Sondas de sucção com diâmetros diferentes",
+   "Aparadeira ajustável em altura"
+  ]
+ },
+ {
+  "slug": "ecf3285a",
+  "refs": [
+   {
+    "ref": "ECF3285A",
+    "nota": ""
+   }
+  ],
+  "titulo": "Extrator de óleo com aparadeira",
+  "categoria": "lubrificacao",
+  "tipo": "Aspiradores e aparadeiras",
+  "marca": "ECF",
+  "pagina": 14,
+  "imagem": "ecf3285a.webp",
+  "dim": [
+   253,
+   245
+  ],
+  "oferta": "Oferta: gambiarra ECFNL",
+  "specs": [
+   [
+    "Pressão de entrada de ar",
+    "6-8 bar"
+   ],
+   [
+    "Ligação",
+    "1/4\""
+   ],
+   [
+    "Consumo de ar de aproximadamente",
+    "200 L/min"
+   ],
+   [
+    "Volume da bandeja de óleo",
+    "20 L"
+   ]
+  ],
+  "pontos": [
+   "Pneumático",
+   "Tanque com capacidade de 80 L"
+  ]
+ },
+ {
+  "slug": "ecf-2181",
+  "refs": [
+   {
+    "ref": "ECF-2181",
+    "nota": ""
+   }
+  ],
+  "titulo": "Aparadeira de óleo com transfega",
+  "categoria": "lubrificacao",
+  "tipo": "Aspiradores e aparadeiras",
+  "marca": "ECF",
+  "pagina": 14,
+  "imagem": "ecf-2181.webp",
+  "dim": [
+   91,
+   253
+  ],
+  "oferta": "Oferta: gambiarra ECFNL",
+  "specs": [
+   [
+    "Pressão de entrada de ar",
+    "6-8 bar"
+   ],
+   [
+    "Ligação",
+    "1/4\""
+   ],
+   [
+    "Consumo de ar de aproximadamente",
+    "200 L/min"
+   ]
+  ],
+  "pontos": [
+   "Pneumático",
+   "Tanque com capacidade de 70 L",
+   "Aparadeira ajustável em altura"
+  ]
+ },
+ {
+  "slug": "ecf-500",
+  "refs": [
+   {
+    "ref": "ECF-500",
+    "nota": ""
+   }
+  ],
+  "titulo": "Sangrador de travões elétrico",
+  "categoria": "lubrificacao",
+  "tipo": "Travões",
+  "marca": "ECF",
+  "pagina": 14,
+  "imagem": "ecf-500.webp",
+  "dim": [
+   151,
+   177
+  ],
+  "specs": [
+   [
+    "Corrente",
+    "220 V"
+   ],
+   [
+    "Potência",
+    "32 W"
+   ],
+   [
+    "Capacidade do tanque",
+    "5 L"
+   ],
+   [
+    "Pressão de trabalho",
+    "1-2.2 bar"
+   ],
+   [
+    "Comprimento da mangueira",
+    "4m"
+   ]
+  ],
+  "pontos": [
+   "Elétrico",
+   "A substituição do fluido de travões por pressão possibilita a limpeza completa do sistema de travagem, evitando a contaminação por fluido residual",
+   "Duas bombas funcionam em simultâneo, duplicando a velocidade de substituição e evitando o desperdício de fluido de travões",
+   "A velocidade de substituição é ajustável; o sistema desliga automaticamente quando o nível do fluido novo atinge o mínimo, emitindo um sinal de aviso"
+  ]
+ },
+ {
+  "slug": "ecf-68012",
+  "refs": [
+   {
+    "ref": "ECF-68012",
+    "nota": ""
+   }
+  ],
+  "titulo": "Dispensador de massa",
+  "categoria": "lubrificacao",
+  "tipo": "Dispensadores",
+  "marca": "ECF",
+  "pagina": 14,
+  "imagem": "ecf-68012.webp",
+  "dim": [
+   147,
+   265
+  ],
+  "oferta": "Oferta: gambiarra ECFNL",
+  "specs": [
+   [
+    "Capacidade do tanque",
+    "13 kg"
+   ],
+   [
+    "Dimensões do tubo",
+    "1/4\", 2.5m"
+   ],
+   [
+    "Pressão de saída de óleo",
+    "125-140 bar"
+   ]
+  ],
+  "pontos": [
+   "Manual"
+  ]
+ },
+ {
+  "slug": "ecf-432",
+  "refs": [
+   {
+    "ref": "ECF-432",
+    "nota": ""
+   }
+  ],
+  "titulo": "Sangrador de travões pneumático",
+  "categoria": "lubrificacao",
+  "tipo": "Travões",
+  "marca": "ECF",
+  "pagina": 14,
+  "imagem": "ecf-432.webp",
+  "dim": [
+   120,
+   207
+  ],
+  "specs": [
+   [
+    "Pressão de ar de trabalho",
+    "10-30Psi"
+   ],
+   [
+    "Capacidade do tanque",
+    "6 L"
+   ]
+  ],
+  "pontos": [
+   "Pneumático",
+   "Abastece o reservatório do veículo com fluido novo, enquanto o fluido usado é expelido pela válvula de purga devido à pressão gerada pelo próprio equipamento",
+   "Engate rápido de 1/4\"",
+   "Mangueira em poliuretano reforçado com válvula de esfera e engate rápido numa extremidade"
+  ]
+ },
+ {
+  "slug": "ecfkitlub-1",
+  "refs": [
+   {
+    "ref": "ECFKITLUB_1",
+    "nota": ""
+   }
+  ],
+  "titulo": "Kit de óleo: bomba, enrolador, punho e pingadeira",
+  "categoria": "lubrificacao",
+  "tipo": "Kits pneumáticos",
+  "marca": "ECF",
+  "pagina": 14,
+  "imagem": "ecfkitlub-1.webp",
+  "dim": [
+   640,
+   347
+  ],
+  "oferta": "Oferta: gambiarra ECFNL",
+  "specs": [
+   [
+    "Bomba de óleo",
+    "5:1"
+   ]
+  ],
+  "pontos": [
+   "Punho contador digital",
+   "Pingadeira para punho contador",
+   "Enrolador de óleo 1/2\", 15 m"
+  ]
+ },
+ {
+  "slug": "ecfkitlub",
+  "refs": [
+   {
+    "ref": "ECFKITLUB",
+    "nota": ""
+   }
+  ],
+  "titulo": "Kit de massa: bomba, enrolador e punho",
+  "categoria": "lubrificacao",
+  "tipo": "Kits pneumáticos",
+  "marca": "ECF",
+  "pagina": 14,
+  "imagem": "ecfkitlub.webp",
+  "dim": [
+   640,
+   269
+  ],
+  "specs": [
+   [
+    "Bomba para massa",
+    "50:1"
+   ]
+  ],
+  "pontos": [
+   "Punho para massa 1/4\"",
+   "Enrolador de massa 1/4\", 15 m"
+  ]
+ },
+ {
+  "slug": "353",
+  "refs": [
+   {
+    "ref": "353",
+    "nota": ""
+   }
+  ],
+  "titulo": "Prensa de chapeiro Titanik 12 T",
+  "categoria": "chapa",
+  "tipo": "Estiramento e desempeno",
+  "marca": "OMCN",
+  "pagina": 6,
+  "imagem": "353.webp",
+  "dim": [
+   260,
+   158
+  ],
+  "ficha": [
+   525,
+   542
+  ],
+  "specs": [],
+  "pontos": []
+ },
+ {
+  "slug": "ecfira3d",
+  "refs": [
+   {
+    "ref": "ECFIRA3D",
+    "nota": ""
+   }
+  ],
+  "titulo": "Infravermelhos multifunções, 3 lâmpadas (automático)",
+  "categoria": "chapa",
+  "tipo": "Pintura",
+  "marca": "ECF",
+  "pagina": 12,
+  "imagem": "ecfira3d.webp",
+  "dim": [
+   111,
+   191
+  ],
+  "ficha": [
+   907,
+   487
+  ],
+  "specs": [
+   [
+    "Área de cura",
+    "1200x1000"
+   ]
+  ],
+  "pontos": [
+   "Teclas tácteis permitem ajustes de acordo com os requisitos de diferentes camadas de tinta",
+   "Cada emissor pode ser controlado de forma independente",
+   "Função de cura de tinta por ultrassons pulsados",
+   "Intervalo de temperatura ajustável de 40ºC a 100ºC",
+   "Proteção automática contra sobrecarga",
+   "220 V",
+   "3x1100 W",
+   "Temporizador ajustável 0–99min"
+  ]
+ },
+ {
+  "slug": "ecf8000",
+  "refs": [
+   {
+    "ref": "ECF8000",
+    "nota": ""
+   }
+  ],
+  "titulo": "Spotter tira-mossas, regulação analógica",
+  "categoria": "chapa",
+  "tipo": "Spotters e soldadura",
+  "marca": "ECF",
+  "pagina": 12,
+  "imagem": "ecf8000.webp",
+  "dim": [
+   146,
+   236
+  ],
+  "specs": [
+   [
+    "Alimentação",
+    "380 V"
+   ],
+   [
+    "Potência de entrada",
+    "21 kVA"
+   ],
+   [
+    "Corrente de entrada",
+    "55 A"
+   ],
+   [
+    "Corrente máx. saída",
+    "5400 A"
+   ],
+   [
+    "Tensão de saída",
+    "1-13 V"
+   ],
+   [
+    "Faixa tempo soldadura",
+    "0-99s"
+   ]
+  ],
+  "pontos": [
+   "Sistema de controlo por microprocessador permite otimizar os parâmetros de soldadura",
+   "Monitorização automática da tensão da rede elétrica",
+   "Função de teste da pistola de soldadura para avaliar de forma mais completa o estado de utilização do soldador",
+   "Proteção contra sobreaquecimento",
+   "Sistema de ajuste de tempo e potência de alta precisão",
+   "Ecrã digital",
+   "Com várias correntes de soldadura à escolha",
+   "Regulação analógica"
+  ]
+ },
+ {
+  "slug": "ecf9bx",
+  "refs": [
+   {
+    "ref": "ECF9BX",
+    "nota": ""
+   }
+  ],
+  "titulo": "Spotter tira-mossas 220 V",
+  "categoria": "chapa",
+  "tipo": "Spotters e soldadura",
+  "marca": "ECF",
+  "pagina": 12,
+  "imagem": "ecf9bx.webp",
+  "dim": [
+   149,
+   250
+  ],
+  "specs": [
+   [
+    "Alimentação",
+    "220 V"
+   ],
+   [
+    "Potência de entrada",
+    "12.4 kVA"
+   ],
+   [
+    "Corrente de entrada",
+    "32 A"
+   ],
+   [
+    "Corrente máx. saída",
+    "2000 A"
+   ],
+   [
+    "Tensão de saída",
+    "1-13 V"
+   ],
+   [
+    "Faixa tempo soldadura",
+    "0-99s"
+   ]
+  ],
+  "pontos": [
+   "Sistema de controlo por microprocessador permite otimizar os parâmetros de soldadura",
+   "Monitorização automática da tensão da rede elétrica",
+   "Função de teste da pistola de soldadura para avaliar de forma mais completa o estado de utilização do soldador",
+   "Proteção contra sobreaquecimento",
+   "Sistema de controlo digital com saída de potência constante"
+  ]
+ },
+ {
+  "slug": "ecf8l",
+  "refs": [
+   {
+    "ref": "ECF8L",
+    "nota": ""
+   }
+  ],
+  "titulo": "Spotter tira-mossas, regulação digital",
+  "categoria": "chapa",
+  "tipo": "Spotters e soldadura",
+  "marca": "ECF",
+  "pagina": 12,
+  "imagem": "ecf8l.webp",
+  "dim": [
+   100,
+   165
+  ],
+  "specs": [
+   [
+    "Alimentação",
+    "380 V"
+   ],
+   [
+    "Potência de entrada",
+    "21 kVA"
+   ],
+   [
+    "Corrente de entrada",
+    "55 A"
+   ],
+   [
+    "Corrente máx. saída",
+    "5400 A"
+   ],
+   [
+    "Tensão de saída",
+    "1-13 V"
+   ],
+   [
+    "Faixa tempo soldadura",
+    "0-99s"
+   ],
+   [
+    "Dimensões embalagem",
+    "630x520x870 mm"
+   ],
+   [
+    "Peso",
+    "81 kg"
+   ]
+  ],
+  "pontos": [
+   "Sistema de controlo por microprocessador permite otimizar os parâmetros de soldadura",
+   "Monitorização automática da tensão da rede elétrica",
+   "Função de teste da pistola de soldadura para avaliar de forma mais completa o estado de utilização do soldador",
+   "Proteção contra sobreaquecimento",
+   "Sistema de ajuste de tempo e potência de alta precisão",
+   "Ecrã digital",
+   "Com várias correntes de soldadura à escolha",
+   "Regulação digital"
+  ]
+ },
+ {
+  "slug": "ecf9013l",
+  "refs": [
+   {
+    "ref": "ECF9013L",
+    "nota": ""
+   }
+  ],
+  "titulo": "Spotter tira-mossas com carro e acessórios",
+  "categoria": "chapa",
+  "tipo": "Spotters e soldadura",
+  "marca": "ECF",
+  "pagina": 12,
+  "imagem": "ecf9013l.webp",
+  "dim": [
+   124,
+   288
+  ],
+  "specs": [
+   [
+    "Alimentação",
+    "220/380 V"
+   ],
+   [
+    "Potência de entrada",
+    "12 kVA"
+   ],
+   [
+    "Corrente de entrada",
+    "16 A"
+   ]
+  ],
+  "pontos": [
+   "Abas de plástico para puxar",
+   "Martelo pequeno de extração",
+   "Ferramenta para corrigir",
+   "Abas de metal para puxar saliências",
+   "Cabeça de moldagem de Acessórios",
+   "Anel de cabeça de puxar plástico",
+   "Martelo de extração com",
+   "Medidor auto-bloqueante gancho",
+   "Medidor",
+   "Caixa de ferramentas",
+   "Barra de estanho 35 cm",
+   "Pistola de ar quente",
+   "Cabo de ligação do cabo da arma",
+   "Pistola de cola quente",
+   "Extrator rápido com dois",
+   "Lixas suportes",
+   "Extrator rápido",
+   "Sistema de controlo por microprocessador permite otimizar os parâmetros de soldadura",
+   "Monitorização automática da tensão da rede elétrica",
+   "Função de teste da pistola de soldadura para avaliar de forma mais completa o estado de utilização do soldador",
+   "Proteção contra sobreaquecimento",
+   "Função de soldadura automática",
+   "Equipado com puxador especial e martelo deslizante, fácil de usar"
+  ]
+ },
+ {
+  "slug": "ecf9000",
+  "refs": [
+   {
+    "ref": "ECF9000",
+    "nota": ""
+   }
+  ],
+  "titulo": "Spotter tira-mossas, regulação contínua",
+  "categoria": "chapa",
+  "tipo": "Spotters e soldadura",
+  "marca": "ECF",
+  "pagina": 12,
+  "imagem": "ecf9000.webp",
+  "dim": [
+   99,
+   231
+  ],
+  "specs": [
+   [
+    "Alimentação",
+    "380 V"
+   ],
+   [
+    "Potência de entrada",
+    "22 kVA"
+   ],
+   [
+    "Corrente de entrada",
+    "57 A"
+   ],
+   [
+    "Corrente máx. saída",
+    "5800 A"
+   ],
+   [
+    "Tensão de saída",
+    "1-13 V"
+   ],
+   [
+    "Faixa tempo soldadura",
+    "0-99s"
+   ]
+  ],
+  "pontos": [
+   "Sistema de controlo por microprocessador permite otimizar os parâmetros de soldadura",
+   "Monitorização automática da tensão da rede elétrica",
+   "Função de teste da pistola de soldadura para avaliar de forma mais completa o estado de utilização do soldador",
+   "Proteção contra sobreaquecimento",
+   "Sistema de ajuste de tempo e potência de alta precisão",
+   "Ecrã digital",
+   "Regulação contínua da corrente"
+  ]
+ },
+ {
+  "slug": "ecf2270-2e380v",
+  "refs": [
+   {
+    "ref": "ECF2270/2E380V",
+    "nota": "380 V"
+   },
+   {
+    "ref": "ECF2270/2E",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de soldadura MIG",
+  "categoria": "chapa",
+  "tipo": "Spotters e soldadura",
+  "marca": "ECF",
+  "pagina": 13,
+  "imagem": "ecf2270-2e380v.webp",
+  "dim": [
+   141,
+   267
+  ],
+  "specs": [
+   [
+    "Alimentação",
+    "380 V /220 V"
+   ],
+   [
+    "Potência de entrada",
+    "10.6 kVA"
+   ],
+   [
+    "Corrente máx. de entrada",
+    "9.5 A"
+   ],
+   [
+    "Tensão em vazio",
+    "20-30 V"
+   ],
+   [
+    "Ciclo de trabalho",
+    "35%"
+   ],
+   [
+    "Fio utilizado",
+    "0.8-1.0 mm"
+   ],
+   [
+    "Peso",
+    "75 kg"
+   ]
+  ],
+  "pontos": [
+   "Sistema de controlo por microprocessador permite otimizar os parâmetros de soldadura",
+   "Função de deteção automática de tensão",
+   "Função de teste da pistola de soldadura para avaliar de forma mais completa o estado de utilização do soldador",
+   "Proteção contra sobreaquecimento",
+   "Alimentador de arame VPOWER",
+   "Interruptor com função de teste da pistola de solda",
+   "Ecrã digital",
+   "Regulação contínua da corrente"
+  ]
+ },
+ {
+  "slug": "ecf800",
+  "refs": [
+   {
+    "ref": "ECF800",
+    "nota": ""
+   }
+  ],
+  "titulo": "Banca de desempeno (mestra de chassis)",
+  "categoria": "chapa",
+  "tipo": "Estiramento e desempeno",
+  "marca": "ECF",
+  "pagina": 21,
+  "imagem": "ecf800.webp",
+  "dim": [
+   546,
+   437
+  ],
+  "specs": [
+   [
+    "Capacidade",
+    "3.0 T"
+   ],
+   [
+    "Altura máx. elevação",
+    "1700 mm"
+   ],
+   [
+    "Altura mín.",
+    "120 mm"
+   ],
+   [
+    "Comprimento da estrutura",
+    "3350 mm"
+   ],
+   [
+    "Comprimento total da torre de tração",
+    "1240 mm"
+   ],
+   [
+    "Capacidade de tração",
+    "6 kN aprox. 6 T"
+   ]
+  ],
+  "pontos": [
+   "Para reparação rápida de colisões",
+   "Plataforma vertical de elevação hidráulica autotravante, com altura ajustável de 120-1700 mm",
+   "Fixadores principais com movimento em espiral, que mantêm o nível da mandíbula e ajustam rapidamente a altura a diferentes chassis",
+   "Equipado com garras de fixação, régua métrica, calços e carro expositor",
+   "Inclui 1 régua de medição, garras com 16 acessórios e 4 calços"
+  ]
+ },
+ {
+  "slug": "021266",
+  "refs": [
+   {
+    "ref": "021266",
+    "nota": ""
+   }
+  ],
+  "titulo": "Speedliner Combi 230 E Pro",
+  "categoria": "chapa",
+  "tipo": "Spotters e soldadura",
+  "marca": "GYS",
+  "pagina": 25,
+  "imagem": "021266.webp",
+  "dim": [
+   171,
+   308
+  ],
+  "ficha": [
+   864,
+   790
+  ],
+  "specs": [],
+  "pontos": [
+   "Conjunto completo de remoção de mossas",
+   "Reparar sem substituição",
+   "Reduz o tempo de imobilização",
+   "Carro mais Acessórios incluídos"
+  ]
+ },
+ {
+  "slug": "035836",
+  "refs": [
+   {
+    "ref": "035836",
+    "nota": ""
+   }
+  ],
+  "titulo": "Proliner",
+  "categoria": "chapa",
+  "tipo": "Spotters e soldadura",
+  "marca": "GYS",
+  "pagina": 25,
+  "imagem": "035836.webp",
+  "dim": [
+   162,
+   350
+  ],
+  "ficha": [
+   936,
+   786
+  ],
+  "specs": [
+   [
+    "Alimentação entre",
+    "85 e 265 V"
+   ]
+  ],
+  "pontos": [
+   "Conjunto completo de remoção de amolgadelas em alumínio",
+   "Capaz de alisar todos os tipos de choques",
+   "Desamassa sem desmontar o forro",
+   "Reparar sem substituição",
+   "Reduz o tempo de imobilização",
+   "Soldadura rápida 3 milissegundos",
+   "Pistola automática",
+   "Proteção reforçada contra sobretensão",
+   "Carro, Alu puller, Suporte e Caixa de acessórios incluídos"
+  ]
+ },
+ {
+  "slug": "040243",
+  "refs": [
+   {
+    "ref": "040243",
+    "nota": ""
+   }
+  ],
+  "titulo": "Carrinho de armazenagem de carroçaria",
+  "categoria": "chapa",
+  "tipo": "Pintura",
+  "marca": "GYS",
+  "pagina": 25,
+  "imagem": "040243.webp",
+  "dim": [
+   144,
+   200
+  ],
+  "specs": [
+   [
+    "Capacidade de carga",
+    "90 kg"
+   ],
+   [
+    "Dimensões",
+    "710x900x1970 mm"
+   ],
+   [
+    "Peso",
+    "41 kg"
+   ]
+  ],
+  "pontos": [
+   "Para armazenar elementos da carroçaria",
+   "4 rodas giratórias de borracha Ø100 mm",
+   "2 travões",
+   "2 bandejas de madeira + 1 grade"
+  ]
+ },
+ {
+  "slug": "077379",
+  "refs": [
+   {
+    "ref": "077379",
+    "nota": ""
+   }
+  ],
+  "titulo": "Fast Puller",
+  "categoria": "chapa",
+  "tipo": "Estiramento e desempeno",
+  "marca": "GYS",
+  "pagina": 25,
+  "imagem": "077379.webp",
+  "dim": [
+   115,
+   235
+  ],
+  "specs": [
+   [
+    "Capacidade máx.de tração",
+    "350 kg"
+   ],
+   [
+    "Peso",
+    "31 kg"
+   ]
+  ],
+  "pontos": [
+   "Remoção precisa de amolgadelas em carroçarias",
+   "Fixação ao chão por sistema de vácuo",
+   "Guincho manual para aplicação de força de tração controlada",
+   "Tração por guincho de manivela com cabo de 6 mm"
+  ]
+ },
+ {
+  "slug": "eckcinquecento12-r134a",
+  "refs": [
+   {
+    "ref": "ECKCINQUECENTO12 R134a",
+    "nota": ""
+   },
+   {
+    "ref": "ECKCINQUECENTO12 HFO1234yf",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de ar condicionado ECK Cinquecento12",
+  "categoria": "ac",
+  "tipo": "Máquinas",
+  "marca": "Ecotechnics",
+  "pagina": 22,
+  "imagem": "eckcinquecento12-r134a.webp",
+  "dim": [
+   192,
+   239
+  ],
+  "specs": [
+   [
+    "Ecrã tátil",
+    "4.3\""
+   ],
+   [
+    "Dimensões",
+    "670x680x1080 mm"
+   ],
+   [
+    "Peso",
+    "63 kg"
+   ]
+  ],
+  "pontos": [
+   "Máquina totalmente automática para recuperação, reciclagem e carregamento",
+   "Configuração do refrigerante durante a ativação com respetivo kit R134a ou HFO",
+   "Válvulas solenoides de 12 V",
+   "Gestão do óleo com recipientes recarregáveis padrão e com cartuchos herméticos",
+   "Base de dados completa",
+   "Ligação WIFI disponível se solicitado",
+   "Impressora térmica",
+   "Monofásica"
+  ]
+ },
+ {
+  "slug": "eck1900pro-r134a",
+  "refs": [
+   {
+    "ref": "ECK1900PRO R134a",
+    "nota": ""
+   },
+   {
+    "ref": "ECK1900PRO HFO1234yf",
+    "nota": ""
+   }
+  ],
+  "titulo": "Máquina de ar condicionado ECK1900 PRO",
+  "categoria": "ac",
+  "tipo": "Máquinas",
+  "marca": "Ecotechnics",
+  "pagina": 22,
+  "imagem": "eck1900pro-r134a.webp",
+  "dim": [
+   696,
+   1127
+  ],
+  "specs": [
+   [
+    "Ecrã tátil",
+    "5\""
+   ],
+   [
+    "Dimensões",
+    "550x600x1100 mm"
+   ],
+   [
+    "Peso",
+    "80 kg"
+   ]
+  ],
+  "pontos": [
+   "Máquina totalmente automática para recuperação, reciclagem e carregamento",
+   "Configuração do refrigerante durante a ativação com respetivo kit R134a ou HFO",
+   "Válvulas solenoides de 12 V",
+   "Controlo automático de fugas durante a fase de vácuo",
+   "Base de dados completa",
+   "Aquecedor automático da garrafa interna",
+   "Impressora térmica",
+   "Monofásica"
+  ]
+ },
+ {
+  "slug": "atfmoovetech",
+  "refs": [
+   {
+    "ref": "ATFMOOVETECH",
+    "nota": ""
+   }
+  ],
+  "titulo": "ATF Moovetech + kit de adaptadores",
+  "categoria": "ac",
+  "tipo": "Máquinas",
+  "marca": "Ecotechnics",
+  "pagina": 22,
+  "imagem": "atfmoovetech.webp",
+  "dim": [
+   106,
+   221
+  ],
+  "specs": [
+   [
+    "Dimensões",
+    "720x730x1080 mm"
+   ],
+   [
+    "Peso",
+    "80 kg"
+   ]
+  ],
+  "pontos": [
+   "Máquina para limpeza da transmissão e substituição do óleo",
+   "Sistema de drenagem inteligente",
+   "O óleo recuperado é pesado automaticamente",
+   "Altura do coletor ajustável",
+   "2 filtros de grandes dimensões",
+   "Descarrega o óleo usado por ar comprimido",
+   "Software automático e intuitivo",
+   "Impressora térmica",
+   "Kit ATF com 18 adaptadores cobre os veículos com transmissão automática mais comuns na Europa",
+   "Monofásica"
+  ]
+ },
+ {
+  "slug": "aek304s",
+  "refs": [
+   {
+    "ref": "AEK304S",
+    "nota": ""
+   }
+  ],
+  "titulo": "Kit de deteção de fugas",
+  "categoria": "ac",
+  "tipo": "Deteção de fugas",
+  "marca": "Ecotechnics",
+  "pagina": 22,
+  "imagem": "aek304s.webp",
+  "dim": [
+   174,
+   229
+  ],
+  "specs": [],
+  "pontos": [
+   "Com conector R134a e HFO1234yf"
+  ]
+ },
+ {
+  "slug": "aek203-c",
+  "refs": [
+   {
+    "ref": "AEK203-C",
+    "nota": ""
+   }
+  ],
+  "titulo": "Líquido contrastante",
+  "categoria": "ac",
+  "tipo": "Óleos e consumíveis",
+  "marca": "Ecotechnics",
+  "pagina": 22,
+  "imagem": "aek203-c.webp",
+  "dim": [
+   70,
+   200
+  ],
+  "specs": [],
+  "pontos": [
+   "Frascos herméticos de líquido contrastante 55 ml"
+  ]
+ },
+ {
+  "slug": "pmp3335",
+  "refs": [
+   {
+    "ref": "PMP3335",
+    "nota": ""
+   }
+  ],
+  "titulo": "Óleo para bomba de vácuo 500 ml",
+  "categoria": "ac",
+  "tipo": "Óleos e consumíveis",
+  "marca": "Ecotechnics",
+  "pagina": 22,
+  "imagem": "pmp3335.webp",
+  "dim": [
+   76,
+   204
+  ],
+  "specs": [],
+  "pontos": [
+   "Óleo para bomba de vácuo 500 ml"
+  ]
+ },
+ {
+  "slug": "aek276-6",
+  "refs": [
+   {
+    "ref": "AEK276-6",
+    "nota": ""
+   }
+  ],
+  "titulo": "Óleo para AC 250 ml",
+  "categoria": "ac",
+  "tipo": "Óleos e consumíveis",
+  "marca": "Ecotechnics",
+  "pagina": 22,
+  "imagem": "aek276-6.webp",
+  "dim": [
+   72,
+   208
+  ],
+  "specs": [],
+  "pontos": [
+   "Óleo para AC 250 ml"
+  ]
+ },
+ {
+  "slug": "aek120-e",
+  "refs": [
+   {
+    "ref": "AEK120-E",
+    "nota": ""
+   }
+  ],
+  "titulo": "Termómetro digital para AC",
+  "categoria": "ac",
+  "tipo": "Deteção de fugas",
+  "marca": "Ecotechnics",
+  "pagina": 22,
+  "imagem": "aek120-e.webp",
+  "dim": [
+   173,
+   189
+  ],
+  "specs": [],
+  "pontos": [
+   "Termómetro digital para AC"
+  ]
+ },
+ {
+  "slug": "aek178",
+  "refs": [
+   {
+    "ref": "AEK178",
+    "nota": ""
+   }
+  ],
+  "titulo": "Detetor eletrónico de fugas",
+  "categoria": "ac",
+  "tipo": "Deteção de fugas",
+  "marca": "Ecotechnics",
+  "pagina": 22,
+  "imagem": "aek178.webp",
+  "dim": [
+   199,
+   207
+  ],
+  "specs": [],
+  "pontos": [
+   "Detetor eletrónico de fugas AC"
+  ]
+ },
+ {
+  "slug": "aek228b",
+  "refs": [
+   {
+    "ref": "AEK228B",
+    "nota": "R134a"
+   },
+   {
+    "ref": "AEK229B",
+    "nota": "HFO"
+   }
+  ],
+  "titulo": "Torneira rápida azul",
+  "categoria": "ac",
+  "tipo": "Mangueiras e torneiras",
+  "marca": "Ecotechnics",
+  "pagina": 22,
+  "imagem": "aek228b.webp",
+  "dim": [
+   141,
+   166
+  ],
+  "specs": [],
+  "pontos": [
+   "Torneira rápida para máquina AC",
+   "Azul",
+   "Fêmea"
+  ]
+ },
+ {
+  "slug": "aek228a",
+  "refs": [
+   {
+    "ref": "AEK228A",
+    "nota": "R134a"
+   },
+   {
+    "ref": "AEK229A",
+    "nota": "HFO"
+   }
+  ],
+  "titulo": "Torneira rápida vermelha",
+  "categoria": "ac",
+  "tipo": "Mangueiras e torneiras",
+  "marca": "Ecotechnics",
+  "pagina": 22,
+  "imagem": "aek228a.webp",
+  "dim": [
+   136,
+   163
+  ],
+  "specs": [],
+  "pontos": [
+   "Torneira rápida para máquina AC",
+   "Vermelha",
+   "Fêmea"
+  ]
+ },
+ {
+  "slug": "tub2147",
+  "refs": [
+   {
+    "ref": "TUB2147",
+    "nota": ""
+   }
+  ],
+  "titulo": "Mangueira de serviço azul 3 m",
+  "categoria": "ac",
+  "tipo": "Mangueiras e torneiras",
+  "marca": "Ecotechnics",
+  "pagina": 22,
+  "imagem": "tub2147.webp",
+  "dim": [
+   216,
+   79
+  ],
+  "specs": [
+   [
+    "Comprimento",
+    "3m"
+   ],
+   [
+    "Ligação",
+    "1/2\""
+   ]
+  ],
+  "pontos": [
+   "Mangueira para máquina AC",
+   "Azul"
+  ]
+ },
+ {
+  "slug": "tub2146",
+  "refs": [
+   {
+    "ref": "TUB2146",
+    "nota": ""
+   }
+  ],
+  "titulo": "Mangueira de serviço vermelha 3 m",
+  "categoria": "ac",
+  "tipo": "Mangueiras e torneiras",
+  "marca": "Ecotechnics",
+  "pagina": 22,
+  "imagem": "tub2146.webp",
+  "dim": [
+   208,
+   77
+  ],
+  "specs": [
+   [
+    "Comprimento",
+    "3m"
+   ],
+   [
+    "Ligação",
+    "1/2\""
+   ]
+  ],
+  "pontos": [
+   "Mangueira para máquina AC",
+   "Vermelha"
+  ]
+ },
+ {
+  "slug": "ecfsw141",
+  "refs": [
+   {
+    "ref": "ECFSW141",
+    "nota": ""
+   }
+  ],
+  "titulo": "Gambiarra 14+1 SMD LED recarregável",
+  "categoria": "eletronica",
+  "tipo": "Iluminação",
+  "marca": "ECF",
+  "pagina": 13,
+  "imagem": "ecfsw141.webp",
+  "dim": [
+   109,
+   154
+  ],
+  "specs": [
+   [
+    "Luminosidade",
+    "90/110 lúmens"
+   ],
+   [
+    "Durabilidade",
+    "2.5-3.5 horas"
+   ]
+  ],
+  "pontos": [
+   "Bateria 3.7 V-2200 mAh Lithium"
+  ]
+ },
+ {
+  "slug": "ecfnl",
+  "refs": [
+   {
+    "ref": "ECFNL",
+    "nota": ""
+   }
+  ],
+  "titulo": "Gambiarra 20 SMD LED antichoque",
+  "categoria": "eletronica",
+  "tipo": "Iluminação",
+  "marca": "ECF",
+  "pagina": 13,
+  "imagem": "ecfnl.webp",
+  "dim": [
+   22,
+   188
+  ],
+  "specs": [
+   [
+    "Luminosidade",
+    "90/110 lúmens"
+   ],
+   [
+    "Durabilidade",
+    "2.5-3.5 horas"
+   ]
+  ],
+  "pontos": [
+   "Bateria 3.7 V-2200 mAh Lithium"
+  ]
+ },
+ {
+  "slug": "f-91",
+  "refs": [
+   {
+    "ref": "F-91",
+    "nota": ""
+   }
+  ],
+  "titulo": "Ponta de prova eletrónica 12 V",
+  "categoria": "eletronica",
+  "tipo": "Medição e teste",
+  "marca": "Ferve",
+  "pagina": 23,
+  "imagem": "f-91.webp",
+  "dim": [
+   193,
+   147
+  ],
+  "specs": [
+   [
+    "Tensão",
+    "12"
+   ],
+   [
+    "Dimensões",
+    "160x22x16 mm"
+   ],
+   [
+    "Peso",
+    "30g"
+   ]
+  ],
+  "pontos": [
+   "Ponta de prova eletrónica",
+   "Ligação via ponta de prova e garra jacaré"
+  ]
+ },
+ {
+  "slug": "f-1707",
+  "refs": [
+   {
+    "ref": "F-1707",
+    "nota": ""
+   }
+  ],
+  "titulo": "Multímetro + amperímetro",
+  "categoria": "eletronica",
+  "tipo": "Medição e teste",
+  "marca": "Ferve",
+  "pagina": 23,
+  "imagem": "f-1707.webp",
+  "dim": [
+   109,
+   233
+  ],
+  "specs": [
+   [
+    "Dimensões",
+    "230x100x44 mm"
+   ],
+   [
+    "Peso",
+    "450g"
+   ]
+  ],
+  "pontos": [
+   "Alicate amperímetro+multímetro digital",
+   "Teste de diodo",
+   "Verificação de continuidade",
+   "Visor LCD",
+   "Indicador de bateria fraca",
+   "Indicador de polaridade"
+  ]
+ },
+ {
+  "slug": "f-416",
+  "refs": [
+   {
+    "ref": "FERVE-F-416",
+    "nota": ""
+   }
+  ],
+  "titulo": "Ponta de prova para circuitos 12 V",
+  "categoria": "eletronica",
+  "tipo": "Medição e teste",
+  "marca": "Ferve",
+  "pagina": 23,
+  "imagem": "f-416.webp",
+  "dim": [
+   192,
+   148
+  ],
+  "specs": [
+   [
+    "Tensão",
+    "12"
+   ],
+   [
+    "Dimensões",
+    "140xØ15 mm"
+   ],
+   [
+    "Peso",
+    "25g"
+   ]
+  ],
+  "pontos": [
+   "Ponta de prova para testes de circuitos",
+   "Ligação via ponta de prova e garra jacaré"
+  ]
+ },
+ {
+  "slug": "f-600b",
+  "refs": [
+   {
+    "ref": "F-600B",
+    "nota": ""
+   }
+  ],
+  "titulo": "Jogo de pinças para bateria 600 A",
+  "categoria": "eletronica",
+  "tipo": "Medição e teste",
+  "marca": "Ferve",
+  "pagina": 23,
+  "imagem": "f-600b.webp",
+  "dim": [
+   103,
+   174
+  ],
+  "specs": [
+   [
+    "Tensão",
+    "12"
+   ],
+   [
+    "Dimensões",
+    "230x165 mm"
+   ],
+   [
+    "Peso",
+    "500g"
+   ]
+  ],
+  "pontos": [
+   "Grampos para bateria de 600A",
+   "1 conjunto"
+  ]
+ },
+ {
+  "slug": "f-916",
+  "refs": [
+   {
+    "ref": "F-916",
+    "nota": ""
+   }
+  ],
+  "titulo": "Ponta de prova eletrónica 6-12-24 V",
+  "categoria": "eletronica",
+  "tipo": "Medição e teste",
+  "marca": "Ferve",
+  "pagina": 23,
+  "imagem": "f-916.webp",
+  "dim": [
+   208,
+   147
+  ],
+  "specs": [
+   [
+    "Tensão",
+    "6-12-24 V"
+   ],
+   [
+    "Dimensões",
+    "160x22x16 mm"
+   ],
+   [
+    "Peso",
+    "30g"
+   ]
+  ],
+  "pontos": [
+   "Ponta de prova eletrónica",
+   "Ligação via ponta de prova e garra jacaré"
+  ]
+ },
+ {
+  "slug": "f-807",
+  "refs": [
+   {
+    "ref": "F-807",
+    "nota": ""
+   }
+  ],
+  "titulo": "Carregador de baterias manual 12-24 V",
+  "categoria": "eletronica",
+  "tipo": "Carregadores",
+  "marca": "Ferve",
+  "pagina": 23,
+  "imagem": "f-807.webp",
+  "dim": [
+   171,
+   117
+  ],
+  "specs": [
+   [
+    "Corrente",
+    "4-8A"
+   ],
+   [
+    "Tensão da bateria",
+    "12-24 V"
+   ],
+   [
+    "Consumo máx. energia",
+    "115 W"
+   ],
+   [
+    "Dimensões",
+    "210x125x180 mm"
+   ],
+   [
+    "Peso",
+    "4.230 kg"
+   ]
+  ],
+  "pontos": [
+   "Carregador manual",
+   "Para baterias com capacidade de 24-95 Ah",
+   "Para baterias de chumbo-ácido líquido",
+   "Protetor térmico automático"
+  ]
+ },
+ {
+  "slug": "f-814",
+  "refs": [
+   {
+    "ref": "F-814",
+    "nota": ""
+   }
+  ],
+  "titulo": "Tester de baterias e alternador",
+  "categoria": "eletronica",
+  "tipo": "Medição e teste",
+  "marca": "Ferve",
+  "pagina": 23,
+  "imagem": "f-814.webp",
+  "dim": [
+   191,
+   128
+  ],
+  "specs": [
+   [
+    "Tensão da bateria",
+    "12 V"
+   ],
+   [
+    "Dimensões",
+    "250x145x210 mm"
+   ],
+   [
+    "Peso",
+    "3.350 kg"
+   ]
+  ],
+  "pontos": [
+   "Testador de bateria e alternador",
+   "Para baterias com capacidade de 32-180 Ah",
+   "Para baterias de chumbo-ácido",
+   "Indicador de temperatura máx.",
+   "Indicador do tempo de teste de carga"
+  ]
+ },
+ {
+  "slug": "f-909",
+  "refs": [
+   {
+    "ref": "F-909",
+    "nota": ""
+   }
+  ],
+  "titulo": "Carregador de baterias automático 12-24 V",
+  "categoria": "eletronica",
+  "tipo": "Carregadores",
+  "marca": "Ferve",
+  "pagina": 23,
+  "imagem": "f-909.webp",
+  "dim": [
+   170,
+   116
+  ],
+  "specs": [
+   [
+    "Corrente",
+    "4-8A"
+   ],
+   [
+    "Tensão da bateria",
+    "12-24 V"
+   ],
+   [
+    "Consumo máx. energia",
+    "210 W"
+   ],
+   [
+    "Dimensões",
+    "210x125x180 mm"
+   ],
+   [
+    "Peso",
+    "4.770 kg"
+   ]
+  ],
+  "pontos": [
+   "Carregador automático",
+   "Para baterias com capacidade de 24-95 Ah",
+   "Para baterias de chumbo-ácido líquido",
+   "Controlado por microprocessador"
+  ]
+ },
+ {
+  "slug": "f-1880",
+  "refs": [
+   {
+    "ref": "F-1880",
+    "nota": ""
+   }
+  ],
+  "titulo": "Multímetro digital USB",
+  "categoria": "eletronica",
+  "tipo": "Medição e teste",
+  "marca": "Ferve",
+  "pagina": 23,
+  "imagem": "f-1880.webp",
+  "dim": [
+   125,
+   154
+  ],
+  "specs": [
+   [
+    "Dimensões",
+    "190x90x48 mm"
+   ],
+   [
+    "Peso",
+    "660g"
+   ]
+  ],
+  "pontos": [
+   "Multímetro digital USB",
+   "Teste de diodo",
+   "Verificação de continuidade",
+   "Visor retroiluminado",
+   "Indicador de bateria fraca",
+   "Indicação de polaridade",
+   "Fusíveis de proteção"
+  ]
+ },
+ {
+  "slug": "f-1830",
+  "refs": [
+   {
+    "ref": "F-1830",
+    "nota": ""
+   }
+  ],
+  "titulo": "Multímetro digital",
+  "categoria": "eletronica",
+  "tipo": "Medição e teste",
+  "marca": "Ferve",
+  "pagina": 23,
+  "imagem": "f-1830.webp",
+  "dim": [
+   134,
+   158
+  ],
+  "specs": [
+   [
+    "Dimensões",
+    "136x69x31 mm"
+   ],
+   [
+    "Peso",
+    "300g"
+   ]
+  ],
+  "pontos": [
+   "Multímetro digital",
+   "Teste de diodo",
+   "Verificação de continuidade",
+   "Visor retroiluminado",
+   "Indicador de bateria fraca",
+   "Protetor de borracha"
+  ]
+ },
+ {
+  "slug": "058002",
+  "refs": [
+   {
+    "ref": "058002",
+    "nota": ""
+   }
+  ],
+  "titulo": "Gambiarra com tripé",
+  "categoria": "eletronica",
+  "tipo": "Iluminação",
+  "marca": "GYS",
+  "pagina": 23,
+  "imagem": "058002.webp",
+  "dim": [
+   85,
+   176
+  ],
+  "specs": [
+   [
+    "Potência luminosa (Alta/Baixa intensidade)",
+    "800/400 lúmens"
+   ],
+   [
+    "Autonomia (Alta/Baixa intensidade)",
+    "3/6 horas"
+   ],
+   [
+    "Tempo de carga aprox.",
+    "12 horas"
+   ]
+  ],
+  "pontos": [
+   "Luz branca",
+   "Bateria Li-ion 3.7 V, 4000 mAh",
+   "Corpo de alumínio"
+  ]
+ },
+ {
+  "slug": "059146",
+  "refs": [
+   {
+    "ref": "059146",
+    "nota": ""
+   }
+  ],
+  "titulo": "Lâmpada com tripé 1800 lm",
+  "categoria": "eletronica",
+  "tipo": "Iluminação",
+  "marca": "GYS",
+  "pagina": 23,
+  "imagem": "059146.webp",
+  "dim": [
+   79,
+   175
+  ],
+  "specs": [
+   [
+    "Potência luminosa",
+    "1800 lúmens"
+   ],
+   [
+    "Alimentação",
+    "230 V"
+   ]
+  ],
+  "pontos": [
+   "Luz branca",
+   "Lâmpada pode ser inclinada até 90º e cada lâmina é rotativa até 180º"
+  ]
+ },
+ {
+  "slug": "059986",
+  "refs": [
+   {
+    "ref": "059986",
+    "nota": ""
+   }
+  ],
+  "titulo": "Lâmpada com tripé 4000 lm",
+  "categoria": "eletronica",
+  "tipo": "Iluminação",
+  "marca": "GYS",
+  "pagina": 23,
+  "imagem": "059986.webp",
+  "dim": [
+   70,
+   181
+  ],
+  "specs": [
+   [
+    "Potência luminosa",
+    "4000 lúmens"
+   ],
+   [
+    "Alimentação",
+    "230 V"
+   ],
+   [
+    "Potência elétrica",
+    "42 W"
+   ]
+  ],
+  "pontos": [
+   "Luz branca",
+   "A cabeça ajustável permite direcionar a luz conforme necessário"
+  ]
+ },
+ {
+  "slug": "059962",
+  "refs": [
+   {
+    "ref": "059962",
+    "nota": ""
+   }
+  ],
+  "titulo": "Gambiarra para capot",
+  "categoria": "eletronica",
+  "tipo": "Iluminação",
+  "marca": "GYS",
+  "pagina": 23,
+  "imagem": "059962.webp",
+  "dim": [
+   32,
+   197
+  ],
+  "specs": [
+   [
+    "Potência luminosa (Alta/Baixa intensidade)",
+    "1000/500 lúmens"
+   ],
+   [
+    "Autonomia (Alta/Baixa intensidade)",
+    "4/8 horas"
+   ],
+   [
+    "Tempo de carga aprox.",
+    "4 horas"
+   ]
+  ],
+  "pontos": [
+   "Luz branca",
+   "Bateria Li-ion 3.7 V, 4000 mAh",
+   "Corpo de alumínio"
+  ]
+ },
+ {
+  "slug": "088924",
+  "refs": [
+   {
+    "ref": "088924",
+    "nota": ""
+   }
+  ],
+  "titulo": "Booster Nomad Power Pro XXL",
+  "categoria": "eletronica",
+  "tipo": "Boosters",
+  "marca": "GYS",
+  "pagina": 23,
+  "imagem": "088924.webp",
+  "dim": [
+   213,
+   176
+  ],
+  "specs": [
+   [
+    "Peso",
+    "3.1 kg"
+   ]
+  ],
+  "pontos": [
+   "Booster para veículos de 12 V",
+   "Power bank",
+   "Luz de emergência",
+   "Bateria de lítio de elevado desempenho 1500A de corrente",
+   "Proteção contra inversão de polaridade",
+   "Proteção contra curto-circuitos",
+   "Duas portas USB (5 V-2.4A + 5 V-1A)"
+  ]
+ },
+ {
+  "slug": "025288",
+  "refs": [
+   {
+    "ref": "025288",
+    "nota": ""
+   }
+  ],
+  "titulo": "Carregador/booster Neostar 620",
+  "categoria": "eletronica",
+  "tipo": "Boosters",
+  "marca": "GYS",
+  "pagina": 23,
+  "imagem": "025288.webp",
+  "dim": [
+   85,
+   173
+  ],
+  "specs": [],
+  "pontos": [
+   "Neostar 620",
+   "Recarrega baterias de chumbo-ácido líquido",
+   "Para baterias com capacidade de 20-1350 Ah em 12 e 24 V",
+   "Arranca veículos com baterias de 45-200 Ah a 12 e 24 V",
+   "Função \"Auto Restart\"",
+   "Fusível na frente",
+   "Grande amperímetro"
+  ]
+ },
+ {
+  "slug": "026179",
+  "refs": [
+   {
+    "ref": "026179",
+    "nota": ""
+   }
+  ],
+  "titulo": "Booster Gyspack 750",
+  "categoria": "eletronica",
+  "tipo": "Boosters",
+  "marca": "GYS",
+  "pagina": 23,
+  "imagem": "026179.webp",
+  "dim": [
+   150,
+   174
+  ],
+  "specs": [],
+  "pontos": [
+   "Starter e fonte de alimentação 12 V",
+   "Bateria interna de 28 Ah",
+   "Lanterna",
+   "Indicação do estado da bateria interna no visor",
+   "Alarme sonoro para evitar inversão de polaridade"
+  ]
+ },
+ {
+  "slug": "024434",
+  "refs": [
+   {
+    "ref": "024434",
+    "nota": ""
+   }
+  ],
+  "titulo": "Carregador de baterias CA 150",
+  "categoria": "eletronica",
+  "tipo": "Carregadores",
+  "marca": "GYS",
+  "pagina": 24,
+  "imagem": "024434.webp",
+  "dim": [
+   238,
+   110
+  ],
+  "ficha": [
+   892,
+   505
+  ],
+  "specs": [],
+  "pontos": [
+   "Carregamento autónomo, c/ interrupções e reinícios automáticos",
+   "Permite carregar a bateria sem a desconectar",
+   "Indicador de carga por amperímetro",
+   "Indicador de fim de carga por luz",
+   "Interruptor luminoso liga/desliga"
+  ]
+ },
+ {
+  "slug": "024502",
+  "refs": [
+   {
+    "ref": "024502",
+    "nota": ""
+   }
+  ],
+  "titulo": "Carregador de baterias Batium 7.24",
+  "categoria": "eletronica",
+  "tipo": "Carregadores",
+  "marca": "GYS",
+  "pagina": 24,
+  "imagem": "024502.webp",
+  "dim": [
+   160,
+   99
+  ],
+  "ficha": [
+   890,
+   505
+  ],
+  "specs": [],
+  "pontos": [
+   "Carregamento autónomo, c/ interrupções e reinícios automáticos",
+   "Carga forçada",
+   "Permite carregar a bateria sem a desconectar",
+   "Proteção contra inversões de polaridade",
+   "Pinças sem tensão enquanto não estiverem conectadas à bateria",
+   "Compensação automática das flutuações"
+  ]
+ },
+ {
+  "slug": "024830",
+  "refs": [
+   {
+    "ref": "024830",
+    "nota": ""
+   }
+  ],
+  "titulo": "Carregador de baterias Batium 25.24 X",
+  "categoria": "eletronica",
+  "tipo": "Carregadores",
+  "marca": "GYS",
+  "pagina": 24,
+  "imagem": "024830.webp",
+  "dim": [
+   172,
+   117
+  ],
+  "ficha": [
+   894,
+   497
+  ],
+  "specs": [],
+  "pontos": [
+   "Carregamento automático",
+   "Consegue fazer manutenção de baterias de arranque de 6, 12 e 24 V",
+   "Recupera baterias sulfatadas e garante 100% de carga com total segurança",
+   "Manutenção otimizada da carga",
+   "Função \"Auto Restart\""
+  ]
+ },
+ {
+  "slug": "024526",
+  "refs": [
+   {
+    "ref": "024526",
+    "nota": ""
+   }
+  ],
+  "titulo": "Carregador de baterias Batium 15.24",
+  "categoria": "eletronica",
+  "tipo": "Carregadores",
+  "marca": "GYS",
+  "pagina": 24,
+  "imagem": "024526.webp",
+  "dim": [
+   170,
+   99
+  ],
+  "ficha": [
+   893,
+   498
+  ],
+  "specs": [],
+  "pontos": [
+   "Carregamento autónomo, c/ interrupções e reinícios automáticos",
+   "Carga forçada",
+   "Permite carregar a bateria sem a desconectar",
+   "Proteção contra inversões de polaridade",
+   "Pinças sem tensão enquanto não estiverem conectadas à bateria",
+   "Compensação automática das flutuações"
+  ]
+ },
+ {
+  "slug": "026971",
+  "refs": [
+   {
+    "ref": "026971",
+    "nota": ""
+   }
+  ],
+  "titulo": "Carregador/estabilizador Gysflash 121.12",
+  "categoria": "eletronica",
+  "tipo": "Carregadores",
+  "marca": "GYS",
+  "pagina": 24,
+  "imagem": "026971.webp",
+  "dim": [
+   193,
+   119
+  ],
+  "ficha": [
+   894,
+   533
+  ],
+  "specs": [],
+  "pontos": [
+   "Carregador CONNECTED de alta potência, 120A com tecnologia inverter",
+   "Carrega baterias 12 V de 5 a 1500 Ah sem supervisão",
+   "Verifica a tensão da bateria, avalia o sistema de arranque e o estado do alternador",
+   "Mantém a saúde da bateria",
+   "Recupera automaticamente baterias profundamente descarregadas"
+  ]
+ },
+ {
+  "slug": "029071",
+  "refs": [
+   {
+    "ref": "029071",
+    "nota": ""
+   }
+  ],
+  "titulo": "Carregador/estabilizador Gysflash 100.12",
+  "categoria": "eletronica",
+  "tipo": "Carregadores",
+  "marca": "GYS",
+  "pagina": 24,
+  "imagem": "029071.webp",
+  "dim": [
+   191,
+   121
+  ],
+  "ficha": [
+   893,
+   528
+  ],
+  "specs": [],
+  "pontos": [
+   "Fonte de alimentação estável de tecnologia inverter c/ 5 funções",
+   "Carrega baterias 12 V de 20 a 1200 Ah sem supervisão",
+   "Compensa as necessidades elétricas durante a troca de bateria",
+   "Mantém a saúde da bateria",
+   "Recupera automaticamente baterias profundamente descarregadas"
+  ]
+ },
+ {
+  "slug": "076686",
+  "refs": [
+   {
+    "ref": "076686",
+    "nota": ""
+   }
+  ],
+  "titulo": "Teste de baterias PBT812",
+  "categoria": "eletronica",
+  "tipo": "Medição e teste",
+  "marca": "GYS",
+  "pagina": 24,
+  "imagem": "076686.webp",
+  "dim": [
+   105,
+   173
+  ],
+  "ficha": [
+   445,
+   534
+  ],
+  "specs": [
+   [
+    "Ecrã",
+    "2.8\" a cores"
+   ],
+   [
+    "Alimentação",
+    "6x1.5 V-AA baterias (incluídas)"
+   ]
+  ],
+  "pontos": [
+   "Medição ultra-precisa",
+   "Impressora térmica incorporada",
+   "Testa a tensão e o estado de carga",
+   "Proteção contra inversão de polaridade",
+   "Relatório de teste completo e personalizado com data, hora e nome"
+  ]
+ },
+ {
+  "slug": "089969",
+  "refs": [
+   {
+    "ref": "089969",
+    "nota": ""
+   }
+  ],
+  "titulo": "Carregador/estabilizador Gysflash 157.12 CNT",
+  "categoria": "eletronica",
+  "tipo": "Carregadores",
+  "marca": "GYS",
+  "pagina": 24,
+  "imagem": "089969.webp",
+  "dim": [
+   182,
+   130
+  ],
+  "ficha": [
+   892,
+   533
+  ],
+  "specs": [],
+  "pontos": [
+   "Concebido para intervenções de diagnóstico e reprogramação em todos os veículos de 12 V",
+   "Fornece até 150A",
+   "Modos de utilização padrão: carga, showroom, testador",
+   "Prolonga a vida útil e o desempenho das baterias de chumbo e de lítio",
+   "Função Auto-Detect",
+   "Função Auto-Restart",
+   "Controlo e calibração dos cabos",
+   "Protege a eletrónica de bordo do veículo",
+   "Fornecido com grampos (5m - 25 mm2)"
+  ]
+ },
+ {
+  "slug": "083240",
+  "refs": [
+   {
+    "ref": "083240",
+    "nota": ""
+   }
+  ],
+  "titulo": "Teste de baterias PBT720",
+  "categoria": "eletronica",
+  "tipo": "Medição e teste",
+  "marca": "GYS",
+  "pagina": 24,
+  "imagem": "083240.webp",
+  "dim": [
+   70,
+   177
+  ],
+  "ficha": [
+   434,
+   533
+  ],
+  "specs": [],
+  "pontos": [
+   "Medição ultra-precisa",
+   "Impressora térmica incorporada",
+   "Visor LCD colorido de 3.2\"",
+   "Memoriza o último teste realizado",
+   "Resultado disponível em menos de 1seg.",
+   "Proteção contra inversão de polaridade",
+   "Alimentação a pilhas",
+   "Alimentação a pilhas"
+  ]
+ },
+ {
+  "slug": "grng-16075",
+  "refs": [
+   {
+    "ref": "GRNG-16075",
+    "nota": ""
+   }
+  ],
+  "titulo": "Bocal de borracha com mordente",
+  "categoria": "extracao",
+  "tipo": "Bocais e mangueiras",
+  "marca": "Worky",
+  "pagina": 25,
+  "imagem": "grng-16075.webp",
+  "dim": [
+   160,
+   119
+  ],
+  "specs": [
+   [
+    "Abertura",
+    "160 mm"
+   ]
+  ],
+  "pontos": [
+   "Bocal cónico de borracha",
+   "Acoplamento para mangueira de 75 mm de diâmetro",
+   "Com válvula de fecho, mordente vulcanizado para tubo de escape e entrada para sonda de CO"
+  ]
+ },
+ {
+  "slug": "gms2755",
+  "refs": [
+   {
+    "ref": "GMS2755",
+    "nota": ""
+   }
+  ],
+  "titulo": "Kit de extração de gases, 2 mangueiras",
+  "categoria": "extracao",
+  "tipo": "Kits de extração",
+  "marca": "Worky",
+  "pagina": 25,
+  "imagem": "gms2755.webp",
+  "dim": [
+   232,
+   333
+  ],
+  "specs": [],
+  "pontos": [
+   "Miniconjunto com ventilador de 0.5 HP",
+   "2 mangueiras de 5 m de comprimento e 75 mm de diâmetro",
+   "Bocais de borracha GRN-16075",
+   "Suportes de parede para armazenamento das mangueiras"
+  ]
+ },
+ {
+  "slug": "grnt16075",
+  "refs": [
+   {
+    "ref": "GRNT16075",
+    "nota": ""
+   }
+  ],
+  "titulo": "Bocal de borracha",
+  "categoria": "extracao",
+  "tipo": "Bocais e mangueiras",
+  "marca": "Worky",
+  "pagina": 25,
+  "imagem": "grnt16075.webp",
+  "dim": [
+   167,
+   118
+  ],
+  "specs": [
+   [
+    "Abertura",
+    "160 mm"
+   ]
+  ],
+  "pontos": [
+   "Bocal cónico de borracha",
+   "Acoplamento para mangueira de 75 mm de diâmetro",
+   "Com válvula de fecho, membrana e entrada para CO"
+  ]
+ },
+ {
+  "slug": "gms1755",
+  "refs": [
+   {
+    "ref": "GMS1755",
+    "nota": ""
+   }
+  ],
+  "titulo": "Kit de extração de gases, 1 mangueira",
+  "categoria": "extracao",
+  "tipo": "Kits de extração",
+  "marca": "Worky",
+  "pagina": 25,
+  "imagem": "gms1755.webp",
+  "dim": [
+   80,
+   344
+  ],
+  "specs": [],
+  "pontos": [
+   "Miniconjunto com ventilador de 0.5 HP",
+   "Mangueira de 5 m de comprimento e 75 mm de diâmetro",
+   "Bocal de borracha GRN-16075",
+   "Suporte de parede para armazenamento da mangueira"
+  ]
+ },
+ {
+  "slug": "grk1r-75-8",
+  "refs": [
+   {
+    "ref": "GRK1R-75-8",
+    "nota": ""
+   }
+  ],
+  "titulo": "Sistema de extração 8 m com 1 enrolador",
+  "categoria": "extracao",
+  "tipo": "Sistemas em calha",
+  "marca": "Worky",
+  "pagina": 26,
+  "imagem": "grk1r-75-8.webp",
+  "dim": [
+   307,
+   181
+  ],
+  "specs": [
+   [
+    "Ventilador",
+    "1 HP"
+   ]
+  ],
+  "pontos": [
+   "Canalina GAT1 com 8 m de comprimento",
+   "1 enrolador de mangueira deslizante com mangueira de 7.5 m de comprimento e 75 mm de diâmetro"
+  ]
+ },
+ {
+  "slug": "grk2r-75-12",
+  "refs": [
+   {
+    "ref": "GRK2R-75-12",
+    "nota": ""
+   }
+  ],
+  "titulo": "Sistema de extração 12 m com 2 enroladores",
+  "categoria": "extracao",
+  "tipo": "Sistemas em calha",
+  "marca": "Worky",
+  "pagina": 26,
+  "imagem": "grk2r-75-12.webp",
+  "dim": [
+   293,
+   166
+  ],
+  "specs": [
+   [
+    "Ventilador",
+    "1.5 HP"
+   ]
+  ],
+  "pontos": [
+   "Canalina GAT1 com 12 m de comprimento",
+   "2 enroladores de mangueira deslizantes com mangueiras de 7.5 m de comprimento e 75 mm de diâmetro"
+  ]
+ },
+ {
+  "slug": "grk2-75-12",
+  "refs": [
+   {
+    "ref": "GRK2-75-12",
+    "nota": ""
+   }
+  ],
+  "titulo": "Sistema de extração 12 m com 2 carrinhos",
+  "categoria": "extracao",
+  "tipo": "Sistemas em calha",
+  "marca": "Worky",
+  "pagina": 26,
+  "imagem": "grk2-75-12.webp",
+  "dim": [
+   400,
+   194
+  ],
+  "specs": [
+   [
+    "Ventilador",
+    "1.5 HP"
+   ]
+  ],
+  "pontos": [
+   "Canalina GAT1 com 12 m de comprimento",
+   "2 carrinhos deslizantes com mangueiras de 7.5 m de comprimento e 75 mm de diâmetro"
+  ]
+ },
+ {
+  "slug": "grk1-75-8",
+  "refs": [
+   {
+    "ref": "GRK1-75-8",
+    "nota": ""
+   }
+  ],
+  "titulo": "Sistema de extração 8 m com 1 carrinho",
+  "categoria": "extracao",
+  "tipo": "Sistemas em calha",
+  "marca": "Worky",
+  "pagina": 26,
+  "imagem": "grk1-75-8.webp",
+  "dim": [
+   316,
+   184
+  ],
+  "specs": [
+   [
+    "Ventilador",
+    "1 HP"
+   ]
+  ],
+  "pontos": [
+   "Canalina GAT1 com 8 m de comprimento",
+   "1 carrinho deslizante com mangueira de 7.5 m de comprimento e 75 mm de diâmetro"
+  ]
+ },
+ {
+  "slug": "gt2-755",
+  "refs": [
+   {
+    "ref": "GT2-755",
+    "nota": "5 m"
+   },
+   {
+    "ref": "GT2-757",
+    "nota": "7,5 m"
+   },
+   {
+    "ref": "GT2-7510",
+    "nota": "10 m"
+   }
+  ],
+  "titulo": "Mangueira de extração 200 ºC, Ø75 mm",
+  "categoria": "extracao",
+  "tipo": "Bocais e mangueiras",
+  "marca": "Worky",
+  "pagina": 26,
+  "imagem": "gt2-755.webp",
+  "dim": [
+   178,
+   112
+  ],
+  "specs": [],
+  "pontos": [
+   "Mangueira flexível para extração de gases de escape",
+   "Completamente resistente ao esmagamento",
+   "Suporta temperaturas até 200 ºC"
+  ]
+ },
+ {
+  "slug": "gynma-757575",
+  "refs": [
+   {
+    "ref": "GYNMA-757575",
+    "nota": ""
+   }
+  ],
+  "titulo": "Adaptador para escape duplo",
+  "categoria": "extracao",
+  "tipo": "Bocais e mangueiras",
+  "marca": "Worky",
+  "pagina": 26,
+  "imagem": "gynma-757575.webp",
+  "dim": [
+   279,
+   205
+  ],
+  "specs": [],
+  "pontos": [
+   "Bocal montado em carrinho para automóveis com tubo de escape duplo",
+   "Completo com peça em Y de diâmetro 75 mm",
+   "2 mangueiras de diâmetro 75 mm e comprimento de 1.25m",
+   "2 bocais de borracha GRN-16075 com válvulas de fecho"
+  ]
+ },
+ {
+  "slug": "smobijet1503",
+  "refs": [
+   {
+    "ref": "SMOBIJET1503",
+    "nota": ""
+   }
+  ],
+  "titulo": "Unidade de filtragem móvel Smobijet 1500 m³/h",
+  "categoria": "extracao",
+  "tipo": "Filtragem de fumos",
+  "marca": "Worky",
+  "pagina": 26,
+  "imagem": "smobijet1503.webp",
+  "dim": [
+   136,
+   234
+  ],
+  "ficha": [
+   596,
+   734
+  ],
+  "specs": [
+   [
+    "Aspiração máxima de ar",
+    "1500"
+   ],
+   [
+    "Eficiência de filtragem",
+    "99.9%"
+   ]
+  ],
+  "pontos": [
+   "Unidade móvel de filtragem e extração de fumos de soldadura e pó de lixagem",
+   "Braço de 3 metros de comprimento e 150 mm de diâmetro",
+   "2 Filtros de cartucho"
+  ]
+ },
+ {
+  "slug": "smobijet2003",
+  "refs": [
+   {
+    "ref": "SMOBIJET2003",
+    "nota": ""
+   }
+  ],
+  "titulo": "Unidade de filtragem móvel Smobijet 2000 m³/h",
+  "categoria": "extracao",
+  "tipo": "Filtragem de fumos",
+  "marca": "Worky",
+  "pagina": 26,
+  "imagem": "smobijet2003.webp",
+  "dim": [
+   167,
+   165
+  ],
+  "ficha": [
+   617,
+   716
+  ],
+  "specs": [
+   [
+    "Aspiração máxima de ar",
+    "2000"
+   ],
+   [
+    "Eficiência de filtragem",
+    "99.9%"
+   ]
+  ],
+  "pontos": [
+   "Unidade móvel de filtragem e extração de fumos de soldadura e pó de lixagem",
+   "Braço de 3 metros de comprimento e 200 mm de diâmetro",
+   "3 Filtros de cartucho"
+  ]
+ },
+ {
+  "slug": "smobileplus-n",
+  "refs": [
+   {
+    "ref": "SMOBILEPLUS-N",
+    "nota": ""
+   }
+  ],
+  "titulo": "Unidade de filtragem móvel Smobiplus 1500 m³/h",
+  "categoria": "extracao",
+  "tipo": "Filtragem de fumos",
+  "marca": "Worky",
+  "pagina": 26,
+  "imagem": "smobileplus-n.webp",
+  "dim": [
+   142,
+   239
+  ],
+  "ficha": [
+   584,
+   711
+  ],
+  "specs": [
+   [
+    "Aspiração máxima de ar",
+    "1500"
+   ],
+   [
+    "Eficiência de filtragem",
+    "99%"
+   ]
+  ],
+  "pontos": [
+   "Unidade móvel de filtragem e extração de fumos de soldadura",
+   "Braço de 3 metros de comprimento e 150 mm de diâmetro",
+   "Filtros de cartucho e carvão ativado"
+  ]
+ },
+ {
+  "slug": "ecf10012a",
+  "refs": [
+   {
+    "ref": "ECF10012A",
+    "nota": ""
+   }
+  ],
+  "titulo": "Carro para máquina de diagnóstico",
+  "categoria": "oficina",
+  "tipo": "Carros de oficina",
+  "marca": "ECF",
+  "pagina": 11,
+  "imagem": "ecf10012a.webp",
+  "dim": [
+   122,
+   191
+  ],
+  "specs": [
+   [
+    "Dimensões",
+    "590x650x1250 mm"
+   ],
+   [
+    "Peso",
+    "35 kg"
+   ]
+  ],
+  "pontos": [
+   "Funções de armazenamento para portátil, descodificador, fonte de alimentação para programação, acessórios e bateria"
+  ]
+ },
+ {
+  "slug": "ecftc301",
+  "refs": [
+   {
+    "ref": "ECFTC301",
+    "nota": ""
+   }
+  ],
+  "titulo": "Carro de apoio",
+  "categoria": "oficina",
+  "tipo": "Carros de oficina",
+  "marca": "ECF",
+  "pagina": 11,
+  "imagem": "ecftc301.webp",
+  "dim": [
+   192,
+   201
+  ],
+  "specs": [
+   [
+    "Carga total",
+    "180 kg"
+   ],
+   [
+    "Dimensões",
+    "800x383x855 mm"
+   ]
+  ],
+  "pontos": [
+   "Rodas robustas com travão bidirecional",
+   "3 prateleiras"
+  ]
+ },
+ {
+  "slug": "ecf718xlh",
+  "refs": [
+   {
+    "ref": "ECF718XLH",
+    "nota": ""
+   }
+  ],
+  "titulo": "Carro para ferramentas, 7 gavetas largo",
+  "categoria": "oficina",
+  "tipo": "Carros de oficina",
+  "marca": "ECF",
+  "pagina": 11,
+  "imagem": "ecf718xlh.webp",
+  "dim": [
+   188,
+   156
+  ],
+  "specs": [
+   [
+    "Carga total",
+    "450 kg"
+   ],
+   [
+    "Dimensões",
+    "1080x530x1010 mm"
+   ],
+   [
+    "Peso",
+    "95 kg"
+   ]
+  ],
+  "pontos": [
+   "7 gavetas com guias de esfera",
+   "Rodas com travão",
+   "Gavetas equipadas com travão automático independente, anti-inclinação, para evitar que a gaveta abra automaticamente"
+  ]
+ },
+ {
+  "slug": "ecfc807",
+  "refs": [
+   {
+    "ref": "ECFC807",
+    "nota": ""
+   }
+  ],
+  "titulo": "Carro para ferramentas, 7 gavetas",
+  "categoria": "oficina",
+  "tipo": "Carros de oficina",
+  "marca": "ECF",
+  "pagina": 11,
+  "imagem": "ecfc807.webp",
+  "dim": [
+   152,
+   181
+  ],
+  "specs": [
+   [
+    "Carga total",
+    "450 kg"
+   ],
+   [
+    "Dimensões",
+    "800x485x1020 mm"
+   ],
+   [
+    "Peso",
+    "83 kg"
+   ]
+  ],
+  "pontos": [
+   "7 gavetas com guias de esfera",
+   "Rodas com travão",
+   "Fechadura total e travas separadas para cada compartimento"
+  ]
+ },
+ {
+  "slug": "ecf250300",
+  "refs": [
+   {
+    "ref": "ECF250300",
+    "nota": ""
+   }
+  ],
+  "titulo": "Caixa de ferramentas, 139 peças",
+  "categoria": "oficina",
+  "tipo": "Ferramentas",
+  "marca": "ECF",
+  "pagina": 12,
+  "imagem": "ecf250300.webp",
+  "dim": [
+   178,
+   233
+  ],
+  "specs": [],
+  "pontos": [
+   "Caixa de ferramentas com 139 peças"
+  ]
+ },
+ {
+  "slug": "l01105",
+  "refs": [
+   {
+    "ref": "L01105",
+    "nota": ""
+   }
+  ],
+  "titulo": "Pasta lava-mãos branca ECF444, 4 kg",
+  "categoria": "oficina",
+  "tipo": "Consumíveis",
+  "marca": "ECF",
+  "pagina": 12,
+  "imagem": "l01105.webp",
+  "dim": [
+   141,
+   136
+  ],
+  "specs": [],
+  "pontos": [
+   "Embalagem de 4 kg"
+  ]
+ },
+ {
+  "slug": "l03105",
+  "refs": [
+   {
+    "ref": "L03105",
+    "nota": ""
+   }
+  ],
+  "titulo": "Pasta lava-mãos neutra ECF333, 4 kg",
+  "categoria": "oficina",
+  "tipo": "Consumíveis",
+  "marca": "ECF",
+  "pagina": 12,
+  "imagem": "l03105.webp",
+  "dim": [
+   121,
+   113
+  ],
+  "specs": [],
+  "pontos": [
+   "Embalagem de 4 kg"
+  ]
+ },
+ {
+  "slug": "ecfye011-d315",
+  "refs": [
+   {
+    "ref": "ECFYE011-D315",
+    "nota": ""
+   }
+  ],
+  "titulo": "Enrolador de cabo elétrico",
+  "categoria": "oficina",
+  "tipo": "Ferramentas",
+  "marca": "ECF",
+  "pagina": 13,
+  "imagem": "ecfye011-d315.webp",
+  "dim": [
+   159,
+   137
+  ],
+  "specs": [
+   [
+    "Voltagem",
+    "220-230 V"
+   ]
+  ],
+  "pontos": [
+   "Material em PP",
+   "Cabo com 10 m de comprimento",
+   "Material do cabo H05VV-F3G1.5MM2"
+  ]
+ },
+ {
+  "slug": "placa50",
+  "refs": [
+   {
+    "ref": "PLACA50",
+    "nota": "preto"
+   },
+   {
+    "ref": "PLACA53",
+    "nota": "cinza"
+   }
+  ],
+  "titulo": "Piso técnico em ladrilhos interligados",
+  "categoria": "oficina",
+  "tipo": "Pavimento",
+  "marca": "ECF",
+  "pagina": 20,
+  "imagem": "placa50.webp",
+  "dim": [
+   229,
+   141
+  ],
+  "specs": [
+   [
+    "Espessura",
+    "6 mm"
+   ],
+   [
+    "Peso",
+    "2.1 kg"
+   ],
+   [
+    "Dimensões",
+    "520x520 mm"
+   ]
+  ],
+  "pontos": [
+   "Material 100% reciclado",
+   "Produzido através da reutilização de resíduos de plástico",
+   "Permite renovação do pavimento sem necessidade de demolição",
+   "Ladrilhos interligados que podem ser instalados em qualquer tipo de pavimento (novo ou antigo)",
+   "Antiderrapante",
+   "Disponível em 2 cores: Preto e Cinza"
+  ]
+ }
+]

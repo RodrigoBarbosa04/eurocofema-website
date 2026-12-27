@@ -1,0 +1,13 @@
+{
+  "url": "https://www.eurocofema.pt",
+  "nome": "Eurocofema",
+  "email": "geral@eurocofema.pt",
+  "telefones": ["+351 229 758 579", "+351 229 758 581"],
+  "morada": ["Rua das Laranjeiras, 80/82", "4445-491 Ermesinde"],
+  "nif": "505 174 219",
+  "coordenadas": [41.20277, -8.54405],
+  "facebook": "https://www.facebook.com/eurocofema/",
+  "livroReclamacoes": "https://www.livroreclamacoes.pt/",
+  "campanhaValidaAte": "30 de abril de 2027",
+  "formEndpoint": ""
+}
