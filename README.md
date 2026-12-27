@@ -61,4 +61,4 @@ Por omissão, os formulários abrem o programa de email do visitante com a mensa
 
 ## Licenças
 
-Tipo de letra Fira Sans, licença OFL (`site/assets/fonts/OFL.txt`). Logótipos e imagens de produto pertencem à Eurocofema e às marcas representadas.
+Tipo de letra Roboto, licença OFL (`site/assets/fonts/OFL.txt`). Logótipos e imagens de produto pertencem à Eurocofema e às marcas representadas.

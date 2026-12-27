@@ -32,7 +32,7 @@ function layout({ caminho, titulo, desc, corpo, ativo = '', ld, noindex }) {
 ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${S.url}/${caminho === 'index.html' ? '' : caminho}">`}
 <meta property="og:title" content="${e(titulo)}"><meta property="og:description" content="${e(desc)}"><meta property="og:image" content="${S.url}/assets/img/elevador-ecf8250.jpg"><meta property="og:locale" content="pt_PT">
 <link rel="icon" href="${r}assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="${r}assets/fonts/fira-sans-extrabolditalic.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="${r}assets/fonts/roboto-titulos.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="${r}assets/css/estilo.css">
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
