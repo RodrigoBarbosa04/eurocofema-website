@@ -233,10 +233,10 @@ layout({ caminho: 'catalogos.html', ativo: 'catalogos', titulo: 'Catálogos em P
 layout({ caminho: 'empresa.html', ativo: 'empresa', titulo: 'A empresa | Eurocofema', desc: 'A Eurocofema nasceu em 1980 e representa equipamento para oficinas auto. Em 2007 criou a marca própria ECF.',
   corpo: r => `<div class="largura pagina">${titulo('Voar, com os pés bem assentes na terra', '', 'h1')}
   <div class="dois topo-alinhado"><div class="prosa">
-    <p class="grande">Somos uma referência na comercialização e importação de equipamentos, máquinas e ferramentas para oficinas automóveis.</p>
-    <p>Com importação direta e parcerias com marcas como OMCN, Giuliano e GYS, garantimos soluções competitivas para o dia a dia das oficinas modernas.</p>
-    <p>A ECF, a nossa marca própria, é desenvolvida sob rigorosos padrões de controlo de qualidade, para os profissionais mais exigentes.</p>
-    <p>O compromisso é o de sempre: equipar o sucesso dos nossos clientes.</p>
+    <p>A Eurocofema é uma referência consolidada na comercialização e importação de equipamentos, máquinas e ferramentas para oficinas automóveis, construída com base na transparência, no compromisso e na proximidade com o cliente.</p>
+    <p>Com uma forte aposta na importação direta e em parcerias estratégicas com marcas de prestígio internacional, garantimos soluções competitivas e tecnologicamente avançadas.</p>
+    <p>Este espírito de inovação deu origem à ECF, a nossa marca própria, desenvolvida sob rigorosos padrões de controlo de qualidade.</p>
+    <p>Hoje, o nosso foco está na melhoria contínua e na expansão internacional, mantendo intacto o compromisso que sempre nos definiu: equipar o sucesso dos nossos clientes.</p>
   </div>
   <ol class="cronologia"><li><b>1980</b><span>Nasce a empresa.</span></li><li><b>2000</b><span>Adota o nome Eurocofema, por que hoje é reconhecida.</span></li><li><b>2007</b><span>Nasce a ECF, a marca própria de equipamentos.</span></li></ol></div>
   <figure><img src="assets/img/feira-ecf8250.webp" alt="Automóvel desportivo exposto num elevador ECF-8250 numa feira" width="959" height="431" loading="lazy"><figcaption>Elevador de tesoura ECF-8250, de 5 toneladas, em exposição. <a href="produtos/ecf8250.html">Ver ficha</a></figcaption></figure></div>${faixaContacto(r)}` });
