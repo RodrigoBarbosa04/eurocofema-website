@@ -1,9 +1,13 @@
 // Gera todas as páginas HTML em site/ a partir dos ficheiros em data/.
 // Uso: node build.mjs   (Node 18 ou superior, sem dependências)
+import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 const ler = f => JSON.parse(readFileSync(new URL(`./data/${f}.json`, import.meta.url)));
 const S = ler('site'), CATS = ler('categorias'), PROD = ler('produtos'), PACKS = ler('packs'), CATALOGOS = ler('catalogos');
 const OUT = new URL('./site/', import.meta.url);
+// Versão no endereço: quando o ficheiro muda, o navegador descarrega o novo em vez de usar o guardado.
+const versao = f => createHash('md5').update(readFileSync(new URL(f, OUT))).digest('hex').slice(0, 8);
+const V = { css: versao('assets/css/estilo.css'), js: versao('assets/js/site.js') };
 const e = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const cat = id => CATS.find(c => c.id === id);
@@ -33,7 +37,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" hr
 <meta property="og:title" content="${e(titulo)}"><meta property="og:description" content="${e(desc)}"><meta property="og:image" content="${S.url}/assets/img/elevador-ecf8250.jpg"><meta property="og:locale" content="pt_PT">
 <link rel="icon" href="${r}assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="${r}assets/fonts/roboto-titulos.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="${r}assets/css/estilo.css">
+<link rel="stylesheet" href="${r}assets/css/estilo.css?v=${V.css}">
 ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
 <body data-raiz="${r}" data-email="${S.email}" data-endpoint="${e(S.formEndpoint)}">
@@ -72,7 +76,7 @@ ${corpo(r)}
   <p class="legal">© ${new Date().getFullYear()} Eurocofema. NIF ${S.nif}.</p>
 </div></footer>
 <div class="aviso" role="status" aria-live="polite"></div>
-<script src="${r}assets/js/site.js" defer></script>
+<script src="${r}assets/js/site.js?v=${V.js}" defer></script>
 </body>
 </html>`;
   const f = new URL(caminho, OUT);
