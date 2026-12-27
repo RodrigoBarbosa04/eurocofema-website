@@ -191,7 +191,9 @@ td{font-weight:600;font-variant-numeric:tabular-nums}
 .catalogo-destaque:hover strong{text-decoration:underline}
 .docs a{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--linha);font-weight:600}
 .docs span{font-weight:400;color:var(--aco)}
-.cronologia li{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;padding:16px 0;border-bottom:3px solid var(--lima)}
+.cronologia li{display:grid;grid-template-columns:auto auto 1fr;gap:16px;align-items:center;padding:16px 0;border-bottom:3px solid var(--lima)}
+.cronologia li::before{content:"";order:1;width:18px;height:4px;background:var(--lima)}
+.cronologia span{order:2}
 .cronologia b{font-family:var(--titulos);font-weight:900;font-size:2.4rem;color:var(--floresta);line-height:1}
 figure{margin:48px 0 0}
 figure img{width:100%}
